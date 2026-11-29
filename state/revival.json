@@ -1,11 +1,11 @@
 {
  "version": 1,
- "generated_at": "2026-11-22T14:39:39.487Z",
+ "generated_at": "2026-11-29T15:38:10.444Z",
  "items": [
   {
    "upstream": {
     "full_name": "react/create-react-app",
-    "stars": 103223,
+    "stars": 103219,
     "archived": false,
     "pushed_at": "2025-02-15T01:32:11Z",
     "topic": "react"
@@ -29,7 +29,7 @@
   {
    "upstream": {
     "full_name": "vercel/pkg",
-    "stars": 24292,
+    "stars": 24288,
     "archived": true,
     "pushed_at": "2024-01-03T01:38:16Z",
     "topic": "cli"
@@ -53,7 +53,7 @@
   {
    "upstream": {
     "full_name": "GitSquared/edex-ui",
-    "stars": 45035,
+    "stars": 45040,
     "archived": true,
     "pushed_at": "2021-10-19T22:38:47Z",
     "topic": "terminal"
@@ -74,7 +74,7 @@
   {
    "upstream": {
     "full_name": "vercel/hyper",
-    "stars": 44741,
+    "stars": 44739,
     "archived": true,
     "pushed_at": "2026-11-04T19:31:46Z",
     "topic": "react"
@@ -98,7 +98,7 @@
   {
    "upstream": {
     "full_name": "fathyb/carbonyl",
-    "stars": 19606,
+    "stars": 19616,
     "archived": false,
     "pushed_at": "2024-07-01T14:31:50Z",
     "topic": "terminal"
@@ -122,7 +122,7 @@
   {
    "upstream": {
     "full_name": "esengine/DeepSeek-Reasonix",
-    "stars": 36083,
+    "stars": 36065,
     "archived": true,
     "pushed_at": "2026-11-12T08:30:31Z",
     "topic": "llm"
@@ -146,7 +146,7 @@
   {
    "upstream": {
     "full_name": "trimstray/the-book-of-secret-knowledge",
-    "stars": 260444,
+    "stars": 262299,
     "archived": false,
     "pushed_at": "2024-11-19T14:00:38Z",
     "topic": "security"
@@ -167,7 +167,7 @@
   {
    "upstream": {
     "full_name": "maybe-finance/maybe",
-    "stars": 54186,
+    "stars": 54178,
     "archived": true,
     "pushed_at": "2025-07-24T22:20:44Z",
     "topic": "postgresql"
@@ -191,7 +191,7 @@
   {
    "upstream": {
     "full_name": "FlowiseAI/Flowise",
-    "stars": 55583,
+    "stars": 55601,
     "archived": true,
     "pushed_at": "2026-08-13T12:38:19Z",
     "topic": "react"
@@ -216,6 +216,10 @@
  "checked": {
   "acheong08/chatgpt": {
    "at": "2026-11-21T01:55:37.868Z",
+   "item": null
+  },
+  "advanced-frontend/daily-interview-question": {
+   "at": "2026-11-29T15:38:10.444Z",
    "item": null
   },
   "agarrharr/awesome-cli-apps": {
@@ -285,12 +289,20 @@
     "checked_at": "2026-11-21T01:55:37.868Z"
    }
   },
+  "d2l-ai/d2l-en": {
+   "at": "2026-11-29T15:38:10.444Z",
+   "item": null
+  },
   "d2l-ai/d2l-zh": {
    "at": "2026-11-21T02:23:29.460Z",
    "item": null
   },
   "daytonaio/daytona": {
    "at": "2026-11-21T02:23:29.460Z",
+   "item": null
+  },
+  "digitalocean/nginxconfig.io": {
+   "at": "2026-11-29T15:38:10.444Z",
    "item": null
   },
   "dotnet-architecture/eshoponcontainers": {
@@ -327,6 +339,10 @@
     "points_here": false,
     "checked_at": "2026-11-21T01:44:22.686Z"
    }
+  },
+  "eugeneyan/applied-ml": {
+   "at": "2026-11-29T15:38:10.444Z",
+   "item": null
   },
   "faressoft/terminalizer": {
    "at": "2026-11-21T02:13:27.654Z",
@@ -465,6 +481,10 @@
     "checked_at": "2026-11-21T02:13:27.654Z"
    }
   },
+  "haizlin/fe-interview": {
+   "at": "2026-11-29T15:38:10.444Z",
+   "item": null
+  },
   "herrbischoff/awesome-macos-command-line": {
    "at": "2026-11-21T01:44:22.686Z",
    "item": null
@@ -477,6 +497,10 @@
    "at": "2026-11-21T01:44:22.686Z",
    "item": null
   },
+  "iperov/deepfacelive": {
+   "at": "2026-11-29T15:38:10.444Z",
+   "item": null
+  },
   "ityouknow/spring-boot-examples": {
    "at": "2026-11-21T01:55:37.868Z",
    "item": null
@@ -487,6 +511,10 @@
   },
   "jina-ai/serve": {
    "at": "2026-11-21T01:55:37.868Z",
+   "item": null
+  },
+  "jushbjj/mr.-ranedeer-ai-tutor": {
+   "at": "2026-11-29T15:38:10.444Z",
    "item": null
   },
   "kingtoolbox/windterm": {
@@ -559,12 +587,20 @@
    "at": "2026-11-21T02:13:27.654Z",
    "item": null
   },
+  "p-e-w/heretic": {
+   "at": "2026-11-29T15:38:10.444Z",
+   "item": null
+  },
   "plandex-ai/plandex": {
    "at": "2026-11-21T02:13:27.654Z",
    "item": null
   },
   "railsware/upterm": {
    "at": "2026-11-21T02:13:27.654Z",
+   "item": null
+  },
+  "react-boilerplate/react-boilerplate": {
+   "at": "2026-11-29T15:38:10.444Z",
    "item": null
   },
   "react/create-react-app": {
@@ -687,6 +723,10 @@
     "points_here": false,
     "checked_at": "2026-11-21T01:55:37.868Z"
    }
+  },
+  "voideditor/void": {
+   "at": "2026-11-29T15:38:10.444Z",
+   "item": null
   },
   "withfig/autocomplete": {
    "at": "2026-11-21T01:55:37.868Z",

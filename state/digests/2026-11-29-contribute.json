@@ -1,0 +1,2053 @@
+{
+  "version": 1,
+  "date": "2026-11-29",
+  "mode": "contribute",
+  "generated_at": "2026-11-29T15:47:04.220Z",
+  "items": [
+    {
+      "full_name": "pierridotite/mobile-agent-testers",
+      "url": "https://github.com/pierridotite/mobile-agent-testers",
+      "score": 29.4,
+      "stars": 2787,
+      "language": "Python",
+      "description": "20 AI testers on 20 different phones, in parallel, on GitHub's free runners: Claude Code agents on iOS Simulators and Android emulators that find broken flows, translation, layout and accessibility bugs",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "4 of your topics (ai-agents, android, flutter, llm)"
+        },
+        {
+          "rule": "outside_prs",
+          "points": 5,
+          "text": "merged 18 outside PRs in 90 days"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 4.9,
+          "text": "~6968 stars a month (new, 12d ago, top 3% in flutter)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "issue_response",
+          "points": 2.3,
+          "text": "answered 9 of 12 recent issues"
+        },
+        {
+          "rule": "good_first_issue",
+          "points": 1.5,
+          "text": "1 good first issue, 4 help wanted"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        },
+        {
+          "rule": "contributing",
+          "points": 1,
+          "text": "has a CONTRIBUTING guide"
+        },
+        {
+          "rule": "release",
+          "points": 1,
+          "text": "released v0.2.0 3d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 0.7,
+          "text": "docs: README, description"
+        }
+      ],
+      "topics": [
+        "accessibility-testing",
+        "ai-agents",
+        "ai-testing",
+        "android",
+        "android-emulator",
+        "claude",
+        "claude-code",
+        "e2e-testing",
+        "exploratory-testing",
+        "expo",
+        "flutter",
+        "github-actions",
+        "ios",
+        "ios-simulator",
+        "llm",
+        "mobile-testing",
+        "qa",
+        "react-native",
+        "test-automation",
+        "ui-testing"
+      ],
+      "via_topics": [
+        "flutter"
+      ],
+      "created_at": "2026-11-16T19:11:44Z",
+      "pushed_at": "2026-11-29T06:04:44Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 18,
+        "issue_response": {
+          "answered": 9,
+          "total": 12
+        }
+      }
+    },
+    {
+      "full_name": "shinyobjectz/raea",
+      "url": "https://github.com/shinyobjectz/raea",
+      "score": 28.4,
+      "stars": 5469,
+      "language": "TypeScript",
+      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "3 of your topics (ai-agents, react, rust)"
+        },
+        {
+          "rule": "outside_prs",
+          "points": 5,
+          "text": "merged 15 outside PRs in 90 days"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 4.4,
+          "text": "~4002 stars a month (new, 41d ago, top 13% in react)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "issue_response",
+          "points": 3,
+          "text": "answered 16 of 16 recent issues"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "a license licensed"
+        },
+        {
+          "rule": "contributing",
+          "points": 1,
+          "text": "has a CONTRIBUTING guide"
+        },
+        {
+          "rule": "release",
+          "points": 1,
+          "text": "released v0.1.13-rc1 today"
+        },
+        {
+          "rule": "readme",
+          "points": 1,
+          "text": "docs: README, description, homepage"
+        }
+      ],
+      "topics": [
+        "3d",
+        "agent-skills",
+        "ai-agents",
+        "ai-video",
+        "bevy",
+        "claude-code",
+        "game-engine",
+        "gpu",
+        "linux",
+        "macos",
+        "motion-design",
+        "motion-graphics",
+        "react",
+        "rust",
+        "typescript",
+        "video-editing",
+        "video-rendering",
+        "wgpu",
+        "windows"
+      ],
+      "via_topics": [
+        "react"
+      ],
+      "created_at": "2026-10-18T18:08:48Z",
+      "pushed_at": "2026-11-28T22:58:41Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 15,
+        "issue_response": {
+          "answered": 16,
+          "total": 16
+        }
+      }
+    },
+    {
+      "full_name": "erkamyaman/rea-games",
+      "url": "https://github.com/erkamyaman/rea-games",
+      "score": 27.2,
+      "stars": 513,
+      "language": "JavaScript",
+      "description": "Reverse-engineer any game, rebuild it in any engine (web, Rust, Godot) and prove the rebuild plays the same, frame by frame. Behavior specs in the open GAME.md format.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "3 of your topics (gamedev, godot, rust)"
+        },
+        {
+          "rule": "outside_prs",
+          "points": 5,
+          "text": "merged 84 outside PRs in 90 days"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 4.7,
+          "text": "~2199 stars a month (new, 4d ago, top 6% in godot)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "good_first_issue",
+          "points": 1.5,
+          "text": "1 good first issue, 6 help wanted"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        },
+        {
+          "rule": "contributing",
+          "points": 1,
+          "text": "has a CONTRIBUTING guide"
+        },
+        {
+          "rule": "release",
+          "points": 1,
+          "text": "released v1.1.0 3d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1,
+          "text": "docs: README, description, homepage"
+        }
+      ],
+      "topics": [
+        "2048",
+        "agent-skills",
+        "bevy",
+        "canvas",
+        "claude-code",
+        "clean-room",
+        "codex",
+        "deterministic",
+        "game",
+        "game-development",
+        "game-engine",
+        "gamedev",
+        "godot",
+        "html5-game",
+        "javascript",
+        "rea",
+        "replay",
+        "reverse-engineering",
+        "rust",
+        "testing"
+      ],
+      "via_topics": [
+        "godot"
+      ],
+      "created_at": "2026-11-25T06:44:20Z",
+      "pushed_at": "2026-11-29T09:45:33Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 84,
+        "issue_response": {
+          "answered": 0,
+          "total": 0
+        }
+      }
+    },
+    {
+      "full_name": "net-merge/net-merge",
+      "url": "https://github.com/net-merge/net-merge",
+      "score": 27.1,
+      "stars": 4380,
+      "language": "Go",
+      "description": "Use all your internet connections at once on Windows, macOS, Linux and Android: per-connection load balancing over Wi-Fi, Ethernet, mobile data and phone tethers",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (android, golang)"
+        },
+        {
+          "rule": "outside_prs",
+          "points": 5,
+          "text": "merged 13 outside PRs in 90 days"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 4.6,
+          "text": "~2796 stars a month (new, 47d ago, top 9% in golang)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 1d ago"
+        },
+        {
+          "rule": "issue_response",
+          "points": 3,
+          "text": "answered 13 of 13 recent issues"
+        },
+        {
+          "rule": "good_first_issue",
+          "points": 1.5,
+          "text": "1 help wanted"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        },
+        {
+          "rule": "contributing",
+          "points": 1,
+          "text": "has a CONTRIBUTING guide"
+        },
+        {
+          "rule": "release",
+          "points": 1,
+          "text": "released v0.4.2 1d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1,
+          "text": "docs: README, description, homepage"
+        }
+      ],
+      "topics": [
+        "android",
+        "bandwidth-aggregation",
+        "downloader",
+        "golang",
+        "linux",
+        "load-balancing",
+        "macos",
+        "net-merge",
+        "networking",
+        "tethering",
+        "tun",
+        "wifi",
+        "windows",
+        "wintun"
+      ],
+      "via_topics": [
+        "golang",
+        "android"
+      ],
+      "created_at": "2026-10-12T19:28:45Z",
+      "pushed_at": "2026-11-28T07:04:11Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 13,
+        "issue_response": {
+          "answered": 13,
+          "total": 13
+        }
+      }
+    },
+    {
+      "full_name": "rasonyang/ai-native-callcenter",
+      "url": "https://github.com/rasonyang/ai-native-callcenter",
+      "score": 26.2,
+      "stars": 866,
+      "language": "Go",
+      "description": "Self-hosted API-first AI call center: AI talks, code controls the call. AI agents answer every call; humans take over without dropping it. Runs on FreeSWITCH with your SIP trunk and realtime model (OpenAI, Grok, Qwen, Doubao, or any compatible gateway).",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "3 of your topics (golang, postgresql, self-hosted)"
+        },
+        {
+          "rule": "outside_prs",
+          "points": 5,
+          "text": "merged 10 outside PRs in 90 days"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 2.6,
+          "text": "~238 stars a month (new, 4 months ago, top 48% in postgresql)"
+        },
+        {
+          "rule": "good_first_issue",
+          "points": 1.5,
+          "text": "1 good first issue"
+        },
+        {
+          "rule": "issue_response",
+          "points": 1.4,
+          "text": "answered 6 of 13 recent issues"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Apache-2.0 licensed"
+        },
+        {
+          "rule": "contributing",
+          "points": 1,
+          "text": "has a CONTRIBUTING guide"
+        },
+        {
+          "rule": "release",
+          "points": 1,
+          "text": "released v0.9.2 4d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 0.7,
+          "text": "docs: README, description"
+        }
+      ],
+      "topics": [
+        "call-center",
+        "callcenter",
+        "contact-center",
+        "freeswitch",
+        "golang",
+        "ivr",
+        "openai-realtime",
+        "openapi",
+        "postgresql",
+        "qwen",
+        "self-hosted",
+        "sip",
+        "speech-to-speech",
+        "telephony",
+        "voice-agent",
+        "voice-ai",
+        "voip",
+        "webrtc"
+      ],
+      "via_topics": [
+        "postgresql"
+      ],
+      "created_at": "2026-08-11T23:48:21Z",
+      "pushed_at": "2026-11-29T13:21:26Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 10,
+        "issue_response": {
+          "answered": 6,
+          "total": 13
+        }
+      }
+    },
+    {
+      "full_name": "21stware/bowel",
+      "url": "https://github.com/21stware/bowel",
+      "score": 25.8,
+      "stars": 978,
+      "language": "Go",
+      "description": "Native mihomo (Clash Meta) client for macOS, Windows, Linux & Android: GPU-rendered Go UI, no Electron or WebView. Rules, TUN, gateway mode, CLI/TUI and a built-in MCP server.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "4 of your topics (android, flutter, golang, mcp)"
+        },
+        {
+          "rule": "outside_prs",
+          "points": 5,
+          "text": "merged 89 outside PRs in 90 days"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 4.7,
+          "text": "~1397 stars a month (new, 21d ago, top 7% in flutter)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "affinity",
+          "points": 1.1,
+          "text": "like your stars: go"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "a license licensed"
+        },
+        {
+          "rule": "release",
+          "points": 1,
+          "text": "released v0.4.10 1d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1,
+          "text": "docs: README, description, homepage"
+        }
+      ],
+      "topics": [
+        "android",
+        "clash",
+        "clash-meta",
+        "flutter",
+        "golang",
+        "gui",
+        "hysteria2",
+        "linux",
+        "macos",
+        "mcp",
+        "mcp-server",
+        "mihomo",
+        "proxy",
+        "proxy-client",
+        "shadowsocks",
+        "tui",
+        "tun",
+        "vless",
+        "vpn",
+        "windows"
+      ],
+      "via_topics": [
+        "flutter"
+      ],
+      "created_at": "2026-11-07T17:45:52Z",
+      "pushed_at": "2026-11-29T15:15:59Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 89,
+        "issue_response": {
+          "answered": 0,
+          "total": 0
+        }
+      }
+    },
+    {
+      "full_name": "blazium-games/blazium",
+      "url": "https://github.com/blazium-games/blazium",
+      "score": 25.7,
+      "stars": 440,
+      "language": "C++",
+      "description": "Blazium Engine – Multi-platform 2D and 3D game engine",
+      "sources": [
+        "fork"
+      ],
+      "reasons": [
+        {
+          "rule": "fork_ahead",
+          "points": 10,
+          "text": "live fork of godotengine/godot: 4433 commits ahead, 21889 behind"
+        },
+        {
+          "rule": "outside_prs",
+          "points": 5,
+          "text": "merged 19 outside PRs in 90 days"
+        },
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic gamedev"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "stars",
+          "points": 2,
+          "text": "440 stars, top 50% in gamedev"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        },
+        {
+          "rule": "release",
+          "points": 1,
+          "text": "released v0.6.927 47d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 0.7,
+          "text": "docs: description, homepage"
+        }
+      ],
+      "topics": [
+        "blazium",
+        "game-engine",
+        "gamedev",
+        "godot-engine",
+        "multi-platform",
+        "open-source"
+      ],
+      "via_topics": [],
+      "created_at": "2024-10-10T18:29:25Z",
+      "pushed_at": "2026-11-29T03:29:38Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 19,
+        "issue_response": {
+          "answered": 0,
+          "total": 4
+        }
+      }
+    },
+    {
+      "full_name": "alesha-pro/llm.asm",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "score": 23.6,
+      "stars": 3482,
+      "language": "Assembly",
+      "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (llm, machine-learning)"
+        },
+        {
+          "rule": "outside_prs",
+          "points": 5,
+          "text": "merged 9 outside PRs in 90 days"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 4.9,
+          "text": "~14923 stars a month (new, 4d ago, top 3% in machine-learning)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "issue_response",
+          "points": 2,
+          "text": "answered 2 of 3 recent issues"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        },
+        {
+          "rule": "contributing",
+          "points": 1,
+          "text": "has a CONTRIBUTING guide"
+        },
+        {
+          "rule": "readme",
+          "points": 0.7,
+          "text": "docs: README, description"
+        }
+      ],
+      "topics": [
+        "assembly",
+        "avx2",
+        "bare-metal",
+        "llm",
+        "machine-learning",
+        "nasm",
+        "osdev",
+        "qwen",
+        "transformer",
+        "x86-64"
+      ],
+      "via_topics": [
+        "machine-learning"
+      ],
+      "created_at": "2026-11-25T07:28:51Z",
+      "pushed_at": "2026-11-29T15:02:35Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 9,
+        "issue_response": {
+          "answered": 2,
+          "total": 3
+        }
+      }
+    },
+    {
+      "full_name": "youichi-uda/godot-mcp-pro",
+      "url": "https://github.com/youichi-uda/godot-mcp-pro",
+      "score": 22.9,
+      "stars": 650,
+      "language": "GDScript",
+      "description": "162 MCP tools for AI-powered Godot 4 development. Scene, animation, 3D, physics, particles, audio, shader, input simulation, runtime analysis, navigation, testing & more. $15 one-time.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "3 of your topics (gamedev, godot, mcp)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 2d ago"
+        },
+        {
+          "rule": "issue_response",
+          "points": 3,
+          "text": "answered 19 of 19 recent issues"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 2.9,
+          "text": "~70 stars a month (new, 9 months ago, top 43% in godot)"
+        },
+        {
+          "rule": "outside_prs",
+          "points": 2,
+          "text": "merged 2 outside PRs in 90 days"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "a license licensed"
+        },
+        {
+          "rule": "release",
+          "points": 1,
+          "text": "released v1.18.0 3d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1,
+          "text": "docs: README, description, homepage"
+        }
+      ],
+      "topics": [
+        "ai",
+        "ai-tools",
+        "claude",
+        "cursor",
+        "game-development",
+        "gamedev",
+        "gdscript",
+        "godot",
+        "godot-engine",
+        "godot-plugin",
+        "godot4",
+        "mcp",
+        "model-context-protocol"
+      ],
+      "via_topics": [
+        "gamedev",
+        "godot"
+      ],
+      "created_at": "2026-02-24T08:12:34Z",
+      "pushed_at": "2026-11-26T16:23:16Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 2,
+        "issue_response": {
+          "answered": 19,
+          "total": 19
+        }
+      }
+    },
+    {
+      "full_name": "ZimengXiong/PancakeSlicer",
+      "url": "https://github.com/ZimengXiong/PancakeSlicer",
+      "score": 22.8,
+      "stars": 990,
+      "language": "C++",
+      "description": "Self-hosted 3D printing slicer with a web UI, built on the OrcaSlicer engine, with non-planar slicing. Docker (amd64/arm64) + desktop.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "3 of your topics (docker, homelab, self-hosted)"
+        },
+        {
+          "rule": "outside_prs",
+          "points": 5,
+          "text": "merged 6 outside PRs in 90 days"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 1d ago"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 1.9,
+          "text": "~148 stars a month (new, 7 months ago, top 63% in homelab)"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "AGPL-3.0 licensed"
+        },
+        {
+          "rule": "release",
+          "points": 1,
+          "text": "released v0.5.7 1d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "issue_response",
+          "points": 0.9,
+          "text": "answered 2 of 7 recent issues"
+        }
+      ],
+      "topics": [
+        "3d-printing",
+        "bambu-lab",
+        "browser",
+        "docker",
+        "gcode",
+        "homelab",
+        "klipper",
+        "non-planar-printing",
+        "non-planar-slicing",
+        "octoprint",
+        "orcaslicer",
+        "self-hosted",
+        "slicer",
+        "web-slicer"
+      ],
+      "via_topics": [
+        "homelab"
+      ],
+      "created_at": "2026-05-11T16:47:50Z",
+      "pushed_at": "2026-11-27T21:10:29Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 6,
+        "issue_response": {
+          "answered": 2,
+          "total": 7
+        }
+      }
+    },
+    {
+      "full_name": "t8y2/motty",
+      "url": "https://github.com/t8y2/motty",
+      "score": 22.5,
+      "stars": 2525,
+      "language": "Go",
+      "description": "SSH, SFTP, port forwarding, VNC/RDP and an AI assistant、MCP in one native window — a Go desktop app built on Viva, with no webview.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (golang, terminal)"
+        },
+        {
+          "rule": "outside_prs",
+          "points": 5,
+          "text": "merged 100 outside PRs in 90 days"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 4.4,
+          "text": "~1993 stars a month (new, 38d ago, top 13% in golang)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "affinity",
+          "points": 1.1,
+          "text": "like your stars: go"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Apache-2.0 licensed"
+        },
+        {
+          "rule": "release",
+          "points": 1,
+          "text": "released v0.4.43 today"
+        },
+        {
+          "rule": "readme",
+          "points": 1,
+          "text": "docs: README, description, homepage"
+        }
+      ],
+      "topics": [
+        "ai-assistant",
+        "golang",
+        "native",
+        "port-forwarding",
+        "rdp",
+        "sftp",
+        "ssh",
+        "ssh-client",
+        "terminal",
+        "viva",
+        "vnc"
+      ],
+      "via_topics": [
+        "golang"
+      ],
+      "created_at": "2026-10-22T09:56:24Z",
+      "pushed_at": "2026-11-29T15:33:51Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 100,
+        "issue_response": {
+          "answered": 0,
+          "total": 0
+        }
+      }
+    },
+    {
+      "full_name": "yetone/magpie",
+      "url": "https://github.com/yetone/magpie",
+      "score": 21.9,
+      "stars": 43159,
+      "language": "Go",
+      "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (ai-agents, llm)"
+        },
+        {
+          "rule": "outside_prs",
+          "points": 5,
+          "text": "merged 99 outside PRs in 90 days"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 4.9,
+          "text": "~19618 stars a month (new, 2 months ago, top 2% in llm)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        },
+        {
+          "rule": "release",
+          "points": 1,
+          "text": "released v0.1.5115 today"
+        },
+        {
+          "rule": "readme",
+          "points": 1,
+          "text": "docs: README, description, homepage"
+        }
+      ],
+      "topics": [
+        "ai-agents",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "codex",
+        "deepseek",
+        "gemini-cli",
+        "github-copilot",
+        "glm",
+        "kimi",
+        "linux",
+        "llm",
+        "llm-gateway",
+        "macos",
+        "windows"
+      ],
+      "via_topics": [
+        "llm",
+        "ai-agents"
+      ],
+      "created_at": "2026-09-23T16:22:35Z",
+      "pushed_at": "2026-11-29T15:30:14Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 99,
+        "issue_response": {
+          "answered": 0,
+          "total": 0
+        }
+      }
+    },
+    {
+      "full_name": "Goblinmine/homelab-diagram",
+      "url": "https://github.com/Goblinmine/homelab-diagram",
+      "score": 20.7,
+      "stars": 2110,
+      "language": "Python",
+      "description": "Browser editor for homelab network diagrams that knows switch ports, VLANs, servers and VMs. Describe your lab or let an AI do it, then fine-tune by drag and drop. C#/Blazor.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (homelab, self-hosted)"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 4.7,
+          "text": "~2877 stars a month (new, 22d ago, top 6% in homelab)"
+        },
+        {
+          "rule": "outside_prs",
+          "points": 4,
+          "text": "merged 4 outside PRs in 90 days"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        },
+        {
+          "rule": "contributing",
+          "points": 1,
+          "text": "has a CONTRIBUTING guide"
+        },
+        {
+          "rule": "readme",
+          "points": 1,
+          "text": "docs: README, description, homepage"
+        }
+      ],
+      "topics": [
+        "blazor",
+        "blazor-webassembly",
+        "csharp",
+        "diagram-editor",
+        "dotnet",
+        "homelab",
+        "network-diagram",
+        "network-documentation",
+        "proxmox",
+        "self-hosted",
+        "vlan"
+      ],
+      "via_topics": [
+        "homelab"
+      ],
+      "created_at": "2026-11-07T12:45:46Z",
+      "pushed_at": "2026-11-29T15:36:00Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 4,
+        "issue_response": {
+          "answered": 1,
+          "total": 1
+        }
+      }
+    },
+    {
+      "full_name": "takuma-komatsu/godot-dn2cpp",
+      "url": "https://github.com/takuma-komatsu/godot-dn2cpp",
+      "score": 20.5,
+      "stars": 31,
+      "language": "C++",
+      "description": "Godot Engine – Multi-platform 2D and 3D game engine (fork: adds a dn2cpp export backend for transpiled C++ builds)",
+      "sources": [
+        "fork"
+      ],
+      "reasons": [
+        {
+          "rule": "fork_ahead",
+          "points": 10,
+          "text": "live fork of godotengine/godot: 249 commits ahead, 3910 behind"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 4.8,
+          "text": "~7 stars a month (new, 5 months ago, top 6% of this run)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        },
+        {
+          "rule": "release",
+          "points": 1,
+          "text": "released 4.7.2-dn2cpp.14.0 3 months ago"
+        },
+        {
+          "rule": "readme",
+          "points": 0.7,
+          "text": "docs: description, homepage"
+        }
+      ],
+      "topics": [],
+      "via_topics": [],
+      "created_at": "2026-07-16T11:18:08Z",
+      "pushed_at": "2026-11-29T07:13:37Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 0,
+        "issue_response": {
+          "answered": 0,
+          "total": 0
+        }
+      }
+    },
+    {
+      "full_name": "danluu/ripgrep",
+      "url": "https://github.com/danluu/ripgrep",
+      "score": 15.1,
+      "stars": 2,
+      "language": "Rust",
+      "description": "ripgrep recursively searches directories for a regex pattern while respecting your gitignore",
+      "sources": [
+        "fork"
+      ],
+      "reasons": [
+        {
+          "rule": "fork_ahead",
+          "points": 10,
+          "text": "live fork of BurntSushi/ripgrep: 57 commits ahead, 94 behind"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 2.8,
+          "text": "2 stars since 4 months ago (new, 4 months ago, top 45% of this run)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 1,
+          "text": "pushed 3 months ago"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Unlicense licensed"
+        },
+        {
+          "rule": "readme",
+          "points": 0.3,
+          "text": "docs: description"
+        }
+      ],
+      "topics": [],
+      "via_topics": [],
+      "created_at": "2026-07-28T05:30:56Z",
+      "pushed_at": "2026-09-08T18:47:42Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 0,
+        "issue_response": {
+          "answered": 0,
+          "total": 0
+        }
+      }
+    },
+    {
+      "full_name": "google/elephant-goldfish-model",
+      "url": "https://github.com/google/elephant-goldfish-model",
+      "score": 14.5,
+      "stars": 23884,
+      "language": "Python",
+      "description": "Open-source plugin for designing and reviewing software with agents",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (ai-agents, llm)"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 4.5,
+          "text": "~9428 stars a month (new, 3 months ago, top 10% in llm)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Apache-2.0 licensed"
+        }
+      ],
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "antigravity",
+        "claude-code",
+        "claude-code-plugin",
+        "claude-skills",
+        "codex",
+        "codex-plugin",
+        "coding-agents",
+        "context-engineering",
+        "developer-tools",
+        "gemini",
+        "llm",
+        "multi-agent",
+        "prompt-engineering",
+        "spec-driven-development"
+      ],
+      "via_topics": [
+        "llm"
+      ],
+      "created_at": "2026-09-13T16:31:06Z",
+      "pushed_at": "2026-11-29T13:33:28Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "skalesapp/skales",
+      "url": "https://github.com/skalesapp/skales",
+      "score": 14.4,
+      "stars": 2245,
+      "language": null,
+      "description": "Personal AI agent harness for macOS, Windows, Linux, Android & iOS. New: Skales Scout, lasting AI agents that keep working on your desk, each optionally in its own virtual machine. Chat, coding (Skales Code), Flow, automations, computer use, browser, voice, MCP, local LLMs (Ollama). BYOK, 26 providers. No Docker, no terminal.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "5 of your topics (ai-agents, android, llm, mcp)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 4d ago"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 1.4,
+          "text": "~253 stars a month (new, 9 months ago, top 72% in llm)"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "a license licensed"
+        }
+      ],
+      "topics": [
+        "agentic-ai",
+        "ai-agent",
+        "ai-agents",
+        "ai-assistant",
+        "android",
+        "automation",
+        "autonomous-agent",
+        "byok",
+        "computer-use",
+        "desktop-app",
+        "ios",
+        "linux",
+        "llm",
+        "local-ai",
+        "local-first",
+        "macos",
+        "mcp",
+        "ollama",
+        "privacy",
+        "windows"
+      ],
+      "via_topics": [
+        "privacy"
+      ],
+      "created_at": "2026-03-08T09:17:47Z",
+      "pushed_at": "2026-11-24T20:47:06Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
+      "url": "https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
+      "score": 14.4,
+      "stars": 279,
+      "language": "Python",
+      "description": "Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as policy inputs in a Godot survival game, with paired evaluation.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (godot, llm)"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 4.4,
+          "text": "~1196 stars a month (new, 5d ago, top 13% in godot)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 5d ago"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        }
+      ],
+      "topics": [
+        "biosignals",
+        "electrophysiology",
+        "godot",
+        "language-models",
+        "llm",
+        "llm-agents",
+        "microelectrode-arrays",
+        "neural-signals",
+        "organoid",
+        "reinforcement-learning",
+        "reproducible-research",
+        "survival-game"
+      ],
+      "via_topics": [
+        "godot"
+      ],
+      "created_at": "2026-11-24T02:39:01Z",
+      "pushed_at": "2026-11-24T11:13:51Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "thtbee/nectarlink",
+      "url": "https://github.com/thtbee/nectarlink",
+      "score": 14.3,
+      "stars": 7661,
+      "language": "Rust",
+      "description": "Your Android phone and your PC, working as one. Windows and Linux. Local-first, end-to-end encrypted, no account.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (android, rust)"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 4.3,
+          "text": "~4179 stars a month (new, 55d ago, top 14% in android)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "a license licensed"
+        }
+      ],
+      "topics": [
+        "android",
+        "jetpack-compose",
+        "kde-connect-features",
+        "kotlin",
+        "linux",
+        "localsend",
+        "phone-link",
+        "qt",
+        "rust",
+        "windows"
+      ],
+      "via_topics": [
+        "android"
+      ],
+      "created_at": "2026-10-04T21:12:31Z",
+      "pushed_at": "2026-11-29T11:59:05Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "microsoft/agent-governance-toolkit",
+      "url": "https://github.com/microsoft/agent-governance-toolkit",
+      "score": 13.9,
+      "stars": 6623,
+      "language": "Python",
+      "description": "AI Agent Governance Toolkit — Policy enforcement, zero-trust identity, execution sandboxing, and reliability engineering for autonomous AI agents. Covers 10/10 OWASP Agentic Top 10.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (ai-agents, security)"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 3.9,
+          "text": "~733 stars a month (new, 9 months ago, top 23% in security)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 5d ago"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        }
+      ],
+      "topics": [
+        "agent-framework",
+        "ai-agents",
+        "ai-safety",
+        "compliance",
+        "governance",
+        "microsoft",
+        "owasp",
+        "policy-engine",
+        "python",
+        "security",
+        "trust",
+        "zero-trust"
+      ],
+      "via_topics": [
+        "security"
+      ],
+      "created_at": "2026-03-02T22:11:47Z",
+      "pushed_at": "2026-11-24T10:29:49Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "aidanpark/openclaw-android",
+      "url": "https://github.com/aidanpark/openclaw-android",
+      "score": 13.9,
+      "stars": 1821,
+      "language": "Kotlin",
+      "description": "Run OpenClaw on Android with a single command — no proot, no Linux",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "3 of your topics (android, homelab, self-hosted)"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 2.9,
+          "text": "~188 stars a month (new, 10 months ago, top 42% in homelab)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 1,
+          "text": "pushed 46d ago"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        }
+      ],
+      "topics": [
+        "ai",
+        "ai-agent",
+        "android",
+        "homelab",
+        "low-power",
+        "nodejs",
+        "openclaw",
+        "repurpose-phone",
+        "self-hosted",
+        "termux"
+      ],
+      "via_topics": [
+        "homelab"
+      ],
+      "created_at": "2026-02-11T05:48:53Z",
+      "pushed_at": "2026-10-14T10:29:39Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "r1n7aro/Locus",
+      "url": "https://github.com/r1n7aro/Locus",
+      "score": 13.8,
+      "stars": 764,
+      "language": "Rust",
+      "description": "The open source Unity Dev Agent",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "3 of your topics (gamedev, llm, rust)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 2,
+          "text": "pushed 24d ago"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 1.8,
+          "text": "~104 stars a month (new, 7 months ago, top 64% in gamedev)"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "GPL-3.0 licensed"
+        }
+      ],
+      "topics": [
+        "ai",
+        "ai-agent",
+        "codex",
+        "gamedev",
+        "llm",
+        "rust",
+        "unity"
+      ],
+      "via_topics": [
+        "gamedev"
+      ],
+      "created_at": "2026-04-22T02:05:38Z",
+      "pushed_at": "2026-11-05T12:54:54Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "zeabur-oss/zeabur",
+      "url": "https://github.com/zeabur-oss/zeabur",
+      "score": 13.8,
+      "stars": 723,
+      "language": "Rust",
+      "description": "Deploy apps on your own server from Git, Docker Compose or an app template. Runs on Kubernetes.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (homelab, self-hosted)"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 3.8,
+          "text": "~603 stars a month (new, 36d ago, top 24% in homelab)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Apache-2.0 licensed"
+        }
+      ],
+      "topics": [
+        "databases",
+        "deployment",
+        "docker-compose",
+        "git-deploy",
+        "homelab",
+        "kubernetes",
+        "paas",
+        "self-hosted",
+        "self-hosting",
+        "zeabur"
+      ],
+      "via_topics": [
+        "homelab"
+      ],
+      "created_at": "2026-10-24T07:25:39Z",
+      "pushed_at": "2026-11-29T15:37:42Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "NightMean/OlliteRT",
+      "url": "https://github.com/NightMean/OlliteRT",
+      "score": 13.8,
+      "stars": 658,
+      "language": "Kotlin",
+      "description": "Turn your Android phone into an OpenAI-compatible LLM inference server - Fully local, private and Open Source",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "3 of your topics (android, home-assistant, llm)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 2d ago"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Apache-2.0 licensed"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 0.8,
+          "text": "~84 stars a month (new, 8 months ago, top 85% in home-assistant)"
+        }
+      ],
+      "topics": [
+        "android",
+        "anthropic-api",
+        "gemma",
+        "home-assistant",
+        "kotlin-android",
+        "litert",
+        "litert-lm",
+        "llm",
+        "llm-inference",
+        "local-llm",
+        "on-device-ai",
+        "openai-api"
+      ],
+      "via_topics": [
+        "home-assistant"
+      ],
+      "created_at": "2026-04-06T18:29:37Z",
+      "pushed_at": "2026-11-26T20:23:51Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "walkinglabs/learn-harness-engineering",
+      "url": "https://github.com/walkinglabs/learn-harness-engineering",
+      "score": 13.6,
+      "stars": 26342,
+      "language": "TypeScript",
+      "description": "Harness engineering beginner tutorial, from 0 to 1",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (ai-agents, llm)"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 3.6,
+          "text": "~3226 stars a month (new, 8 months ago, top 29% in llm)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 5d ago"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        }
+      ],
+      "topics": [
+        "agent",
+        "agentic",
+        "agentic-ai",
+        "ai",
+        "ai-agent",
+        "ai-agents",
+        "dsh",
+        "dsh-plugin",
+        "harness",
+        "harness-engineering",
+        "harness-framework",
+        "llm"
+      ],
+      "via_topics": [
+        "llm"
+      ],
+      "created_at": "2026-03-29T12:28:19Z",
+      "pushed_at": "2026-11-24T07:42:47Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "makecindy/cindy",
+      "url": "https://github.com/makecindy/cindy",
+      "score": 13.6,
+      "stars": 10801,
+      "language": "TypeScript",
+      "description": "Consider it done. The open-source AI agent that works out of the box · 想到，就能做到。开源、开箱即用的 AI Agent。",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (android, llm)"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 3.6,
+          "text": "~2512 stars a month (new, 4 months ago, top 29% in android)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Apache-2.0 licensed"
+        }
+      ],
+      "topics": [
+        "agent",
+        "ai-agent",
+        "ai-assistant",
+        "android",
+        "claude-code",
+        "codex",
+        "electron",
+        "ios",
+        "llm",
+        "macos",
+        "react-native",
+        "typescript",
+        "windows"
+      ],
+      "via_topics": [
+        "android"
+      ],
+      "created_at": "2026-07-22T17:49:34Z",
+      "pushed_at": "2026-11-29T15:36:56Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "KnockOutEZ/wigolo",
+      "url": "https://github.com/KnockOutEZ/wigolo",
+      "score": 13.6,
+      "stars": 5566,
+      "language": "TypeScript",
+      "description": "The go-to web for your AI coding agent — local-first search, fetch, crawl & research over MCP. No API keys, no cloud, $0/query. Public beta.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (mcp, privacy)"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 3.6,
+          "text": "~723 stars a month (new, 8 months ago, top 28% in privacy)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "a license licensed"
+        }
+      ],
+      "topics": [
+        "agent",
+        "ai",
+        "ai-agent",
+        "claude",
+        "developer-tools",
+        "exa-alternative",
+        "firecrawl-alternative",
+        "local-first",
+        "mcp",
+        "mcp-server",
+        "metasearch",
+        "model-context-protocol",
+        "privacy",
+        "rag",
+        "search",
+        "search-engine",
+        "tavily-alternative",
+        "web-crawler",
+        "web-scraping",
+        "web-search"
+      ],
+      "via_topics": [
+        "privacy"
+      ],
+      "created_at": "2026-04-12T15:04:11Z",
+      "pushed_at": "2026-11-29T15:34:13Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "timhartmann7/omnyssh",
+      "url": "https://github.com/timhartmann7/omnyssh",
+      "score": 13.6,
+      "stars": 1340,
+      "language": "Rust",
+      "description": "Fast, open-source SSH client and server manager for macOS, Windows and Linux. Desktop GUI and terminal TUI with a live metrics dashboard, tabbed terminal, SFTP file manager, port forwarding, one-click SSH keys and snippets. Built in Rust.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "3 of your topics (homelab, rust, terminal)"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 2.6,
+          "text": "~179 stars a month (new, 7 months ago, top 49% in homelab)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 1,
+          "text": "pushed 51d ago"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Apache-2.0 licensed"
+        }
+      ],
+      "topics": [
+        "cross-platform",
+        "desktop-app",
+        "devops",
+        "gui",
+        "homelab",
+        "port-forwarding",
+        "rust",
+        "server-monitoring",
+        "sftp",
+        "sftp-client",
+        "ssh",
+        "ssh-client",
+        "ssh-manager",
+        "ssh-tunnel",
+        "sysadmin",
+        "tauri",
+        "terminal",
+        "tui"
+      ],
+      "via_topics": [
+        "homelab"
+      ],
+      "created_at": "2026-04-19T05:02:19Z",
+      "pushed_at": "2026-10-09T08:23:10Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "Bingeljell/image-to-3dlab",
+      "url": "https://github.com/Bingeljell/image-to-3dlab",
+      "score": 13.6,
+      "stars": 1314,
+      "language": "Python",
+      "description": "AssetFurnace: the most complete open-source image-to-3D pipeline (Oct 2026). Prompt or picture → textured, rigged, animated game character, locally on Apple Silicon or NVIDIA. Pixal3D, TRELLIS.2, Hunyuan3D, SF3D, auto-rig and 21 moves. For indie game devs and 3D artists. Free, Apache-2.0.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (gamedev, godot)"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 3.6,
+          "text": "~334 stars a month (new, 4 months ago, top 28% in godot)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 2d ago"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Apache-2.0 licensed"
+        }
+      ],
+      "topics": [
+        "3d-generation",
+        "3d-models",
+        "animation",
+        "apple-silicon",
+        "auto-rigging",
+        "blender",
+        "game-assets",
+        "gamedev",
+        "generative-ai",
+        "godot",
+        "hunyuan3d",
+        "image-to-3d",
+        "indie-game-dev",
+        "local-first",
+        "mlx",
+        "pixal3d",
+        "rigging",
+        "text-to-3d",
+        "trellis",
+        "unity"
+      ],
+      "via_topics": [
+        "gamedev",
+        "godot"
+      ],
+      "created_at": "2026-08-02T16:36:25Z",
+      "pushed_at": "2026-11-27T13:00:47Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "asciimoo/nogon",
+      "url": "https://github.com/asciimoo/nogon",
+      "score": 13.5,
+      "stars": 6412,
+      "language": "Go",
+      "description": "Your own search engine",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (mcp, privacy)"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 3.5,
+          "text": "~585 stars a month (new, 11 months ago, top 31% in privacy)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 1d ago"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "AGPL-3.0 licensed"
+        }
+      ],
+      "topics": [
+        "browser-history",
+        "history",
+        "index",
+        "mcp",
+        "personal-search",
+        "personal-search-engine",
+        "privacy",
+        "search",
+        "search-engine",
+        "semantic-search",
+        "web"
+      ],
+      "via_topics": [
+        "privacy"
+      ],
+      "created_at": "2026-01-04T10:25:21Z",
+      "pushed_at": "2026-11-27T18:27:52Z",
+      "lang": "en",
+      "health": null
+    }
+  ]
+}

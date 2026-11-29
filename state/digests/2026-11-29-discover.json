@@ -1,0 +1,2150 @@
+{
+  "version": 1,
+  "date": "2026-11-29",
+  "mode": "discover",
+  "generated_at": "2026-11-29T15:46:25.370Z",
+  "items": [
+    {
+      "full_name": "sharkdp/bat",
+      "url": "https://github.com/sharkdp/bat",
+      "score": 29.2,
+      "stars": 61610,
+      "language": "Rust",
+      "description": "A cat(1) clone with wings.",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "3 of your topics (cli, rust, terminal)"
+        },
+        {
+          "rule": "stars",
+          "points": 5.5,
+          "text": "61610 stars, top 9% in terminal"
+        },
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+281 stars in 9d (~927 a month)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 1d ago"
+        },
+        {
+          "rule": "affinity",
+          "points": 2.7,
+          "text": "like your stars: command-line, cli"
+        },
+        {
+          "rule": "release",
+          "points": 2,
+          "text": "released v0.27.0 1d ago"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Apache-2.0 licensed"
+        },
+        {
+          "rule": "readme",
+          "points": 1,
+          "text": "docs: README, description"
+        }
+      ],
+      "topics": [
+        "cli",
+        "command-line",
+        "git",
+        "hacktoberfest",
+        "rust",
+        "syntax-highlighting",
+        "terminal",
+        "tool"
+      ],
+      "via_topics": [
+        "cli",
+        "terminal",
+        "rust"
+      ],
+      "created_at": "2018-04-21T10:52:23Z",
+      "pushed_at": "2026-11-28T07:35:47Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "coollabsio/coolify",
+      "url": "https://github.com/coollabsio/coolify",
+      "score": 29.1,
+      "stars": 67256,
+      "language": "PHP",
+      "description": "An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static sites, databases, full-stack applications and 360+ one-click services on your own servers.",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "3 of your topics (docker, self-hosted, svelte)"
+        },
+        {
+          "rule": "stars",
+          "points": 5.6,
+          "text": "67256 stars, top 8% in svelte"
+        },
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+966 stars in 9d (~3188 a month)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "release",
+          "points": 2,
+          "text": "released v4.8.0-rc.1 today"
+        },
+        {
+          "rule": "affinity",
+          "points": 2,
+          "text": "like your stars: svelte"
+        },
+        {
+          "rule": "readme",
+          "points": 1.5,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Apache-2.0 licensed"
+        }
+      ],
+      "topics": [
+        "coolify",
+        "databases",
+        "deployment",
+        "docker",
+        "docker-compose",
+        "inertiajs",
+        "laravel",
+        "mariadb",
+        "mysql",
+        "nextjs",
+        "nodejs",
+        "php",
+        "postgres",
+        "redis",
+        "self-hosted",
+        "self-hosting",
+        "server",
+        "static-site",
+        "svelte",
+        "svelte5"
+      ],
+      "via_topics": [
+        "svelte",
+        "self-hosted",
+        "docker"
+      ],
+      "created_at": "2021-01-25T20:54:01Z",
+      "pushed_at": "2026-11-29T15:09:01Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "caddyserver/caddy",
+      "url": "https://github.com/caddyserver/caddy",
+      "score": 28.9,
+      "stars": 79708,
+      "language": "Go",
+      "description": "Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "3 of your topics (golang, privacy, security)"
+        },
+        {
+          "rule": "stars",
+          "points": 5.9,
+          "text": "79708 stars, top 3% in golang"
+        },
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+383 stars in 9d (~1305 a month)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 5d ago"
+        },
+        {
+          "rule": "release",
+          "points": 2,
+          "text": "released v2.11.9 24d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1.5,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "affinity",
+          "points": 1.5,
+          "text": "like your stars: go"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Apache-2.0 licensed"
+        }
+      ],
+      "topics": [
+        "acme",
+        "automatic-https",
+        "caddy",
+        "caddyfile",
+        "go",
+        "golang",
+        "http",
+        "http-server",
+        "http3",
+        "https",
+        "privacy",
+        "reverse-proxy",
+        "security",
+        "tls",
+        "web-server"
+      ],
+      "via_topics": [
+        "security",
+        "privacy",
+        "golang"
+      ],
+      "created_at": "2015-01-13T19:45:03Z",
+      "pushed_at": "2026-11-24T07:49:20Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "sharkdp/fd",
+      "url": "https://github.com/sharkdp/fd",
+      "score": 28.8,
+      "stars": 45287,
+      "language": "Rust",
+      "description": "A simple, fast and user-friendly alternative to 'find'",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "3 of your topics (cli, rust, terminal)"
+        },
+        {
+          "rule": "stars",
+          "points": 5.1,
+          "text": "45287 stars, top 15% in terminal"
+        },
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+156 stars in 9d (~515 a month)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 1d ago"
+        },
+        {
+          "rule": "affinity",
+          "points": 2.7,
+          "text": "like your stars: command-line, cli"
+        },
+        {
+          "rule": "release",
+          "points": 2,
+          "text": "released v10.5.2 22d ago"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Apache-2.0 licensed"
+        },
+        {
+          "rule": "readme",
+          "points": 1,
+          "text": "docs: README, description"
+        }
+      ],
+      "topics": [
+        "cli",
+        "command-line",
+        "filesystem",
+        "hacktoberfest",
+        "regex",
+        "rust",
+        "search",
+        "terminal",
+        "tool"
+      ],
+      "via_topics": [
+        "cli",
+        "terminal",
+        "rust"
+      ],
+      "created_at": "2017-05-09T21:27:10Z",
+      "pushed_at": "2026-11-28T05:36:44Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "n8n-io/n8n",
+      "url": "https://github.com/n8n-io/n8n",
+      "score": 28.4,
+      "stars": 212456,
+      "language": "TypeScript",
+      "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "3 of your topics (cli, mcp, self-hosted)"
+        },
+        {
+          "rule": "stars",
+          "points": 5.9,
+          "text": "212456 stars, top 2% in cli"
+        },
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+948 stars in 9d (~3129 a month)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "release",
+          "points": 2,
+          "text": "released stable 2d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1.5,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "a license licensed"
+        },
+        {
+          "rule": "affinity",
+          "points": 1,
+          "text": "like your stars: cli"
+        }
+      ],
+      "topics": [
+        "ai",
+        "apis",
+        "automation",
+        "cli",
+        "data-flow",
+        "development",
+        "integration-framework",
+        "integrations",
+        "ipaas",
+        "low-code",
+        "low-code-platform",
+        "mcp",
+        "mcp-client",
+        "mcp-server",
+        "n8n",
+        "no-code",
+        "self-hosted",
+        "typescript",
+        "workflow",
+        "workflow-automation"
+      ],
+      "via_topics": [
+        "mcp",
+        "cli",
+        "self-hosted"
+      ],
+      "created_at": "2019-06-22T09:24:21Z",
+      "pushed_at": "2026-11-29T14:46:24Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "aquasecurity/trivy",
+      "url": "https://github.com/aquasecurity/trivy",
+      "score": 27.9,
+      "stars": 39878,
+      "language": "Go",
+      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "3 of your topics (docker, golang, security)"
+        },
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+313 stars in 9d (~1033 a month)"
+        },
+        {
+          "rule": "stars",
+          "points": 4.9,
+          "text": "39878 stars, top 18% in golang"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 2d ago"
+        },
+        {
+          "rule": "release",
+          "points": 2,
+          "text": "released v0.76.2 24d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1.5,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "affinity",
+          "points": 1.5,
+          "text": "like your stars: go"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Apache-2.0 licensed"
+        }
+      ],
+      "topics": [
+        "containers",
+        "devsecops",
+        "docker",
+        "go",
+        "golang",
+        "hacktoberfest",
+        "iac",
+        "infrastructure-as-code",
+        "kubernetes",
+        "misconfiguration",
+        "security",
+        "security-tools",
+        "vulnerability",
+        "vulnerability-detection",
+        "vulnerability-scanners"
+      ],
+      "via_topics": [
+        "security",
+        "golang",
+        "docker"
+      ],
+      "created_at": "2019-04-11T01:01:07Z",
+      "pushed_at": "2026-11-27T10:32:29Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "ParadevAI/Paradev",
+      "url": "https://github.com/ParadevAI/Paradev",
+      "score": 27.5,
+      "stars": 16932,
+      "language": "TypeScript",
+      "description": "Paradev is an open-source Codex App and Conductor alternative. Orchestrate an army coding agents in parallel with your own subscriptions.",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "4 of your topics (ai-agents, cli, devtools, terminal)"
+        },
+        {
+          "rule": "stars",
+          "points": 5,
+          "text": "16932 stars, top 17% in devtools"
+        },
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+513 stars in 9d (~1693 a month)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "release",
+          "points": 2,
+          "text": "released desktop-canary today"
+        },
+        {
+          "rule": "readme",
+          "points": 1.5,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        },
+        {
+          "rule": "affinity",
+          "points": 1,
+          "text": "like your stars: cli"
+        }
+      ],
+      "topics": [
+        "ade",
+        "agent",
+        "agent-orchestration",
+        "ai-agents",
+        "ai-coding",
+        "claude-code",
+        "cli",
+        "codex",
+        "coding-agents",
+        "conductor",
+        "cursor-agent",
+        "developer-tools",
+        "devtools",
+        "ide",
+        "macos",
+        "opencode",
+        "orchestration",
+        "parallel-agents",
+        "terminal",
+        "worktrees"
+      ],
+      "via_topics": [
+        "devtools"
+      ],
+      "created_at": "2025-10-21T09:16:51Z",
+      "pushed_at": "2026-11-29T14:13:11Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "vercel/ai",
+      "url": "https://github.com/vercel/ai",
+      "score": 27.4,
+      "stars": 28282,
+      "language": "TypeScript",
+      "description": "The AI Toolkit for TypeScript. From the creators of Next.js, the AI SDK is a free open-source library for building AI-powered applications and agents",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "3 of your topics (llm, react, svelte)"
+        },
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+172 stars in 9d (~586 a month)"
+        },
+        {
+          "rule": "stars",
+          "points": 3.9,
+          "text": "28282 stars, top 36% in svelte"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "release",
+          "points": 2,
+          "text": "released ai@7.0.184 1d ago"
+        },
+        {
+          "rule": "affinity",
+          "points": 2,
+          "text": "like your stars: svelte"
+        },
+        {
+          "rule": "readme",
+          "points": 1.5,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "a license licensed"
+        }
+      ],
+      "topics": [
+        "anthropic",
+        "artificial-intelligence",
+        "gemini",
+        "generative-ai",
+        "generative-ui",
+        "javascript",
+        "language-model",
+        "llm",
+        "nextjs",
+        "openai",
+        "react",
+        "svelte",
+        "typescript",
+        "vercel",
+        "vue"
+      ],
+      "via_topics": [
+        "svelte"
+      ],
+      "created_at": "2023-05-23T15:04:08Z",
+      "pushed_at": "2026-11-29T09:58:04Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "rcourtman/Pulse",
+      "url": "https://github.com/rcourtman/Pulse",
+      "score": 27.4,
+      "stars": 7234,
+      "language": "Go",
+      "description": "Real-time monitoring dashboard for Proxmox VE, PBS, Docker, Kubernetes, TrueNAS and vSphere. Self-hosted, with alerts for failed backups, full disks, unhealthy containers and offline nodes.",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "3 of your topics (docker, homelab, self-hosted)"
+        },
+        {
+          "rule": "star_growth",
+          "points": 4.9,
+          "text": "+88 stars in 9d (~290 a month)"
+        },
+        {
+          "rule": "stars",
+          "points": 4.5,
+          "text": "7234 stars, top 25% in homelab"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "release",
+          "points": 2,
+          "text": "released v6.10.0-beta.2 1d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1.5,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "affinity",
+          "points": 1.5,
+          "text": "like your stars: go"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        }
+      ],
+      "topics": [
+        "ai",
+        "alerts",
+        "dashboard",
+        "docker",
+        "docker-monitoring",
+        "go",
+        "homelab",
+        "infrastructure-monitoring",
+        "kubernetes",
+        "monitoring",
+        "msp",
+        "proxmox",
+        "proxmox-backup-server",
+        "proxmox-mail-gateway",
+        "proxmox-ve",
+        "self-hosted",
+        "truenas",
+        "typescript",
+        "vsphere",
+        "webhooks"
+      ],
+      "via_topics": [
+        "homelab"
+      ],
+      "created_at": "2025-02-14T15:36:13Z",
+      "pushed_at": "2026-11-29T15:23:12Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "ruvnet/RuView",
+      "url": "https://github.com/ruvnet/RuView",
+      "score": 27.3,
+      "stars": 105487,
+      "language": "Rust",
+      "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "3 of your topics (home-assistant, mcp, react)"
+        },
+        {
+          "rule": "stars",
+          "points": 5.8,
+          "text": "105487 stars, top 4% in home-assistant"
+        },
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+815 stars in 9d (~2690 a month)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "release",
+          "points": 2,
+          "text": "released v3853 3d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1.5,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        }
+      ],
+      "topics": [
+        "claude",
+        "claude-code",
+        "esp32",
+        "firmware",
+        "home-assistant",
+        "home-automation",
+        "iot",
+        "mcp",
+        "monitoring",
+        "networking",
+        "pose-estimation",
+        "react",
+        "rf",
+        "self-learning",
+        "spatial-intelligence",
+        "typescript",
+        "webassembly",
+        "wifi",
+        "wifi-security"
+      ],
+      "via_topics": [
+        "mcp",
+        "react",
+        "home-assistant"
+      ],
+      "created_at": "2025-06-07T04:32:30Z",
+      "pushed_at": "2026-11-29T12:12:45Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "open-webui/open-webui",
+      "url": "https://github.com/open-webui/open-webui",
+      "score": 27.2,
+      "stars": 159797,
+      "language": "Svelte",
+      "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "3 of your topics (llm, mcp, self-hosted)"
+        },
+        {
+          "rule": "stars",
+          "points": 5.7,
+          "text": "159797 stars, top 6% in self-hosted"
+        },
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+656 stars in 9d (~2165 a month)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 1d ago"
+        },
+        {
+          "rule": "release",
+          "points": 2,
+          "text": "released v0.13.5 4d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1.5,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "a license licensed"
+        }
+      ],
+      "topics": [
+        "ai",
+        "llm",
+        "llm-ui",
+        "llm-webui",
+        "llms",
+        "mcp",
+        "ollama",
+        "ollama-webui",
+        "open-webui",
+        "openai",
+        "openapi",
+        "rag",
+        "self-hosted",
+        "ui",
+        "webui"
+      ],
+      "via_topics": [
+        "llm",
+        "mcp",
+        "self-hosted"
+      ],
+      "created_at": "2023-10-06T22:08:27Z",
+      "pushed_at": "2026-11-27T16:00:01Z",
+      "lang": "und",
+      "health": null
+    },
+    {
+      "full_name": "rustdesk/rustdesk",
+      "url": "https://github.com/rustdesk/rustdesk",
+      "score": 27.2,
+      "stars": 132036,
+      "language": "Rust",
+      "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "3 of your topics (android, flutter, rust)"
+        },
+        {
+          "rule": "stars",
+          "points": 5.7,
+          "text": "132036 stars, top 5% in rust"
+        },
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+1546 stars in 9d (~5266 a month)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "release",
+          "points": 2,
+          "text": "released 1.5.3 20d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1.5,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "AGPL-3.0 licensed"
+        }
+      ],
+      "topics": [
+        "android",
+        "anydesk",
+        "dart",
+        "flatpak",
+        "flutter",
+        "flutter-apps",
+        "ios",
+        "linux",
+        "macos",
+        "p2p",
+        "rdp",
+        "remote-control",
+        "remote-desktop",
+        "rust",
+        "rust-lang",
+        "teamviewer",
+        "vnc",
+        "wayland",
+        "windows"
+      ],
+      "via_topics": [
+        "rust",
+        "android",
+        "flutter"
+      ],
+      "created_at": "2020-09-28T15:36:08Z",
+      "pushed_at": "2026-11-29T14:41:37Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "browser-use/browser-use",
+      "url": "https://github.com/browser-use/browser-use",
+      "score": 27,
+      "stars": 122339,
+      "language": "Python",
+      "description": "Open-source Python library for AI browser agents, plus Browser Use Cloud: stealth browsers and a hosted agent API.",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "3 of your topics (ai-agents, llm, mcp)"
+        },
+        {
+          "rule": "stars",
+          "points": 5.5,
+          "text": "122339 stars, top 9% in ai-agents"
+        },
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+752 stars in 9d (~2482 a month)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 1d ago"
+        },
+        {
+          "rule": "release",
+          "points": 2,
+          "text": "released 1.0.9 2d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1.5,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        }
+      ],
+      "topics": [
+        "ai-agents",
+        "ai-tools",
+        "browser-agent",
+        "browser-automation",
+        "browser-use",
+        "cdp",
+        "cloud-browser",
+        "computer-use",
+        "headless-browser",
+        "llm",
+        "mcp",
+        "playwright",
+        "python",
+        "remote-browser",
+        "stealth-browser",
+        "web-automation",
+        "web-scraping"
+      ],
+      "via_topics": [
+        "llm",
+        "ai-agents",
+        "mcp"
+      ],
+      "created_at": "2024-10-31T16:00:56Z",
+      "pushed_at": "2026-11-28T04:47:43Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "sxyazi/yazi",
+      "url": "https://github.com/sxyazi/yazi",
+      "score": 27,
+      "stars": 43726,
+      "language": "Rust",
+      "description": "💥 Blazing fast terminal file manager written in Rust, based on async I/O.",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "4 of your topics (android, cli, rust, terminal)"
+        },
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+186 stars in 9d (~614 a month)"
+        },
+        {
+          "rule": "stars",
+          "points": 4.8,
+          "text": "43726 stars, top 21% in terminal"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "affinity",
+          "points": 2.7,
+          "text": "like your stars: command-line, cli"
+        },
+        {
+          "rule": "readme",
+          "points": 1.5,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        }
+      ],
+      "topics": [
+        "android",
+        "asyncio",
+        "cli",
+        "command-line",
+        "concurrency",
+        "cross-platform",
+        "developer-tools",
+        "file-explorer",
+        "file-manager",
+        "filesystem",
+        "linux",
+        "macos",
+        "neovim",
+        "productivity",
+        "rust",
+        "terminal",
+        "tui",
+        "vim",
+        "windows"
+      ],
+      "via_topics": [
+        "cli",
+        "terminal",
+        "rust",
+        "android"
+      ],
+      "created_at": "2023-07-08T11:45:55Z",
+      "pushed_at": "2026-11-29T15:36:09Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "gitleaks/gitleaks",
+      "url": "https://github.com/gitleaks/gitleaks",
+      "score": 26.7,
+      "stars": 31423,
+      "language": "Go",
+      "description": "Find secrets with Gitleaks 🔑",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "4 of your topics (cli, golang, llm, security)"
+        },
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+210 stars in 9d (~693 a month)"
+        },
+        {
+          "rule": "stars",
+          "points": 3.7,
+          "text": "31423 stars, top 38% in cli"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 4d ago"
+        },
+        {
+          "rule": "affinity",
+          "points": 2.5,
+          "text": "like your stars: go, cli"
+        },
+        {
+          "rule": "readme",
+          "points": 1.5,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        },
+        {
+          "rule": "release",
+          "points": 1,
+          "text": "released v8.30.1 8 months ago"
+        }
+      ],
+      "topics": [
+        "ai-powered",
+        "ci-cd",
+        "cicd",
+        "cli",
+        "data-loss-prevention",
+        "devsecops",
+        "dlp",
+        "git",
+        "gitleaks",
+        "go",
+        "golang",
+        "hacktoberfest",
+        "llm",
+        "llm-inference",
+        "llm-training",
+        "nhi",
+        "open-source",
+        "secret",
+        "security",
+        "security-tools"
+      ],
+      "via_topics": [
+        "cli",
+        "security"
+      ],
+      "created_at": "2018-01-27T18:19:31Z",
+      "pushed_at": "2026-11-25T04:13:57Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "gitroomhq/postiz-app",
+      "url": "https://github.com/gitroomhq/postiz-app",
+      "score": 23.3,
+      "stars": 42647,
+      "language": "TypeScript",
+      "description": "📨 The ultimate agentic social media scheduling tool 🤖",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "3 of your topics (ai-agents, cli, mcp)"
+        },
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+592 stars in 9d (~2017 a month)"
+        },
+        {
+          "rule": "stars",
+          "points": 4.3,
+          "text": "42647 stars, top 29% in cli"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "AGPL-3.0 licensed"
+        },
+        {
+          "rule": "affinity",
+          "points": 1,
+          "text": "like your stars: cli"
+        }
+      ],
+      "topics": [
+        "agents",
+        "ai-agents",
+        "cli",
+        "mcp",
+        "nextjs",
+        "open-source",
+        "open-source-social-media-scheduling-tool",
+        "oss",
+        "postiz-cloud",
+        "postiz-hosted",
+        "redis",
+        "scheduling-tool",
+        "social-media-scheduling-tool",
+        "typescript"
+      ],
+      "via_topics": [
+        "ai-agents",
+        "mcp",
+        "cli"
+      ],
+      "created_at": "2023-07-08T17:24:22Z",
+      "pushed_at": "2026-11-29T09:17:29Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "Termix-SSH/Termix",
+      "url": "https://github.com/Termix-SSH/Termix",
+      "score": 23.2,
+      "stars": 16145,
+      "language": "TypeScript",
+      "description": "Self-hosted, plugin-based server management.",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "4 of your topics (docker, homelab, self-hosted, terminal)"
+        },
+        {
+          "rule": "stars",
+          "points": 5.5,
+          "text": "16145 stars, top 9% in homelab"
+        },
+        {
+          "rule": "star_growth",
+          "points": 4.7,
+          "text": "+64 stars in 9d (~218 a month)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 4d ago"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Apache-2.0 licensed"
+        }
+      ],
+      "topics": [
+        "docker",
+        "homelab",
+        "plugins",
+        "rdp",
+        "remote-desktop",
+        "self-hosted",
+        "server-management",
+        "sftp",
+        "ssh",
+        "terminal",
+        "termix",
+        "vnc"
+      ],
+      "via_topics": [
+        "homelab"
+      ],
+      "created_at": "2024-11-25T02:46:36Z",
+      "pushed_at": "2026-11-25T05:44:32Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "sharkdp/hyperfine",
+      "url": "https://github.com/sharkdp/hyperfine",
+      "score": 23.1,
+      "stars": 29408,
+      "language": "Rust",
+      "description": "A command-line benchmarking tool",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "3 of your topics (cli, rust, terminal)"
+        },
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+101 stars in 9d (~333 a month)"
+        },
+        {
+          "rule": "stars",
+          "points": 3.4,
+          "text": "29408 stars, top 43% in cli"
+        },
+        {
+          "rule": "affinity",
+          "points": 2.7,
+          "text": "like your stars: command-line, cli"
+        },
+        {
+          "rule": "recent_push",
+          "points": 2,
+          "text": "pushed 28d ago"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Apache-2.0 licensed"
+        }
+      ],
+      "topics": [
+        "benchmark",
+        "cli",
+        "command-line",
+        "rust",
+        "terminal",
+        "tool"
+      ],
+      "via_topics": [
+        "terminal"
+      ],
+      "created_at": "2018-01-13T15:49:54Z",
+      "pushed_at": "2026-11-01T03:02:36Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "makeplane/plane",
+      "url": "https://github.com/makeplane/plane",
+      "score": 23,
+      "stars": 63370,
+      "language": "TypeScript",
+      "description": "🔥🔥🔥 Open-source Jira, Linear, Monday, and ClickUp alternative. Plane is a modern project management platform to manage tasks, sprints, docs, and triage.",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "3 of your topics (docker, postgresql, react)"
+        },
+        {
+          "rule": "stars",
+          "points": 5,
+          "text": "63370 stars, top 17% in postgresql"
+        },
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+523 stars in 9d (~1726 a month)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 2d ago"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "AGPL-3.0 licensed"
+        }
+      ],
+      "topics": [
+        "boards",
+        "bug-tracker",
+        "django",
+        "docker",
+        "gantt",
+        "issue-tracker",
+        "jira",
+        "jira-alternative",
+        "kanban",
+        "linear",
+        "postgresql",
+        "product-management",
+        "project-management",
+        "project-planning",
+        "python",
+        "react",
+        "redis",
+        "typescipt",
+        "vite",
+        "work-management"
+      ],
+      "via_topics": [
+        "react",
+        "postgresql",
+        "docker"
+      ],
+      "created_at": "2022-11-19T12:55:01Z",
+      "pushed_at": "2026-11-27T09:36:15Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "erkamyaman/rust-anything",
+      "url": "https://github.com/erkamyaman/rust-anything",
+      "score": 23,
+      "stars": 11423,
+      "language": "Rust",
+      "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin and PowerShell.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "4 of your topics (cli, golang, mcp, rust)"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 7.5,
+          "text": "~26361 stars a month (new, 13d ago, top 1% in mcp)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "affinity",
+          "points": 2.5,
+          "text": "like your stars: go, cli"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Apache-2.0 licensed"
+        }
+      ],
+      "topics": [
+        "agent-skills",
+        "claude-code",
+        "cli",
+        "code-migration",
+        "codex",
+        "ffi",
+        "golang",
+        "java",
+        "javascript",
+        "mcp",
+        "migration",
+        "napi",
+        "performance",
+        "porting",
+        "pyo3",
+        "python",
+        "rewrite",
+        "ruby",
+        "rust",
+        "typescript"
+      ],
+      "via_topics": [
+        "cli",
+        "rust",
+        "golang"
+      ],
+      "created_at": "2026-11-16T12:10:36Z",
+      "pushed_at": "2026-11-29T15:29:40Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "davila7/claude-code-templates",
+      "url": "https://github.com/davila7/claude-code-templates",
+      "score": 22.9,
+      "stars": 34272,
+      "language": "Python",
+      "description": "Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks, MCPs, settings and mods",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "3 of your topics (ai-agents, cli, mcp)"
+        },
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+247 stars in 9d (~815 a month)"
+        },
+        {
+          "rule": "stars",
+          "points": 3.9,
+          "text": "34272 stars, top 36% in cli"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        },
+        {
+          "rule": "affinity",
+          "points": 1,
+          "text": "like your stars: cli"
+        }
+      ],
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "anthropic",
+        "anthropic-claude",
+        "claude",
+        "claude-code",
+        "claude-code-plugins",
+        "cli",
+        "mcp",
+        "registry"
+      ],
+      "via_topics": [
+        "ai-agents",
+        "cli"
+      ],
+      "created_at": "2025-07-04T01:26:26Z",
+      "pushed_at": "2026-11-29T15:19:20Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "appwrite/appwrite",
+      "url": "https://github.com/appwrite/appwrite",
+      "score": 22.8,
+      "stars": 58638,
+      "language": "TypeScript",
+      "description": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "5 of your topics (android, docker, flutter, react)"
+        },
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+212 stars in 9d (~700 a month)"
+        },
+        {
+          "rule": "stars",
+          "points": 4.8,
+          "text": "58638 stars, top 21% in android"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "BSD-3-Clause licensed"
+        }
+      ],
+      "topics": [
+        "android",
+        "appwrite",
+        "backend",
+        "backend-as-a-service",
+        "docker",
+        "firebase",
+        "firewall",
+        "flutter",
+        "hosting",
+        "ios",
+        "javascript",
+        "nextjs",
+        "react",
+        "react-native",
+        "reactnative",
+        "self-hosted",
+        "selfhosted",
+        "supabase",
+        "swift",
+        "web"
+      ],
+      "via_topics": [
+        "react",
+        "android",
+        "flutter",
+        "self-hosted",
+        "docker"
+      ],
+      "created_at": "2019-04-08T16:36:25Z",
+      "pushed_at": "2026-11-29T15:31:19Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "unclecode/crawl4ai",
+      "url": "https://github.com/unclecode/crawl4ai",
+      "score": 22.7,
+      "stars": 88123,
+      "language": "Python",
+      "description": "Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a month, no card. Fully open source: this repo is the Apache-2.0 crawler that powers it, and you can self-host it.",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "3 of your topics (ai-agents, llm, mcp)"
+        },
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+529 stars in 9d (~1746 a month)"
+        },
+        {
+          "rule": "stars",
+          "points": 4.7,
+          "text": "88123 stars, top 22% in ai-agents"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 6d ago"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Apache-2.0 licensed"
+        }
+      ],
+      "topics": [
+        "ai",
+        "ai-agents",
+        "crawl4ai-cloud",
+        "crawler",
+        "data-extraction",
+        "llm",
+        "markdown",
+        "mcp",
+        "open-source",
+        "playwright",
+        "python",
+        "rag",
+        "scraper",
+        "web-crawler",
+        "web-crawling",
+        "web-scraping"
+      ],
+      "via_topics": [
+        "llm",
+        "ai-agents",
+        "mcp"
+      ],
+      "created_at": "2024-05-09T09:48:50Z",
+      "pushed_at": "2026-11-23T06:00:27Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "ClickHouse/ClickHouse",
+      "url": "https://github.com/ClickHouse/ClickHouse",
+      "score": 22.7,
+      "stars": 51236,
+      "language": "C++",
+      "description": "ClickHouse® is a real-time analytics database management system",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "3 of your topics (database, rust, self-hosted)"
+        },
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+198 stars in 9d (~654 a month)"
+        },
+        {
+          "rule": "stars",
+          "points": 4.7,
+          "text": "51236 stars, top 22% in database"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Apache-2.0 licensed"
+        }
+      ],
+      "topics": [
+        "ai",
+        "analytics",
+        "big-data",
+        "clickhouse",
+        "cloud-native",
+        "cpp",
+        "database",
+        "dbms",
+        "distributed",
+        "embedded",
+        "hacktoberfest",
+        "lakehouse",
+        "mpp",
+        "olap",
+        "rust",
+        "self-hosted",
+        "sql"
+      ],
+      "via_topics": [
+        "database",
+        "rust",
+        "self-hosted"
+      ],
+      "created_at": "2016-06-02T08:28:18Z",
+      "pushed_at": "2026-11-29T15:39:17Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "QwenLM/qwen-code",
+      "url": "https://github.com/QwenLM/qwen-code",
+      "score": 22.7,
+      "stars": 31030,
+      "language": "TypeScript",
+      "description": "An open-source AI coding agent that lives in your terminal.",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "4 of your topics (cli, llm, mcp, terminal)"
+        },
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+221 stars in 9d (~729 a month)"
+        },
+        {
+          "rule": "stars",
+          "points": 3.7,
+          "text": "31030 stars, top 39% in terminal"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Apache-2.0 licensed"
+        },
+        {
+          "rule": "affinity",
+          "points": 1,
+          "text": "like your stars: cli"
+        }
+      ],
+      "topics": [
+        "agentic",
+        "ai",
+        "ai-agent",
+        "ai-coding",
+        "cli",
+        "coding-agent",
+        "developer-tools",
+        "llm",
+        "mcp",
+        "qwen",
+        "terminal",
+        "typescript"
+      ],
+      "via_topics": [
+        "cli",
+        "terminal"
+      ],
+      "created_at": "2025-06-26T01:37:46Z",
+      "pushed_at": "2026-11-29T15:38:12Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "ratatui/ratatui",
+      "url": "https://github.com/ratatui/ratatui",
+      "score": 22.3,
+      "stars": 23467,
+      "language": "Rust",
+      "description": "A Rust crate for cooking up terminal user interfaces (TUIs) 👨🍳🐀 https://ratatui.rs",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "3 of your topics (cli, rust, terminal)"
+        },
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+97 stars in 9d (~320 a month)"
+        },
+        {
+          "rule": "stars",
+          "points": 3.3,
+          "text": "23467 stars, top 46% in cli"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        },
+        {
+          "rule": "affinity",
+          "points": 1,
+          "text": "like your stars: cli"
+        }
+      ],
+      "topics": [
+        "cli",
+        "ratatui",
+        "rust",
+        "terminal",
+        "terminal-user-interface",
+        "tui",
+        "widgets"
+      ],
+      "via_topics": [
+        "terminal"
+      ],
+      "created_at": "2023-02-12T21:56:20Z",
+      "pushed_at": "2026-11-28T21:53:02Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "openreplay/openreplay",
+      "url": "https://github.com/openreplay/openreplay",
+      "score": 22.3,
+      "stars": 13205,
+      "language": "TypeScript",
+      "description": "Session replay, cobrowsing and product analytics you can self-host. Best for reproducing issues and iterating on your product.",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "3 of your topics (devtools, react, svelte)"
+        },
+        {
+          "rule": "star_growth",
+          "points": 4.3,
+          "text": "+41 stars in 9d (~135 a month)"
+        },
+        {
+          "rule": "stars",
+          "points": 3,
+          "text": "13205 stars, top 50% in devtools"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 1d ago"
+        },
+        {
+          "rule": "affinity",
+          "points": 2,
+          "text": "like your stars: svelte"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "a license licensed"
+        }
+      ],
+      "topics": [
+        "analytics",
+        "angular",
+        "devtools",
+        "feature-flags",
+        "ios",
+        "javascript",
+        "nextjs",
+        "product-analytics",
+        "react",
+        "react-native",
+        "real-user-monitoring",
+        "session-replay",
+        "svelte",
+        "typescript",
+        "vue",
+        "web-vitals"
+      ],
+      "via_topics": [
+        "svelte",
+        "devtools"
+      ],
+      "created_at": "2021-04-29T12:15:50Z",
+      "pushed_at": "2026-11-27T17:17:02Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "godot-rust/gdext",
+      "url": "https://github.com/godot-rust/gdext",
+      "score": 22.2,
+      "stars": 5445,
+      "language": "Rust",
+      "description": "Rust bindings for Godot 4",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "3 of your topics (gamedev, godot, rust)"
+        },
+        {
+          "rule": "stars",
+          "points": 5.1,
+          "text": "5445 stars, top 16% in godot"
+        },
+        {
+          "rule": "star_growth",
+          "points": 4.1,
+          "text": "+33 stars in 9d (~112 a month)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 6d ago"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MPL-2.0 licensed"
+        }
+      ],
+      "topics": [
+        "game-development",
+        "gamedev",
+        "godot",
+        "rust"
+      ],
+      "via_topics": [
+        "godot"
+      ],
+      "created_at": "2022-07-06T22:34:36Z",
+      "pushed_at": "2026-11-22T17:04:03Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "AstrBotDevs/AstrBot",
+      "url": "https://github.com/AstrBotDevs/AstrBot",
+      "score": 22.1,
+      "stars": 47722,
+      "language": "Python",
+      "description": "AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature, and can be your openclaw alternative. ✨",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "3 of your topics (docker, llm, mcp)"
+        },
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+468 stars in 9d (~1545 a month)"
+        },
+        {
+          "rule": "stars",
+          "points": 4.1,
+          "text": "47722 stars, top 33% in docker"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "AGPL-3.0 licensed"
+        }
+      ],
+      "topics": [
+        "agent",
+        "ai",
+        "astrbot",
+        "chatbot",
+        "chatgpt",
+        "discord",
+        "docker",
+        "gemini",
+        "gpt",
+        "llama",
+        "llm",
+        "mcp",
+        "openai",
+        "python",
+        "qq",
+        "qqbot",
+        "telegram"
+      ],
+      "via_topics": [
+        "mcp",
+        "docker"
+      ],
+      "created_at": "2022-12-08T13:27:46Z",
+      "pushed_at": "2026-11-29T15:01:30Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "ente/ente",
+      "url": "https://github.com/ente/ente",
+      "score": 22.1,
+      "stars": 30632,
+      "language": "Dart",
+      "description": "💚 End-to-end encrypted cloud for everything.",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "4 of your topics (android, flutter, golang, privacy)"
+        },
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+327 stars in 9d (~1114 a month)"
+        },
+        {
+          "rule": "stars",
+          "points": 4.1,
+          "text": "30632 stars, top 33% in privacy"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "AGPL-3.0 licensed"
+        }
+      ],
+      "topics": [
+        "2fa",
+        "android",
+        "authy",
+        "e2ee",
+        "encryption",
+        "end-to-end-encryption",
+        "flutter",
+        "golang",
+        "google-photos",
+        "google-photos-alternative",
+        "ios",
+        "opensource",
+        "photos",
+        "privacy",
+        "privacy-tools",
+        "typescript",
+        "zero-knowledge"
+      ],
+      "via_topics": [
+        "privacy",
+        "flutter"
+      ],
+      "created_at": "2022-11-01T06:10:25Z",
+      "pushed_at": "2026-11-29T12:02:24Z",
+      "lang": "en",
+      "health": null
+    }
+  ]
+}
