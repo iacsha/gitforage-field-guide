@@ -107,6 +107,7 @@ site:
   repo: iacsha/gitforage-field-guide
   title: gitforage
   tag: beta
+  accounts: { api: "https://api.gitforage.dev" }
   url: https://gitforage.dev/
   # Cookieless visit counts (gitforage.goatcounter.com).
   # With personalize on, pack and topic picks are counted as GoatCounter events too.
@@ -154,3 +155,6 @@ site:
       - { id: homelab, name: Homelab, topics: [proxmox, self-hosted, homelab, docker, wireguard, backup] }
       - { id: smart-home, name: Smart home, topics: [home-assistant, zigbee, matter, esphome, mqtt] }
       - { id: healthcare-dev, name: Healthcare dev, topics: [hl7, fhir, dicom, mirth, ehr, interoperability] }
+
+feedback:
+  mode: local
