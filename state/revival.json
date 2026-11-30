@@ -1,11 +1,11 @@
 {
  "version": 1,
- "generated_at": "2026-11-29T15:38:10.444Z",
+ "generated_at": "2026-11-30T01:05:41.171Z",
  "items": [
   {
    "upstream": {
     "full_name": "react/create-react-app",
-    "stars": 103219,
+    "stars": 103217,
     "archived": false,
     "pushed_at": "2025-02-15T01:32:11Z",
     "topic": "react"
@@ -29,7 +29,7 @@
   {
    "upstream": {
     "full_name": "vercel/pkg",
-    "stars": 24288,
+    "stars": 24287,
     "archived": true,
     "pushed_at": "2024-01-03T01:38:16Z",
     "topic": "cli"
@@ -53,7 +53,7 @@
   {
    "upstream": {
     "full_name": "GitSquared/edex-ui",
-    "stars": 45040,
+    "stars": 45039,
     "archived": true,
     "pushed_at": "2021-10-19T22:38:47Z",
     "topic": "terminal"
@@ -146,7 +146,7 @@
   {
    "upstream": {
     "full_name": "trimstray/the-book-of-secret-knowledge",
-    "stars": 262299,
+    "stars": 262405,
     "archived": false,
     "pushed_at": "2024-11-19T14:00:38Z",
     "topic": "security"
@@ -191,7 +191,7 @@
   {
    "upstream": {
     "full_name": "FlowiseAI/Flowise",
-    "stars": 55601,
+    "stars": 55603,
     "archived": true,
     "pushed_at": "2026-08-13T12:38:19Z",
     "topic": "react"
@@ -297,8 +297,20 @@
    "at": "2026-11-21T02:23:29.460Z",
    "item": null
   },
+  "datawhalechina/llm-cookbook": {
+   "at": "2026-11-30T01:05:41.171Z",
+   "item": null
+  },
+  "davideuler/architecture.of.internet-product": {
+   "at": "2026-11-30T01:05:41.171Z",
+   "item": null
+  },
   "daytonaio/daytona": {
    "at": "2026-11-21T02:23:29.460Z",
+   "item": null
+  },
+  "deepseek-ai/janus": {
+   "at": "2026-11-30T01:05:41.171Z",
    "item": null
   },
   "digitalocean/nginxconfig.io": {
@@ -342,6 +354,10 @@
   },
   "eugeneyan/applied-ml": {
    "at": "2026-11-29T15:38:10.444Z",
+   "item": null
+  },
+  "fallibleinc/security-guide-for-developers": {
+   "at": "2026-11-30T01:05:41.171Z",
    "item": null
   },
   "faressoft/terminalizer": {
@@ -457,6 +473,10 @@
     "checked_at": "2026-11-21T01:44:22.686Z"
    }
   },
+  "goldbergyoni/javascript-testing-best-practices": {
+   "at": "2026-11-30T01:05:41.171Z",
+   "item": null
+  },
   "googlecontainertools/kaniko": {
    "at": "2026-11-21T02:13:27.654Z",
    "item": {
@@ -480,6 +500,10 @@
     "points_here": false,
     "checked_at": "2026-11-21T02:13:27.654Z"
    }
+  },
+  "gyoogle/tech-interview-for-developer": {
+   "at": "2026-11-30T01:05:41.171Z",
+   "item": null
   },
   "haizlin/fe-interview": {
    "at": "2026-11-29T15:38:10.444Z",
@@ -587,6 +611,10 @@
    "at": "2026-11-21T02:13:27.654Z",
    "item": null
   },
+  "nylas/nylas-mail": {
+   "at": "2026-11-30T01:05:41.171Z",
+   "item": null
+  },
   "p-e-w/heretic": {
    "at": "2026-11-29T15:38:10.444Z",
    "item": null
@@ -646,6 +674,14 @@
    "at": "2026-11-21T01:44:22.686Z",
    "item": null
   },
+  "sinaptik-ai/pandas-ai": {
+   "at": "2026-11-30T01:05:41.171Z",
+   "item": null
+  },
+  "transformeroptimus/superagi": {
+   "at": "2026-11-30T01:05:41.171Z",
+   "item": null
+  },
   "trimstray/the-book-of-secret-knowledge": {
    "at": "2026-11-21T02:23:29.460Z",
    "item": {
@@ -669,6 +705,10 @@
     "points_here": false,
     "checked_at": "2026-11-21T02:23:29.460Z"
    }
+  },
+  "vanna-ai/vanna": {
+   "at": "2026-11-30T01:05:41.171Z",
+   "item": null
   },
   "vercel/hyper": {
    "at": "2026-11-21T01:44:22.686Z",

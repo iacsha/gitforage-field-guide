@@ -1,0 +1,1981 @@
+{
+  "version": 1,
+  "date": "2026-11-30",
+  "mode": "contribute",
+  "generated_at": "2026-11-30T01:14:35.824Z",
+  "items": [
+    {
+      "full_name": "HaD0Yun/Doyunha-Gopeak",
+      "url": "https://github.com/HaD0Yun/Doyunha-Gopeak",
+      "score": 23.6,
+      "stars": 276,
+      "language": "TypeScript",
+      "description": "GoPeak — The most comprehensive MCP server for Godot Engine. 95+ tools: scene management, GDScript LSP, DAP debugger, screenshot capture, input injection, ClassDB introspection, CC0 asset library. npx gopeak",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "3 of your topics (gamedev, godot, mcp)"
+        },
+        {
+          "rule": "outside_prs",
+          "points": 5,
+          "text": "merged 9 outside PRs in 90 days"
+        },
+        {
+          "rule": "issue_response",
+          "points": 3,
+          "text": "answered 5 of 5 recent issues"
+        },
+        {
+          "rule": "recent_push",
+          "points": 2,
+          "text": "pushed 16d ago"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        },
+        {
+          "rule": "contributing",
+          "points": 1,
+          "text": "has a CONTRIBUTING guide"
+        },
+        {
+          "rule": "release",
+          "points": 1,
+          "text": "released v2.4.1 16d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 0.6,
+          "text": "~26 stars a month (new, 11 months ago, top 88% in godot)"
+        }
+      ],
+      "topics": [
+        "ai",
+        "ai-integration",
+        "ai-tools",
+        "claude",
+        "cursor",
+        "dap",
+        "debug-adapter-protocol",
+        "developer-tools",
+        "game-development",
+        "gamedev",
+        "gdscript",
+        "godot",
+        "godot-engine",
+        "godot4",
+        "gopeak",
+        "language-server",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "typescript"
+      ],
+      "via_topics": [
+        "godot"
+      ],
+      "created_at": "2026-01-11T09:16:06Z",
+      "pushed_at": "2026-11-13T09:58:44Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 9,
+        "issue_response": {
+          "answered": 5,
+          "total": 5
+        }
+      }
+    },
+    {
+      "full_name": "telemt/telemt",
+      "url": "https://github.com/telemt/telemt",
+      "score": 23.5,
+      "stars": 5833,
+      "language": "Rust",
+      "description": "MTProxy for Telegram on Rust + Tokio",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (privacy, rust)"
+        },
+        {
+          "rule": "outside_prs",
+          "points": 5,
+          "text": "merged 5 outside PRs in 90 days"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 3,
+          "text": "~524 stars a month (new, 11 months ago, top 40% in privacy)"
+        },
+        {
+          "rule": "issue_response",
+          "points": 2.3,
+          "text": "answered 6 of 8 recent issues"
+        },
+        {
+          "rule": "recent_push",
+          "points": 2,
+          "text": "pushed 14d ago"
+        },
+        {
+          "rule": "good_first_issue",
+          "points": 1.5,
+          "text": "1 help wanted"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "a license licensed"
+        },
+        {
+          "rule": "contributing",
+          "points": 1,
+          "text": "has a CONTRIBUTING guide"
+        },
+        {
+          "rule": "release",
+          "points": 1,
+          "text": "released 3.5.17 21d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 0.7,
+          "text": "docs: README, description"
+        }
+      ],
+      "topics": [
+        "aes-ctr",
+        "async",
+        "ja4",
+        "mtproto",
+        "mtproto-proxy",
+        "mtproxy",
+        "network",
+        "obfuscation",
+        "privacy",
+        "proxy",
+        "rust",
+        "rustls",
+        "socks5",
+        "telegram",
+        "tls",
+        "tokio",
+        "webview"
+      ],
+      "via_topics": [
+        "privacy"
+      ],
+      "created_at": "2025-12-30T02:00:23Z",
+      "pushed_at": "2026-11-15T10:31:31Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 5,
+        "issue_response": {
+          "answered": 6,
+          "total": 8
+        }
+      }
+    },
+    {
+      "full_name": "lklynet/aurral",
+      "url": "https://github.com/lklynet/aurral",
+      "score": 20.2,
+      "stars": 2578,
+      "language": "TypeScript",
+      "description": "Find new music, get it, and play it, all on your own server.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (docker, self-hosted)"
+        },
+        {
+          "rule": "outside_prs",
+          "points": 5,
+          "text": "merged 22 outside PRs in 90 days"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 2.2,
+          "text": "~243 stars a month (new, 11 months ago, top 57% in self-hosted)"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        },
+        {
+          "rule": "contributing",
+          "points": 1,
+          "text": "has a CONTRIBUTING guide"
+        },
+        {
+          "rule": "release",
+          "points": 1,
+          "text": "released v3.2.0 1d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1,
+          "text": "docs: README, description, homepage"
+        }
+      ],
+      "topics": [
+        "docker",
+        "jellyfin",
+        "lastfm",
+        "lidarr",
+        "music",
+        "music-discovery",
+        "musicbrainz",
+        "navidrome",
+        "plex",
+        "self-hosted",
+        "soulseek",
+        "spotify",
+        "subsonic",
+        "yt-dlp"
+      ],
+      "via_topics": [
+        "docker"
+      ],
+      "created_at": "2026-01-15T20:27:08Z",
+      "pushed_at": "2026-11-29T22:53:20Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 22,
+        "issue_response": {
+          "answered": 0,
+          "total": 0
+        }
+      }
+    },
+    {
+      "full_name": "rootprint/rootprint",
+      "url": "https://github.com/rootprint/rootprint",
+      "score": 19,
+      "stars": 452,
+      "language": "Svelte",
+      "description": "Open-source, self-hosted logs and traces with full-text search directly on S3-compatible object storage.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (self-hosted, svelte)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 3d ago"
+        },
+        {
+          "rule": "issue_response",
+          "points": 3,
+          "text": "answered 4 of 4 recent issues"
+        },
+        {
+          "rule": "affinity",
+          "points": 1.5,
+          "text": "like your stars: svelte"
+        },
+        {
+          "rule": "outside_prs",
+          "points": 1,
+          "text": "merged 1 outside PR in 90 days"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Apache-2.0 licensed"
+        },
+        {
+          "rule": "contributing",
+          "points": 1,
+          "text": "has a CONTRIBUTING guide"
+        },
+        {
+          "rule": "release",
+          "points": 1,
+          "text": "released v0.4.7 17d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 0.5,
+          "text": "~51 stars a month (new, 9 months ago, top 91% in self-hosted)"
+        }
+      ],
+      "topics": [
+        "full-text-search",
+        "hono",
+        "log-management",
+        "log-search",
+        "logging",
+        "object-storage",
+        "observability",
+        "opentelemetry",
+        "quickwit",
+        "s3",
+        "self-hosted",
+        "svelte",
+        "sveltekit",
+        "traces",
+        "tracing"
+      ],
+      "via_topics": [
+        "svelte"
+      ],
+      "created_at": "2026-03-06T21:09:08Z",
+      "pushed_at": "2026-11-26T06:16:03Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 1,
+        "issue_response": {
+          "answered": 4,
+          "total": 4
+        }
+      }
+    },
+    {
+      "full_name": "off-grid-ai/OGAM",
+      "url": "https://github.com/off-grid-ai/OGAM",
+      "score": 18.1,
+      "stars": 3680,
+      "language": "TypeScript",
+      "description": "The Swiss Army Knife of Offline AI. Chat, see, speak, and generate images on your phone or Mac — GGUF LLMs, vision, Whisper speech-to-text, Stable Diffusion, tool calling, and local-network servers. Runs on your CPU, GPU, or NPU. No account, no API key, zero data leaves your device.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (android, mcp)"
+        },
+        {
+          "rule": "outside_prs",
+          "points": 4,
+          "text": "merged 4 outside PRs in 90 days"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 1d ago"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 2.1,
+          "text": "~363 stars a month (new, 10 months ago, top 59% in android)"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        },
+        {
+          "rule": "release",
+          "points": 1,
+          "text": "released v0.0.128-beta.1 1d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1,
+          "text": "docs: README, description, homepage"
+        }
+      ],
+      "topics": [
+        "android",
+        "edge-ai",
+        "gguf",
+        "ios",
+        "llama-cpp",
+        "local-ai",
+        "macos",
+        "mcp",
+        "mobile-ai",
+        "offline-ai",
+        "offline-llm",
+        "ondevice",
+        "ondevice-ai",
+        "privacy-first",
+        "react-native",
+        "stable-diffusion-android",
+        "tool-calling",
+        "vision-language-model",
+        "whisper-android",
+        "whisper-cpp"
+      ],
+      "via_topics": [
+        "android"
+      ],
+      "created_at": "2026-01-29T11:00:58Z",
+      "pushed_at": "2026-11-28T05:56:08Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 4,
+        "issue_response": {
+          "answered": 1,
+          "total": 2
+        }
+      }
+    },
+    {
+      "full_name": "datadrivenconstruction/OpenConstructionERP",
+      "url": "https://github.com/datadrivenconstruction/OpenConstructionERP",
+      "score": 18.1,
+      "stars": 1522,
+      "language": "TypeScript",
+      "description": "Open-source construction ERP - BOQ, PDF/CAD/BIM takeoff, AI cost matching, 293 guided cases. 120,000+ priced positions, 44 languages, 190+ modules, cost data for 40+ markets. AGPL-3.0. pip install openconstructionerp",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (postgresql, self-hosted)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "issue_response",
+          "points": 3,
+          "text": "answered 27 of 27 recent issues"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 2.1,
+          "text": "~189 stars a month (new, 8 months ago, top 58% in postgresql)"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "AGPL-3.0 licensed"
+        },
+        {
+          "rule": "contributing",
+          "points": 1,
+          "text": "has a CONTRIBUTING guide"
+        },
+        {
+          "rule": "release",
+          "points": 1,
+          "text": "released v20.5.1 1d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1,
+          "text": "docs: README, description, homepage"
+        }
+      ],
+      "topics": [
+        "ai",
+        "bim",
+        "boq",
+        "cad",
+        "construction",
+        "construction-estimating",
+        "construction-management",
+        "cost-estimation",
+        "cost-management",
+        "din276",
+        "erp",
+        "fastapi",
+        "gaeb",
+        "ifc",
+        "open-source",
+        "postgresql",
+        "python",
+        "quantity-surveying",
+        "self-hosted",
+        "takeoff"
+      ],
+      "via_topics": [
+        "postgresql"
+      ],
+      "created_at": "2026-04-02T14:59:02Z",
+      "pushed_at": "2026-11-30T00:51:24Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 0,
+        "issue_response": {
+          "answered": 27,
+          "total": 27
+        }
+      }
+    },
+    {
+      "full_name": "esengine/estella",
+      "url": "https://github.com/esengine/estella",
+      "score": 18.1,
+      "stars": 1330,
+      "language": "TypeScript",
+      "description": "A fast 2D and 3D game engine — TypeScript SDK, C++/WebAssembly core, visual editor. Ship one project to web, desktop, WeChat MiniGames, playable ads, and native Android / iOS.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (android, gamedev)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "issue_response",
+          "points": 3,
+          "text": "answered 3 of 3 recent issues"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 2.1,
+          "text": "~130 stars a month (new, 10 months ago, top 58% in gamedev)"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Apache-2.0 licensed"
+        },
+        {
+          "rule": "contributing",
+          "points": 1,
+          "text": "has a CONTRIBUTING guide"
+        },
+        {
+          "rule": "release",
+          "points": 1,
+          "text": "released v0.120.0 today"
+        },
+        {
+          "rule": "readme",
+          "points": 1,
+          "text": "docs: README, description, homepage"
+        }
+      ],
+      "topics": [
+        "2d-game-engine",
+        "3d",
+        "3d-game-engine",
+        "android",
+        "cpp",
+        "ecs",
+        "game-editor",
+        "game-engine",
+        "gamedev",
+        "ios",
+        "typescript",
+        "webassembly",
+        "webgl",
+        "webgpu",
+        "wechat-minigame"
+      ],
+      "via_topics": [
+        "gamedev"
+      ],
+      "created_at": "2026-01-25T07:34:59Z",
+      "pushed_at": "2026-11-30T01:04:19Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 0,
+        "issue_response": {
+          "answered": 3,
+          "total": 3
+        }
+      }
+    },
+    {
+      "full_name": "six2dez/burp-ai-agent",
+      "url": "https://github.com/six2dez/burp-ai-agent",
+      "score": 17.8,
+      "stars": 1609,
+      "language": "Kotlin",
+      "description": "Burp Suite extension that adds built-in MCP tooling, AI-assisted analysis, privacy controls, passive and active scanning and more",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "3 of your topics (llm, mcp, security)"
+        },
+        {
+          "rule": "issue_response",
+          "points": 2.7,
+          "text": "answered 8 of 9 recent issues"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 1.1,
+          "text": "~158 stars a month (new, 10 months ago, top 79% in llm)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 1,
+          "text": "pushed 39d ago"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        },
+        {
+          "rule": "contributing",
+          "points": 1,
+          "text": "has a CONTRIBUTING guide"
+        },
+        {
+          "rule": "release",
+          "points": 1,
+          "text": "released v1.1.0 42d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1,
+          "text": "docs: README, description, homepage"
+        }
+      ],
+      "topics": [
+        "ai",
+        "appsec",
+        "bugbounty",
+        "burp",
+        "burp-extensions",
+        "burp-plugin",
+        "burp-suite",
+        "hacking",
+        "kotlin",
+        "llm",
+        "mcp",
+        "pentesting",
+        "security",
+        "web-security"
+      ],
+      "via_topics": [
+        "security"
+      ],
+      "created_at": "2026-01-27T17:44:17Z",
+      "pushed_at": "2026-10-21T18:53:38Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 0,
+        "issue_response": {
+          "answered": 8,
+          "total": 9
+        }
+      }
+    },
+    {
+      "full_name": "Glade-tool/glade-mcp",
+      "url": "https://github.com/Glade-tool/glade-mcp",
+      "score": 17.5,
+      "stars": 199,
+      "language": "C#",
+      "description": "Connect any MCP-compatible AI client (Claude Code, Cursor, Windsurf) to Unity or Godot. 275+ granular tools, an editor aware system prompt, game design document project context, script semantic search, and skill calibration.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "4 of your topics (gamedev, godot, llm, mcp)"
+        },
+        {
+          "rule": "issue_response",
+          "points": 3,
+          "text": "answered 3 of 3 recent issues"
+        },
+        {
+          "rule": "recent_push",
+          "points": 2,
+          "text": "pushed 28d ago"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        },
+        {
+          "rule": "release",
+          "points": 1,
+          "text": "released godot-v0.7.14 39d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 0.5,
+          "text": "~25 stars a month (new, 8 months ago, top 91% in godot)"
+        }
+      ],
+      "topics": [
+        "ai",
+        "ai-tools",
+        "claude",
+        "cursor",
+        "game-development",
+        "gamedev",
+        "gemini",
+        "godot",
+        "godot-engine",
+        "llm",
+        "mcp",
+        "model-context-protocol",
+        "openai",
+        "unity",
+        "unity-editor",
+        "unity-engine",
+        "unity3d",
+        "vscode",
+        "windsurf"
+      ],
+      "via_topics": [
+        "godot"
+      ],
+      "created_at": "2026-04-08T00:49:55Z",
+      "pushed_at": "2026-11-01T21:08:34Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 0,
+        "issue_response": {
+          "answered": 3,
+          "total": 3
+        }
+      }
+    },
+    {
+      "full_name": "tugcantopaloglu/godot-mcp",
+      "url": "https://github.com/tugcantopaloglu/godot-mcp",
+      "score": 16.6,
+      "stars": 544,
+      "language": "TypeScript",
+      "description": "MCP server for full Godot 4.x engine control: 157 tools for AI-driven game development (GDScript and C#/.NET). Tested with Godot 4.7.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (godot, mcp)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 1d ago"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 2.1,
+          "text": "~56 stars a month (new, 10 months ago, top 58% in godot)"
+        },
+        {
+          "rule": "issue_response",
+          "points": 1.8,
+          "text": "answered 11 of 18 recent issues"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        },
+        {
+          "rule": "contributing",
+          "points": 1,
+          "text": "has a CONTRIBUTING guide"
+        },
+        {
+          "rule": "release",
+          "points": 1,
+          "text": "released v3.2.1 1d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 0.7,
+          "text": "docs: README, description"
+        }
+      ],
+      "topics": [
+        "ai",
+        "automation",
+        "csharp",
+        "dotnet",
+        "game-development",
+        "gdscript",
+        "godot",
+        "godot-engine",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "typescript"
+      ],
+      "via_topics": [
+        "godot"
+      ],
+      "created_at": "2026-02-08T12:00:02Z",
+      "pushed_at": "2026-11-28T09:49:30Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 0,
+        "issue_response": {
+          "answered": 11,
+          "total": 18
+        }
+      }
+    },
+    {
+      "full_name": "orneryd/NornicDB",
+      "url": "https://github.com/orneryd/NornicDB",
+      "score": 15,
+      "stars": 938,
+      "language": "Go",
+      "description": "Nornicdb is a distributed low-latency, Graph+Vector, Temporal MVCC with all sub-ms HNSW search, graph traversal, and writes. Using Neo4j Bolt/Cypher and qdrant's gRPC means you can switch with no changes while adding intelligent features like schemas, managed embeddings, reranking+llm, GPU accel, Auto-TLP, Policy-based Memory Decay, and MCP server.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (database, golang)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 2.3,
+          "text": "~79 stars a month (new, 12 months ago, top 54% in database)"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        },
+        {
+          "rule": "contributing",
+          "points": 1,
+          "text": "has a CONTRIBUTING guide"
+        },
+        {
+          "rule": "release",
+          "points": 1,
+          "text": "released v1.5.2-hotfix 5d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 0.7,
+          "text": "docs: README, description"
+        }
+      ],
+      "topics": [
+        "bolt",
+        "cypher",
+        "database",
+        "enterprise-solutions",
+        "golang",
+        "graph-rag",
+        "graphql",
+        "hnsw",
+        "local-llm",
+        "mcp-server",
+        "memoryos",
+        "mvcc",
+        "neo4j",
+        "openai-api",
+        "qdrant-vector-database",
+        "snapshot-isolation",
+        "tlp",
+        "vector-database",
+        "vector-search"
+      ],
+      "via_topics": [
+        "database"
+      ],
+      "created_at": "2025-12-06T15:46:33Z",
+      "pushed_at": "2026-11-30T01:03:51Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 0,
+        "issue_response": {
+          "answered": 0,
+          "total": 0
+        }
+      }
+    },
+    {
+      "full_name": "pgplex/pgtui",
+      "url": "https://github.com/pgplex/pgtui",
+      "score": 14.4,
+      "stars": 324,
+      "language": "Go",
+      "description": "A simple terminal UI for PostgreSQL, written in Go with Bubble Tea",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "4 of your topics (cli, database, postgresql, terminal)"
+        },
+        {
+          "rule": "affinity",
+          "points": 1.8,
+          "text": "like your stars: go, cli"
+        },
+        {
+          "rule": "issue_response",
+          "points": 1.1,
+          "text": "answered 4 of 11 recent issues"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Apache-2.0 licensed"
+        },
+        {
+          "rule": "readme",
+          "points": 0.7,
+          "text": "docs: README, description"
+        },
+        {
+          "rule": "release",
+          "points": 0.5,
+          "text": "released v0.3.0 6 months ago"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 0.3,
+          "text": "~27 stars a month (new, 12 months ago, top 94% in postgresql)"
+        }
+      ],
+      "topics": [
+        "cli",
+        "database",
+        "go",
+        "postgresql",
+        "terminal",
+        "tui"
+      ],
+      "via_topics": [
+        "database"
+      ],
+      "created_at": "2025-12-01T09:36:49Z",
+      "pushed_at": "2026-08-14T09:52:37Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 0,
+        "issue_response": {
+          "answered": 4,
+          "total": 11
+        }
+      }
+    },
+    {
+      "full_name": "hutchpd/AI-Medical-Scribe",
+      "url": "https://github.com/hutchpd/AI-Medical-Scribe",
+      "score": 13.5,
+      "stars": 18,
+      "language": "JavaScript",
+      "description": "Local-first AI medical scribe running entirely in the browser using Chrome built-in AI (no backend)",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "3 of your topics (fhir, llm, privacy)"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 2.3,
+          "text": "~2 stars a month (new, 9 months ago, top 56% in fhir)"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        },
+        {
+          "rule": "readme",
+          "points": 0.7,
+          "text": "docs: README, description"
+        },
+        {
+          "rule": "release",
+          "points": 0.5,
+          "text": "released V.1.1 9 months ago"
+        }
+      ],
+      "topics": [
+        "ai",
+        "ambient",
+        "avt",
+        "browser-app",
+        "chrome-ai",
+        "fhir",
+        "healthcare",
+        "llm",
+        "local-first",
+        "medical",
+        "medical-scribe",
+        "on-device-ai",
+        "privacy",
+        "speech-recognition",
+        "speech-to-text",
+        "summarization"
+      ],
+      "via_topics": [
+        "fhir"
+      ],
+      "created_at": "2026-03-17T16:36:46Z",
+      "pushed_at": "2026-05-22T11:16:22Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 0,
+        "issue_response": {
+          "answered": 0,
+          "total": 0
+        }
+      }
+    },
+    {
+      "full_name": "godot-fun/gai",
+      "url": "https://github.com/godot-fun/gai",
+      "score": 13,
+      "stars": 244,
+      "language": "GDScript",
+      "description": "An AI coding agent built in Godot.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (cli, godot)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 1.6,
+          "text": "~44 stars a month (new, 6 months ago, top 69% in godot)"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        },
+        {
+          "rule": "readme",
+          "points": 0.7,
+          "text": "docs: README, description"
+        },
+        {
+          "rule": "affinity",
+          "points": 0.7,
+          "text": "like your stars: cli"
+        }
+      ],
+      "topics": [
+        "agent",
+        "ai",
+        "cli",
+        "framework",
+        "gdscript",
+        "godot",
+        "python",
+        "skills"
+      ],
+      "via_topics": [
+        "godot"
+      ],
+      "created_at": "2026-06-15T02:48:51Z",
+      "pushed_at": "2026-11-29T14:49:22Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 0,
+        "issue_response": {
+          "answered": 1,
+          "total": 1
+        }
+      }
+    },
+    {
+      "full_name": "gitsense/smart-ripgrep",
+      "url": "https://github.com/gitsense/smart-ripgrep",
+      "score": 12.8,
+      "stars": 4,
+      "language": "Rust",
+      "description": "ripgrep recursively searches directories for a regex pattern while respecting your gitignore",
+      "sources": [
+        "fork"
+      ],
+      "reasons": [
+        {
+          "rule": "fork_ahead",
+          "points": 7.6,
+          "text": "live fork of BurntSushi/ripgrep: 13 commits ahead, 165 behind"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 3.9,
+          "text": "4 stars since 6 months ago (new, 6 months ago, top 22% of this run)"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Unlicense licensed"
+        },
+        {
+          "rule": "readme",
+          "points": 0.3,
+          "text": "docs: description"
+        }
+      ],
+      "topics": [],
+      "via_topics": [],
+      "created_at": "2026-06-05T18:33:43Z",
+      "pushed_at": "2026-07-29T16:53:25Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 0,
+        "issue_response": {
+          "answered": 0,
+          "total": 0
+        }
+      }
+    },
+    {
+      "full_name": "almeidazs/better-drizzle",
+      "url": "https://github.com/almeidazs/better-drizzle",
+      "score": 12,
+      "stars": 394,
+      "language": "TypeScript",
+      "description": "ORM, but better",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (database, postgresql)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 5d ago"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 2,
+          "text": "~74 stars a month (new, 5 months ago, top 61% in database)"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Apache-2.0 licensed"
+        }
+      ],
+      "topics": [
+        "better",
+        "better-drizzle",
+        "database",
+        "drizzle",
+        "drizzle-orm",
+        "mysql",
+        "neon",
+        "nodejs",
+        "orm",
+        "postgresql",
+        "sqlite",
+        "typescript"
+      ],
+      "via_topics": [
+        "database"
+      ],
+      "created_at": "2026-06-22T16:12:45Z",
+      "pushed_at": "2026-11-25T00:18:57Z",
+      "lang": "und",
+      "health": null
+    },
+    {
+      "full_name": "getnao/nao",
+      "url": "https://github.com/getnao/nao",
+      "score": 11.9,
+      "stars": 2046,
+      "language": "TypeScript",
+      "description": "👾 nao is the #1 open source agentic BI. (1) Create context with nao-core cli, (2) deploy nao chat interface for everyone",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (postgresql, self-hosted)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 1.9,
+          "text": "~184 stars a month (new, 11 months ago, top 63% in postgresql)"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "a license licensed"
+        }
+      ],
+      "topics": [
+        "agentic-analytics",
+        "analytics",
+        "analytics-engineering",
+        "bigquery",
+        "business-intelligence",
+        "chat-with-your-data",
+        "context-engineering",
+        "data",
+        "data-analysis",
+        "data-analyst",
+        "data-engineering",
+        "databricks",
+        "postgresql",
+        "self-hosted",
+        "slack-bot",
+        "slackbot",
+        "snowflake",
+        "sql",
+        "text-to-sql"
+      ],
+      "via_topics": [
+        "postgresql"
+      ],
+      "created_at": "2025-12-30T18:33:25Z",
+      "pushed_at": "2026-11-29T14:02:45Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "kulikov0/whitelist-bypass",
+      "url": "https://github.com/kulikov0/whitelist-bypass",
+      "score": 11.9,
+      "stars": 1862,
+      "language": "Go",
+      "description": "Tunneling data over webrtc to bypass censorship",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (golang, security)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 2,
+          "text": "pushed 12d ago"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 1.8,
+          "text": "~219 stars a month (new, 9 months ago, top 64% in golang)"
+        },
+        {
+          "rule": "affinity",
+          "points": 1.1,
+          "text": "like your stars: go"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        }
+      ],
+      "topics": [
+        "anticensorship",
+        "go",
+        "golang",
+        "security",
+        "tunneling"
+      ],
+      "via_topics": [
+        "security"
+      ],
+      "created_at": "2026-03-19T15:58:14Z",
+      "pushed_at": "2026-11-17T12:50:50Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "ravindu644/Droidspaces-OSS",
+      "url": "https://github.com/ravindu644/Droidspaces-OSS",
+      "score": 11.8,
+      "stars": 2649,
+      "language": "Kotlin",
+      "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (android, docker)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 5d ago"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 1.8,
+          "text": "~280 stars a month (new, 9 months ago, top 64% in docker)"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "GPL-3.0 licensed"
+        }
+      ],
+      "topics": [
+        "android",
+        "containerization",
+        "docker",
+        "droidspaces",
+        "kernelsu",
+        "lxc",
+        "namespaces",
+        "rooting"
+      ],
+      "via_topics": [
+        "docker"
+      ],
+      "created_at": "2026-02-18T13:42:14Z",
+      "pushed_at": "2026-11-24T11:37:18Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "kitsumed/ShizuCallRecorder",
+      "url": "https://github.com/kitsumed/ShizuCallRecorder",
+      "score": 11.8,
+      "stars": 2212,
+      "language": "Kotlin",
+      "description": "ShizuCallRecorder empowers ADB through Shizuku to record phone calls on non-rooted device! Free, no ads or telemetry.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (android, privacy)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 1.8,
+          "text": "~333 stars a month (new, 7 months ago, top 64% in privacy)"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "GPL-3.0 licensed"
+        }
+      ],
+      "topics": [
+        "adb",
+        "android",
+        "call-recorder",
+        "call-recording",
+        "callrecorder",
+        "foss",
+        "no-root",
+        "privacy",
+        "shizuku"
+      ],
+      "via_topics": [
+        "privacy"
+      ],
+      "created_at": "2026-05-14T20:18:11Z",
+      "pushed_at": "2026-11-29T02:20:14Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "Tejas-TA/predikit",
+      "url": "https://github.com/Tejas-TA/predikit",
+      "score": 11.8,
+      "stars": 983,
+      "language": "Python",
+      "description": "The missing bridge between your ML models and your AI agents.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (llm, machine-learning)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 3d ago"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 1.8,
+          "text": "~157 stars a month (new, 6 months ago, top 64% in machine-learning)"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        }
+      ],
+      "topics": [
+        "agents",
+        "langchain",
+        "llm",
+        "machine-learning",
+        "model-serving",
+        "openai",
+        "pydantic",
+        "python",
+        "sklearn",
+        "snowflake",
+        "xgboost"
+      ],
+      "via_topics": [
+        "machine-learning"
+      ],
+      "created_at": "2026-05-25T20:26:22Z",
+      "pushed_at": "2026-11-26T16:34:39Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "royalbhati/sqltoerdiagram",
+      "url": "https://github.com/royalbhati/sqltoerdiagram",
+      "score": 11.8,
+      "stars": 728,
+      "language": "HTML",
+      "description": "ER diagram generator. Paste CREATE TABLE statements and get a clean, interactive ERD — runs 100% in your browser, nothing uploaded",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (database, postgresql)"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 2.8,
+          "text": "~130 stars a month (new, 6 months ago, top 44% in database)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 2,
+          "text": "pushed 8d ago"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        }
+      ],
+      "topics": [
+        "data-modeling",
+        "database",
+        "database-schema",
+        "dbdiagram",
+        "dbml",
+        "developer-tools",
+        "diagram",
+        "entity-relationship-diagram",
+        "er-diagram",
+        "erd",
+        "mysql",
+        "open-source",
+        "postgresql",
+        "schema",
+        "sql",
+        "sql-parser",
+        "sqlite",
+        "vanilla-js",
+        "visualization",
+        "vite"
+      ],
+      "via_topics": [
+        "database"
+      ],
+      "created_at": "2026-06-14T04:12:26Z",
+      "pushed_at": "2026-11-21T08:11:40Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "matrixorigin/memoria",
+      "url": "https://github.com/matrixorigin/memoria",
+      "score": 11.8,
+      "stars": 631,
+      "language": "Rust",
+      "description": "Secure memory management for AI Agents • Ensures data integrity • Reduces hallucinations • Maintains consistent long-term context",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (database, llm)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 3d ago"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 1.8,
+          "text": "~71 stars a month (new, 9 months ago, top 64% in database)"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Apache-2.0 licensed"
+        }
+      ],
+      "topics": [
+        "agent",
+        "ai",
+        "database",
+        "llm",
+        "memory",
+        "storage"
+      ],
+      "via_topics": [
+        "database"
+      ],
+      "created_at": "2026-03-09T23:44:24Z",
+      "pushed_at": "2026-11-26T03:35:41Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "ombharatiya/ai-system-design-guide",
+      "url": "https://github.com/ombharatiya/ai-system-design-guide",
+      "score": 11.7,
+      "stars": 4656,
+      "language": null,
+      "description": "AI system design guide for engineers building production AI systems and evals.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (llm, machine-learning)"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 2.7,
+          "text": "~401 stars a month (new, 12 months ago, top 46% in machine-learning)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 2,
+          "text": "pushed 19d ago"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        }
+      ],
+      "topics": [
+        "agentic-ai",
+        "agentic-workflow",
+        "ai",
+        "ai-jobs",
+        "artificial-intelligence",
+        "aws",
+        "azure",
+        "claude",
+        "evals",
+        "forward-deployed-engineer",
+        "gemini",
+        "gen-ai",
+        "interview",
+        "interview-questions",
+        "llm",
+        "machine-learning",
+        "natural-language-processing",
+        "open-ai",
+        "rag",
+        "system-design-interview"
+      ],
+      "via_topics": [
+        "machine-learning"
+      ],
+      "created_at": "2025-12-16T11:05:49Z",
+      "pushed_at": "2026-11-10T14:40:19Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "sthagen/BurntSushi-ripgrep",
+      "url": "https://github.com/sthagen/BurntSushi-ripgrep",
+      "score": 11.7,
+      "stars": 1,
+      "language": "Rust",
+      "description": "ripgrep recursively searches directories for a regex pattern",
+      "sources": [
+        "fork"
+      ],
+      "reasons": [
+        {
+          "rule": "fork_ahead",
+          "points": 10,
+          "text": "live fork of BurntSushi/ripgrep: 159 commits ahead, 94 behind"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Unlicense licensed"
+        },
+        {
+          "rule": "stars",
+          "points": 0.7,
+          "text": "1 star, top 84% of this run"
+        }
+      ],
+      "topics": [],
+      "via_topics": [],
+      "created_at": "2019-11-07T17:11:18Z",
+      "pushed_at": "2026-08-09T07:13:15Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "sealambda/chironium",
+      "url": "https://github.com/sealambda/chironium",
+      "score": 11.6,
+      "stars": 14,
+      "language": "TypeScript",
+      "description": "Open-source practice management for health and wellness professionals, built on HL7 FHIR.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (fhir, react)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 1.6,
+          "text": "~1 stars a month (new, 11 months ago, top 69% in fhir)"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "AGPL-3.0 licensed"
+        }
+      ],
+      "topics": [
+        "agpl",
+        "ash-framework",
+        "elixir",
+        "fhir",
+        "graphql",
+        "healthcare",
+        "nutrition",
+        "phoenix",
+        "practice-management",
+        "react"
+      ],
+      "via_topics": [
+        "fhir"
+      ],
+      "created_at": "2026-01-17T16:59:02Z",
+      "pushed_at": "2026-11-30T00:54:41Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "raiyanyahya/how-to-train-your-gpt",
+      "url": "https://github.com/raiyanyahya/how-to-train-your-gpt",
+      "score": 11.4,
+      "stars": 4193,
+      "language": "Jupyter Notebook",
+      "description": "Build a modern LLM from scratch. Every line commented. Explained like we are five.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (llm, machine-learning)"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 3.4,
+          "text": "~599 stars a month (new, 7 months ago, top 33% in machine-learning)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 1,
+          "text": "pushed 34d ago"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        }
+      ],
+      "topics": [
+        "attention-mechanism",
+        "deep-learning",
+        "educational",
+        "from-scratch",
+        "gpt",
+        "language-model",
+        "llama",
+        "llm",
+        "machine-learning",
+        "natural-language-processing",
+        "python",
+        "pytorch",
+        "tokenisation",
+        "transformers",
+        "tutorial"
+      ],
+      "via_topics": [
+        "machine-learning"
+      ],
+      "created_at": "2026-05-03T21:41:33Z",
+      "pushed_at": "2026-10-26T19:31:31Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "storytold/vectorcraft",
+      "url": "https://github.com/storytold/vectorcraft",
+      "score": 11.3,
+      "stars": 12201,
+      "language": "Rust",
+      "description": "VectorCraft: An open-source vector art tool written from scratch in pure Rust",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "star_velocity",
+          "points": 4.3,
+          "text": "~6101 stars a month (new, 2 months ago, top 15% in rust)"
+        },
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic rust"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Apache-2.0 licensed"
+        }
+      ],
+      "topics": [
+        "art",
+        "rust",
+        "rust-lang",
+        "svg",
+        "svg-editor",
+        "vector-graphics"
+      ],
+      "via_topics": [
+        "rust"
+      ],
+      "created_at": "2026-09-30T13:43:03Z",
+      "pushed_at": "2026-11-30T00:30:43Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "lnkiai/m3e-canvas",
+      "url": "https://github.com/lnkiai/m3e-canvas",
+      "score": 11.3,
+      "stars": 10984,
+      "language": "TypeScript",
+      "description": "Sketch Material 3 Expressive screens in the browser and turn them into vibe-coding prompts.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "star_velocity",
+          "points": 4.3,
+          "text": "~3745 stars a month (new, 3 months ago, top 15% in react)"
+        },
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic react"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 4d ago"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        }
+      ],
+      "topics": [
+        "design-tool",
+        "material-3-expressive",
+        "material-design",
+        "material3",
+        "nextjs",
+        "prompt",
+        "react",
+        "vibe-coding"
+      ],
+      "via_topics": [
+        "react"
+      ],
+      "created_at": "2026-09-02T04:36:34Z",
+      "pushed_at": "2026-11-25T05:14:27Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "ahwootech/BRUTAL",
+      "url": "https://github.com/ahwootech/BRUTAL",
+      "score": 11.3,
+      "stars": 2578,
+      "language": "C#",
+      "description": "A free, open source C# framework for making games, or your own game engine. Direct access to native APIs and Vulkan, with the low-level libraries around them. The foundation under Kitten Space Agency and RimWorld's Waylith engine.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "star_velocity",
+          "points": 4.3,
+          "text": "~1681 stars a month (new, 46d ago, top 14% in gamedev)"
+        },
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic gamedev"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "a license licensed"
+        }
+      ],
+      "topics": [
+        "csharp",
+        "dotnet",
+        "game-engine",
+        "gamedev",
+        "vulkan"
+      ],
+      "via_topics": [
+        "gamedev"
+      ],
+      "created_at": "2026-10-14T19:33:56Z",
+      "pushed_at": "2026-11-29T23:58:16Z",
+      "lang": "en",
+      "health": null
+    }
+  ]
+}
