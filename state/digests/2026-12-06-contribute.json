@@ -1,0 +1,1984 @@
+{
+  "version": 1,
+  "date": "2026-12-06",
+  "mode": "contribute",
+  "generated_at": "2026-12-06T15:53:21.658Z",
+  "items": [
+    {
+      "full_name": "seeARMS/keystone",
+      "url": "https://github.com/seeARMS/keystone",
+      "score": 27.4,
+      "stars": 1152,
+      "language": "Python",
+      "description": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "3 of your topics (home-assistant, homelab, self-hosted)"
+        },
+        {
+          "rule": "outside_prs",
+          "points": 5,
+          "text": "merged 26 outside PRs in 90 days"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 4.9,
+          "text": "~4937 stars a month (new, 4d ago, top 2% in homelab)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "good_first_issue",
+          "points": 1.5,
+          "text": "2 help wanted"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Apache-2.0 licensed"
+        },
+        {
+          "rule": "contributing",
+          "points": 1,
+          "text": "has a CONTRIBUTING guide"
+        },
+        {
+          "rule": "release",
+          "points": 1,
+          "text": "released v0.1.9 today"
+        },
+        {
+          "rule": "readme",
+          "points": 1,
+          "text": "docs: README, description, homepage"
+        }
+      ],
+      "topics": [
+        "ai-key",
+        "computer-vision",
+        "home-assistant",
+        "homelab",
+        "local-ai",
+        "nvr",
+        "ollama",
+        "onvif",
+        "pgvector",
+        "proxmox",
+        "security-camera",
+        "self-hosted",
+        "ubiquiti",
+        "unifi",
+        "unifi-protect",
+        "unraid"
+      ],
+      "via_topics": [
+        "homelab",
+        "home-assistant"
+      ],
+      "created_at": "2026-12-01T19:40:17Z",
+      "pushed_at": "2026-12-06T15:34:44Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 26,
+        "issue_response": {
+          "answered": 0,
+          "total": 0
+        }
+      }
+    },
+    {
+      "full_name": "K9i-0/sozoro",
+      "url": "https://github.com/K9i-0/sozoro",
+      "score": 25.7,
+      "stars": 1126,
+      "language": "Dart",
+      "description": "Self-hosted, mobile-first ADE (Agentic Development Environment) for Codex, Claude, and Antigravity — run agents on your machine and work from iPhone, Android, iPad, and Mac",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "4 of your topics (android, cli, flutter, self-hosted)"
+        },
+        {
+          "rule": "outside_prs",
+          "points": 5,
+          "text": "merged 37 outside PRs in 90 days"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "issue_response",
+          "points": 3,
+          "text": "answered 5 of 5 recent issues"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 1,
+          "text": "~111 stars a month (new, 10 months ago, top 81% in cli)"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        },
+        {
+          "rule": "contributing",
+          "points": 1,
+          "text": "has a CONTRIBUTING guide"
+        },
+        {
+          "rule": "release",
+          "points": 1,
+          "text": "released windows/v1.211.0+381 today"
+        },
+        {
+          "rule": "readme",
+          "points": 1,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "affinity",
+          "points": 0.7,
+          "text": "like your stars: cli"
+        }
+      ],
+      "topics": [
+        "acp",
+        "ade",
+        "agentic-development-environment",
+        "android",
+        "antigravity",
+        "app-server",
+        "bridge-server",
+        "claude-code",
+        "cli",
+        "codex",
+        "coding-agent",
+        "flutter",
+        "ios",
+        "macos",
+        "mobile",
+        "openai",
+        "remote-control",
+        "self-hosted",
+        "typescript",
+        "websocket"
+      ],
+      "via_topics": [
+        "flutter"
+      ],
+      "created_at": "2026-02-06T00:18:05Z",
+      "pushed_at": "2026-12-06T13:45:55Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 37,
+        "issue_response": {
+          "answered": 5,
+          "total": 5
+        }
+      }
+    },
+    {
+      "full_name": "biolend83/tubehaus",
+      "url": "https://github.com/biolend83/tubehaus",
+      "score": 25.4,
+      "stars": 2779,
+      "language": "JavaScript",
+      "description": "A private YouTube client: self-hosted web version (one docker compose) and native apps for Android, Windows, macOS, Linux and iPad/iPhone. No Google account, no tracking. Not affiliated with YouTube or Google.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "4 of your topics (android, docker, privacy, self-hosted)"
+        },
+        {
+          "rule": "outside_prs",
+          "points": 5,
+          "text": "merged 98 outside PRs in 90 days"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 3.9,
+          "text": "~1701 stars a month (new, 49d ago, top 23% in self-hosted)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "good_first_issue",
+          "points": 1.5,
+          "text": "1 help wanted"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "AGPL-3.0 licensed"
+        },
+        {
+          "rule": "release",
+          "points": 1,
+          "text": "released v2.7.0 today"
+        },
+        {
+          "rule": "readme",
+          "points": 1,
+          "text": "docs: README, description, homepage"
+        }
+      ],
+      "topics": [
+        "alternative-frontend",
+        "android",
+        "android-tv",
+        "compose-multiplatform",
+        "degoogle",
+        "docker",
+        "innertube",
+        "invidious",
+        "ios",
+        "ipad",
+        "kotlin",
+        "mpv",
+        "privacy",
+        "pwa",
+        "self-hosted",
+        "selfhosted",
+        "whisper-cpp",
+        "youtube",
+        "youtube-client",
+        "youtube-frontend"
+      ],
+      "via_topics": [
+        "privacy",
+        "docker"
+      ],
+      "created_at": "2026-10-18T10:02:50Z",
+      "pushed_at": "2026-12-06T15:01:00Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 98,
+        "issue_response": {
+          "answered": 0,
+          "total": 0
+        }
+      }
+    },
+    {
+      "full_name": "sudiptacmd/homedroid",
+      "url": "https://github.com/sudiptacmd/homedroid",
+      "score": 24.7,
+      "stars": 1323,
+      "language": "Kotlin",
+      "description": "Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent, Home Assistant and a web dashboard. No root.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "3 of your topics (android, homelab, self-hosted)"
+        },
+        {
+          "rule": "outside_prs",
+          "points": 5,
+          "text": "merged 15 outside PRs in 90 days"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 3.7,
+          "text": "~592 stars a month (new, 2 months ago, top 26% in homelab)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "GPL-3.0 licensed"
+        },
+        {
+          "rule": "contributing",
+          "points": 1,
+          "text": "has a CONTRIBUTING guide"
+        },
+        {
+          "rule": "release",
+          "points": 1,
+          "text": "released v0.9.8.2-beta 1d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1,
+          "text": "docs: README, description, homepage"
+        }
+      ],
+      "topics": [
+        "android",
+        "android-server",
+        "cloudflare-tunnel",
+        "home-server",
+        "homelab",
+        "immich",
+        "jellyfin",
+        "llama-cpp",
+        "nas",
+        "no-root",
+        "self-hosted",
+        "tailscale"
+      ],
+      "via_topics": [
+        "homelab"
+      ],
+      "created_at": "2026-09-29T16:59:42Z",
+      "pushed_at": "2026-12-06T11:01:21Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 15,
+        "issue_response": {
+          "answered": 0,
+          "total": 1
+        }
+      }
+    },
+    {
+      "full_name": "Windshiftapp/windshift",
+      "url": "https://github.com/Windshiftapp/windshift",
+      "score": 24.5,
+      "stars": 518,
+      "language": "Go",
+      "description": "Self-hosted, open-source work management platform and Jira alternative (AGPL v3).",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "6 of your topics (ai-agents, docker, golang, mcp)"
+        },
+        {
+          "rule": "outside_prs",
+          "points": 5,
+          "text": "merged 92 outside PRs in 90 days"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "issue_response",
+          "points": 1.5,
+          "text": "answered 2 of 4 recent issues"
+        },
+        {
+          "rule": "affinity",
+          "points": 1.5,
+          "text": "like your stars: svelte"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "AGPL-3.0 licensed"
+        },
+        {
+          "rule": "contributing",
+          "points": 1,
+          "text": "has a CONTRIBUTING guide"
+        },
+        {
+          "rule": "release",
+          "points": 1,
+          "text": "released v1.0.0-rc1 3d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 0.5,
+          "text": "~44 stars a month (new, 12 months ago, top 91% in mcp)"
+        }
+      ],
+      "topics": [
+        "agile",
+        "agpl",
+        "ai-agents",
+        "docker",
+        "golang",
+        "issue-tracker",
+        "itsm",
+        "jira-alternative",
+        "jql",
+        "kanban",
+        "kubernetes",
+        "mcp",
+        "project-management",
+        "scrum",
+        "self-hosted",
+        "self-hosted-alternatives",
+        "self-hosting",
+        "svelte",
+        "task-management",
+        "work-management"
+      ],
+      "via_topics": [
+        "svelte"
+      ],
+      "created_at": "2025-12-15T14:26:44Z",
+      "pushed_at": "2026-12-06T15:01:45Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 92,
+        "issue_response": {
+          "answered": 2,
+          "total": 4
+        }
+      }
+    },
+    {
+      "full_name": "superdesigndev/treg",
+      "url": "https://github.com/superdesigndev/treg",
+      "score": 21.8,
+      "stars": 10423,
+      "language": "Python",
+      "description": "OpenRouter for agent tools. Join community here: https://discord.gg/6mQYYfFMAn",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (cli, mcp)"
+        },
+        {
+          "rule": "outside_prs",
+          "points": 5,
+          "text": "merged 89 outside PRs in 90 days"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 3.1,
+          "text": "~2171 stars a month (new, 5 months ago, top 38% in mcp)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "a license licensed"
+        },
+        {
+          "rule": "contributing",
+          "points": 1,
+          "text": "has a CONTRIBUTING guide"
+        },
+        {
+          "rule": "release",
+          "points": 1,
+          "text": "released v1.0.0-beta.5 13d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "affinity",
+          "points": 0.7,
+          "text": "like your stars: cli"
+        }
+      ],
+      "topics": [
+        "agents",
+        "api-keys",
+        "cli",
+        "credentials",
+        "developer-tools",
+        "dsh-plugin",
+        "mcp",
+        "proxy",
+        "python",
+        "registry",
+        "secrets"
+      ],
+      "via_topics": [
+        "cli"
+      ],
+      "created_at": "2026-07-15T13:38:07Z",
+      "pushed_at": "2026-12-06T13:44:21Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 89,
+        "issue_response": {
+          "answered": 0,
+          "total": 0
+        }
+      }
+    },
+    {
+      "full_name": "SXP-Simon/Panache",
+      "url": "https://github.com/SXP-Simon/Panache",
+      "score": 20.4,
+      "stars": 969,
+      "language": "Dart",
+      "description": "「予你勇气，写你所想」Design and export handwritten pages with your choice of paper, ink, and layout, through a local MCP server with AI assistants. Panache turn notes, LaTeX math, tables, diagrams and thoughts into pages.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (flutter, rust)"
+        },
+        {
+          "rule": "outside_prs",
+          "points": 4,
+          "text": "merged 4 outside PRs in 90 days"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 3.4,
+          "text": "~434 stars a month (new, 2 months ago, top 33% in flutter)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "AGPL-3.0 licensed"
+        },
+        {
+          "rule": "contributing",
+          "points": 1,
+          "text": "has a CONTRIBUTING guide"
+        },
+        {
+          "rule": "release",
+          "points": 1,
+          "text": "released v1.24.1 2d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1,
+          "text": "docs: README, description, homepage"
+        }
+      ],
+      "topics": [
+        "flutter",
+        "handwriting-converter",
+        "handwriting-generator",
+        "handwriting-simulator",
+        "rust"
+      ],
+      "via_topics": [
+        "flutter"
+      ],
+      "created_at": "2026-09-30T13:59:31Z",
+      "pushed_at": "2026-12-06T15:05:31Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 4,
+        "issue_response": {
+          "answered": 0,
+          "total": 0
+        }
+      }
+    },
+    {
+      "full_name": "different-ai/openwork",
+      "url": "https://github.com/different-ai/openwork",
+      "score": 20.2,
+      "stars": 24697,
+      "language": "TypeScript",
+      "description": "The open-source alternative to Claude Cowork (powered by opencode)",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "3 of your topics (ai-agents, mcp, self-hosted)"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 4.2,
+          "text": "~2273 stars a month (new, 11 months ago, top 17% in self-hosted)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "a license licensed"
+        },
+        {
+          "rule": "contributing",
+          "points": 1,
+          "text": "has a CONTRIBUTING guide"
+        },
+        {
+          "rule": "release",
+          "points": 1,
+          "text": "released v0.18.76 2d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1,
+          "text": "docs: README, description, homepage"
+        }
+      ],
+      "topics": [
+        "ai-agent",
+        "ai-agents",
+        "claude-cowork",
+        "claude-cowork-alternative",
+        "claude-desktop",
+        "desktop-app",
+        "local-llm",
+        "mcp",
+        "mcp-apps",
+        "mcp-client",
+        "ollama",
+        "open-source",
+        "opencode",
+        "self-hosted"
+      ],
+      "via_topics": [
+        "mcp",
+        "self-hosted"
+      ],
+      "created_at": "2026-01-14T01:39:31Z",
+      "pushed_at": "2026-12-06T09:38:51Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 0,
+        "issue_response": {
+          "answered": 0,
+          "total": 1
+        }
+      }
+    },
+    {
+      "full_name": "TrenTorch/TrenTorch",
+      "url": "https://github.com/TrenTorch/TrenTorch",
+      "score": 19.8,
+      "stars": 948,
+      "language": "Python",
+      "description": "Don't memorize ML. Understand it from first principles including Inference, Cuda, Deep Learning, Data Science and Reinforcement Learning",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (cli, machine-learning)"
+        },
+        {
+          "rule": "outside_prs",
+          "points": 5,
+          "text": "merged 5 outside PRs in 90 days"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 2.6,
+          "text": "~266 stars a month (new, 4 months ago, top 48% in machine-learning)"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "a license licensed"
+        },
+        {
+          "rule": "readme",
+          "points": 1,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "affinity",
+          "points": 0.7,
+          "text": "like your stars: cli"
+        },
+        {
+          "rule": "release",
+          "points": 0.5,
+          "text": "released v1.0.0 3 months ago"
+        }
+      ],
+      "topics": [
+        "cli",
+        "cuda",
+        "deep-learning",
+        "education",
+        "engineering",
+        "from-scratch",
+        "inference",
+        "leetcode-alternative",
+        "machine-learning",
+        "ml-interview-prep",
+        "numpy",
+        "pyodide",
+        "python",
+        "pytorch",
+        "sveltekit"
+      ],
+      "via_topics": [
+        "machine-learning"
+      ],
+      "created_at": "2026-08-21T07:35:48Z",
+      "pushed_at": "2026-12-06T09:26:11Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 5,
+        "issue_response": {
+          "answered": 0,
+          "total": 0
+        }
+      }
+    },
+    {
+      "full_name": "TangGee/aiopsterm",
+      "url": "https://github.com/TangGee/aiopsterm",
+      "score": 18.5,
+      "stars": 342,
+      "language": "TypeScript",
+      "description": "AI operations terminal for SSH, files, databases, Kubernetes, and AI workflows — macOS, Windows, Linux.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "4 of your topics (database, llm, mcp, terminal)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 2d ago"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 2.5,
+          "text": "~87 stars a month (new, 4 months ago, top 50% in database)"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Apache-2.0 licensed"
+        },
+        {
+          "rule": "contributing",
+          "points": 1,
+          "text": "has a CONTRIBUTING guide"
+        },
+        {
+          "rule": "release",
+          "points": 1,
+          "text": "released v0.1.5 2d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1,
+          "text": "docs: README, description, homepage"
+        }
+      ],
+      "topics": [
+        "ai",
+        "aiops",
+        "database",
+        "devops",
+        "electron",
+        "kubernetes",
+        "llm",
+        "mcp",
+        "sftp",
+        "ssh",
+        "terminal",
+        "vue"
+      ],
+      "via_topics": [
+        "database"
+      ],
+      "created_at": "2026-08-10T15:43:12Z",
+      "pushed_at": "2026-12-04T00:25:35Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 0,
+        "issue_response": {
+          "answered": 1,
+          "total": 1
+        }
+      }
+    },
+    {
+      "full_name": "pixelunioneu/immich",
+      "url": "https://github.com/pixelunioneu/immich",
+      "score": 18.2,
+      "stars": 52,
+      "language": "TypeScript",
+      "description": "PixelUnion.eu fork of the Immich app. Updates with every Immich release, see our FAQ for more information.",
+      "sources": [
+        "fork"
+      ],
+      "reasons": [
+        {
+          "rule": "fork_ahead",
+          "points": 10,
+          "text": "live fork of immich-app/immich: 492 commits ahead, 436 behind"
+        },
+        {
+          "rule": "stars",
+          "points": 3.5,
+          "text": "52 stars, top 13% of this run"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "AGPL-3.0 licensed"
+        },
+        {
+          "rule": "readme",
+          "points": 0.7,
+          "text": "docs: description, homepage"
+        }
+      ],
+      "topics": [],
+      "via_topics": [],
+      "created_at": "2025-03-29T12:07:31Z",
+      "pushed_at": "2026-12-05T16:26:20Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 0,
+        "issue_response": {
+          "answered": 0,
+          "total": 0
+        }
+      }
+    },
+    {
+      "full_name": "REAL-Lab-NU/MedicalRSI",
+      "url": "https://github.com/REAL-Lab-NU/MedicalRSI",
+      "score": 17.6,
+      "stars": 15,
+      "language": "Python",
+      "description": "MedicalRSI: Medical Recursive Self-Improving Agents via Clinical Model-Harness Co-Evolution",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "3 of your topics (ai-agents, fhir, llm)"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 4.6,
+          "text": "~26 stars a month (new, 17d ago, top 9% in fhir)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 2,
+          "text": "pushed 13d ago"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        },
+        {
+          "rule": "readme",
+          "points": 1,
+          "text": "docs: README, description, homepage"
+        }
+      ],
+      "topics": [
+        "agent-harness",
+        "ai-agents",
+        "clinical-ai",
+        "electronic-health-records",
+        "fhir",
+        "grpo",
+        "healthcare",
+        "large-language-models",
+        "llm",
+        "llm-agents",
+        "medagentbench",
+        "medagentgym",
+        "medical-agents",
+        "medical-ai",
+        "mimic-iii",
+        "qwen",
+        "recursive-self-improvement",
+        "reinforcement-learning",
+        "self-evolving-agents",
+        "self-improvement"
+      ],
+      "via_topics": [
+        "fhir"
+      ],
+      "created_at": "2026-11-19T01:33:02Z",
+      "pushed_at": "2026-11-23T03:51:22Z",
+      "lang": "und",
+      "health": {
+        "outside_prs_90d": 0,
+        "issue_response": {
+          "answered": 0,
+          "total": 0
+        }
+      }
+    },
+    {
+      "full_name": "Momin010/ollama-vulkan-macos",
+      "url": "https://github.com/Momin010/ollama-vulkan-macos",
+      "score": 16.8,
+      "stars": 7,
+      "language": "Go",
+      "description": "Ollama with Vulkan/MoltenVK GPU acceleration for Intel Macs with AMD GPUs (Radeon Pro 5500M and friends). One-command install over an existing Ollama.",
+      "sources": [
+        "fork"
+      ],
+      "reasons": [
+        {
+          "rule": "fork_ahead",
+          "points": 9.7,
+          "text": "live fork of ollama/ollama: 28 commits ahead, 492 behind"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 3.9,
+          "text": "~2 stars a month (new, 4 months ago, top 23% of this run)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 1,
+          "text": "pushed 37d ago"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "a license licensed"
+        },
+        {
+          "rule": "readme",
+          "points": 0.7,
+          "text": "docs: description, homepage"
+        },
+        {
+          "rule": "release",
+          "points": 0.5,
+          "text": "released v0.32.3-vulkan.1 4 months ago"
+        }
+      ],
+      "topics": [],
+      "via_topics": [],
+      "created_at": "2026-07-25T10:38:33Z",
+      "pushed_at": "2026-10-29T16:04:16Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 0,
+        "issue_response": {
+          "answered": 0,
+          "total": 0
+        }
+      }
+    },
+    {
+      "full_name": "arnepeine/spot",
+      "url": "https://github.com/arnepeine/spot",
+      "score": 16.6,
+      "stars": 35,
+      "language": "Python",
+      "description": "Trains in 10 minutes. Runs in 100 ms. Open source, multilingual, European. A new class of tiny language models: single-purpose, output-typed micro experts.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (fhir, llm)"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 4.9,
+          "text": "~150 stars a month (new, 3d ago, top 2% in fhir)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 3d ago"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Apache-2.0 licensed"
+        },
+        {
+          "rule": "contributing",
+          "points": 1,
+          "text": "has a CONTRIBUTING guide"
+        },
+        {
+          "rule": "readme",
+          "points": 0.7,
+          "text": "docs: README, description"
+        }
+      ],
+      "topics": [
+        "e-invoicing",
+        "edge-ai",
+        "en16931",
+        "europe",
+        "fhir",
+        "fine-tuning",
+        "healthcare",
+        "information-extraction",
+        "json",
+        "llm",
+        "micro-experts",
+        "mlx",
+        "multilingual",
+        "nlp",
+        "on-device-ai",
+        "pytorch",
+        "small-language-models",
+        "smollm",
+        "structured-output",
+        "transformers"
+      ],
+      "via_topics": [
+        "fhir"
+      ],
+      "created_at": "2026-12-02T23:57:49Z",
+      "pushed_at": "2026-12-03T00:09:44Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 0,
+        "issue_response": {
+          "answered": 0,
+          "total": 0
+        }
+      }
+    },
+    {
+      "full_name": "huklee/immich",
+      "url": "https://github.com/huklee/immich",
+      "score": 14.7,
+      "stars": 0,
+      "language": "TypeScript",
+      "description": "High performance self-hosted photo and video management solution.",
+      "sources": [
+        "fork"
+      ],
+      "reasons": [
+        {
+          "rule": "fork_ahead",
+          "points": 10,
+          "text": "live fork of immich-app/immich: 40 commits ahead"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "AGPL-3.0 licensed"
+        },
+        {
+          "rule": "readme",
+          "points": 0.7,
+          "text": "docs: description, homepage"
+        }
+      ],
+      "topics": [],
+      "via_topics": [],
+      "created_at": "2026-12-06T04:09:58Z",
+      "pushed_at": "2026-12-06T13:47:10Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 0,
+        "issue_response": {
+          "answered": 0,
+          "total": 0
+        }
+      }
+    },
+    {
+      "full_name": "outsourc-e/hermes-workspace",
+      "url": "https://github.com/outsourc-e/hermes-workspace",
+      "score": 12.9,
+      "stars": 6873,
+      "language": "JavaScript",
+      "description": "Native web workspace for Hermes Agent — chat, terminal, memory, skills, inspector. Free and MIT. From the maker of Aurora: https://getaurora.app",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (ai-agents, react)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 1d ago"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 2.9,
+          "text": "~778 stars a month (new, 9 months ago, top 43% in react)"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        }
+      ],
+      "topics": [
+        "agent-ui",
+        "ai-agents",
+        "ai-workspace",
+        "aurora",
+        "hackathon",
+        "hermes-agent",
+        "multi-agent",
+        "nous-research",
+        "react",
+        "typescript"
+      ],
+      "via_topics": [
+        "react"
+      ],
+      "created_at": "2026-03-16T03:53:28Z",
+      "pushed_at": "2026-12-04T22:03:49Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "Nwflower/Reims-Go",
+      "url": "https://github.com/Nwflower/Reims-Go",
+      "score": 12.8,
+      "stars": 2674,
+      "language": "Go",
+      "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "star_velocity",
+          "points": 4.7,
+          "text": "~10028 stars a month (new, 8d ago, top 6% in golang)"
+        },
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic golang"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "affinity",
+          "points": 1.1,
+          "text": "like your stars: go"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Apache-2.0 licensed"
+        }
+      ],
+      "topics": [
+        "golang",
+        "gpu-acceleration",
+        "macos",
+        "qemu",
+        "reims-vgpu",
+        "virtual-machine",
+        "vulkan",
+        "wails",
+        "whpx",
+        "windows"
+      ],
+      "via_topics": [
+        "golang"
+      ],
+      "created_at": "2026-11-28T10:38:22Z",
+      "pushed_at": "2026-12-06T12:44:33Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "LIRYC-IHU/ecg-hub",
+      "url": "https://github.com/LIRYC-IHU/ecg-hub",
+      "score": 12.2,
+      "stars": 5,
+      "language": "Go",
+      "description": "Vendor-neutral ECG ingestion and management for hospitals. Devices push over FTPS, DICOM C-STORE or ECTP; every vendor format is parsed into a common model, enriched with patient identity over HL7, and served through a web UI, a REST API and outbound PACS connectors.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "5 of your topics (golang, hl7, postgresql, react)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 2,
+          "text": "pushed 16d ago"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Apache-2.0 licensed"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 0.2,
+          "text": "5 stars since 9 months ago (new, 9 months ago, top 97% in hl7)"
+        }
+      ],
+      "topics": [
+        "connect-rpc",
+        "dicom",
+        "docker-compose",
+        "ecg",
+        "electrocardiogram",
+        "golang",
+        "grpc",
+        "healthcare",
+        "healthcare-interoperability",
+        "hl7",
+        "hospital",
+        "medical-data",
+        "pacs",
+        "postgresql",
+        "react",
+        "self-hosted"
+      ],
+      "via_topics": [
+        "hl7"
+      ],
+      "created_at": "2026-03-23T13:18:30Z",
+      "pushed_at": "2026-11-19T17:01:45Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "garrytan/gstack",
+      "url": "https://github.com/garrytan/gstack",
+      "score": 11.8,
+      "stars": 142675,
+      "language": "TypeScript",
+      "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "star_velocity",
+          "points": 4.8,
+          "text": "~15912 stars a month (new, 9 months ago, top 4% in ai-agents)"
+        },
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic ai-agents"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        }
+      ],
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "code-review",
+        "codex"
+      ],
+      "via_topics": [
+        "ai-agents"
+      ],
+      "created_at": "2026-03-11T21:22:45Z",
+      "pushed_at": "2026-12-06T15:34:24Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "erkamyaman/unslop-anything",
+      "url": "https://github.com/erkamyaman/unslop-anything",
+      "score": 11.7,
+      "stars": 3147,
+      "language": "JavaScript",
+      "description": "Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "star_velocity",
+          "points": 4.7,
+          "text": "~3631 stars a month (new, 26d ago, top 7% in flutter)"
+        },
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic flutter"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        }
+      ],
+      "topics": [
+        "accessibility",
+        "agent-skills",
+        "agent-skills-tools",
+        "agents",
+        "agentskills",
+        "ai-slop",
+        "claude",
+        "claude-code",
+        "claude-skills",
+        "expo",
+        "flutter",
+        "frontend",
+        "ionic",
+        "jetpack-compose",
+        "mobile",
+        "react-native",
+        "swiftui",
+        "ui",
+        "ux",
+        "vibe-coding"
+      ],
+      "via_topics": [
+        "flutter"
+      ],
+      "created_at": "2026-11-09T19:42:33Z",
+      "pushed_at": "2026-12-06T13:38:34Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "darula-hpp/shimmer-from-structure",
+      "url": "https://github.com/darula-hpp/shimmer-from-structure",
+      "score": 11.6,
+      "stars": 1140,
+      "language": "TypeScript",
+      "description": "A structure-aware skeleton loader that mirrors your rendered UI at runtime. Zero layout duplication. Built for modern frameworks.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (react, svelte)"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 2.1,
+          "text": "~107 stars a month (new, 11 months ago, top 59% in svelte)"
+        },
+        {
+          "rule": "affinity",
+          "points": 1.5,
+          "text": "like your stars: svelte"
+        },
+        {
+          "rule": "recent_push",
+          "points": 1,
+          "text": "pushed 2 months ago"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        }
+      ],
+      "topics": [
+        "angular",
+        "angularjs",
+        "developer-experience",
+        "loading-ui",
+        "react",
+        "shimmer",
+        "shimmer-effect",
+        "skeleton-loading",
+        "solidjs",
+        "svelte",
+        "sveltejs",
+        "vue",
+        "vuejs"
+      ],
+      "via_topics": [
+        "svelte"
+      ],
+      "created_at": "2026-01-20T18:59:27Z",
+      "pushed_at": "2026-10-04T19:57:33Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "jhaizhou-ops/S2Arm",
+      "url": "https://github.com/jhaizhou-ops/S2Arm",
+      "score": 11.4,
+      "stars": 4549,
+      "language": "C#",
+      "description": "Run your own Switch games natively on iPhone, iPad, Mac and Android (Beta): game code rewritten to ARM64, graphics direct to Metal on Apple and Vulkan on Android, one app for the whole library. Bring your own games and keys. 把你自己的 Switch 游戏原生带到 iPhone / iPad / Mac / 安卓（Beta）。",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "star_velocity",
+          "points": 4.4,
+          "text": "~4874 stars a month (new, 28d ago, top 12% in android)"
+        },
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic android"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Apache-2.0 licensed"
+        }
+      ],
+      "topics": [
+        "android",
+        "apple-silicon",
+        "arm64",
+        "game-porting",
+        "ios",
+        "ipados",
+        "macos",
+        "metal",
+        "s2arm",
+        "static-recompilation",
+        "switch",
+        "vulkan"
+      ],
+      "via_topics": [
+        "android"
+      ],
+      "created_at": "2026-11-08T05:49:46Z",
+      "pushed_at": "2026-12-06T15:27:14Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "microsoft/XBOX-Godot-Sample",
+      "url": "https://github.com/microsoft/XBOX-Godot-Sample",
+      "score": 11.3,
+      "stars": 248,
+      "language": "C++",
+      "description": "An example implementation binding the Microsoft GDK, XBOX Services, PlayFab and GameInput to Godot 4. Provides GDExtension and Game references for shipping on XBOX on PC.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (gamedev, godot)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 2d ago"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 1.3,
+          "text": "~39 stars a month (new, 6 months ago, top 75% in godot)"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        }
+      ],
+      "topics": [
+        "game-development",
+        "gamedev",
+        "gameinput",
+        "gdextension",
+        "gdk",
+        "gdscript",
+        "godot",
+        "godot-4",
+        "godot-addon",
+        "godot-cpp",
+        "godot-csharp",
+        "godot-engine",
+        "godot-plugin",
+        "godot4",
+        "microsoft-gdk",
+        "multiplayer",
+        "playfab",
+        "xbox",
+        "xbox-godot",
+        "xbox-live"
+      ],
+      "via_topics": [
+        "godot"
+      ],
+      "created_at": "2026-05-28T16:27:10Z",
+      "pushed_at": "2026-12-04T01:43:39Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "h4ckf0r0day/obscura",
+      "url": "https://github.com/h4ckf0r0day/obscura",
+      "score": 11.2,
+      "stars": 39085,
+      "language": "Rust",
+      "description": "The headless browser for AI agents and web scraping",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "star_velocity",
+          "points": 4.2,
+          "text": "~4947 stars a month (new, 8 months ago, top 17% in rust)"
+        },
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic rust"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Apache-2.0 licensed"
+        }
+      ],
+      "topics": [
+        "antidetect",
+        "antidetect-browser",
+        "browser",
+        "browser-automation",
+        "cdp",
+        "headless",
+        "playwright",
+        "puppeteer",
+        "rust"
+      ],
+      "via_topics": [
+        "rust"
+      ],
+      "created_at": "2026-04-13T10:31:41Z",
+      "pushed_at": "2026-12-06T14:10:25Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "WhiteTowerAI/ohmygame",
+      "url": "https://github.com/WhiteTowerAI/ohmygame",
+      "score": 11.2,
+      "stars": 5595,
+      "language": "TypeScript",
+      "description": "The open-source studio for making games with AI. Your own one-person game studio. Everything you need to make games with AI, in one app. Game canvas. Bring your own key.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "star_velocity",
+          "points": 4.2,
+          "text": "~1435 stars a month (new, 4 months ago, top 17% in gamedev)"
+        },
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic gamedev"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Apache-2.0 licensed"
+        }
+      ],
+      "topics": [
+        "ai-coding",
+        "ai-coding-agent",
+        "ai-game-design",
+        "ai-game-dev",
+        "ai-game-development",
+        "ai-image",
+        "ai-video",
+        "canvas",
+        "game-ai",
+        "game-assets",
+        "game-development",
+        "gamedev",
+        "open-game",
+        "open-google-playground",
+        "pi-agent",
+        "pi-coding-agent-theme"
+      ],
+      "via_topics": [
+        "gamedev"
+      ],
+      "created_at": "2026-08-11T02:24:24Z",
+      "pushed_at": "2026-12-06T13:48:18Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "shirudo-dev/shirudo",
+      "url": "https://github.com/shirudo-dev/shirudo",
+      "score": 11.2,
+      "stars": 2726,
+      "language": "C",
+      "description": "eBPF-based security platform",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "star_velocity",
+          "points": 4.2,
+          "text": "~1543 stars a month (new, 53d ago, top 16% in security)"
+        },
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic security"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "BSD-2-Clause licensed"
+        }
+      ],
+      "topics": [
+        "bpf",
+        "kernel",
+        "live-patching",
+        "lsm",
+        "observability",
+        "security"
+      ],
+      "via_topics": [
+        "security"
+      ],
+      "created_at": "2026-10-13T16:06:37Z",
+      "pushed_at": "2026-12-05T22:39:23Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "tinypinglite/sakuramedia",
+      "url": "https://github.com/tinypinglite/sakuramedia",
+      "score": 11.2,
+      "stars": 1098,
+      "language": "Dart",
+      "description": "自建 JAV 媒体库 jav刮削、 jav管理、女优/影片订阅、qBittorrent/115/光鸭；多端播放；NAS/Docker 部署。Self-hosted JAV media library with metadata scraping, subscriptions, auto-download and playback. Flutter + Docker.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (flutter, self-hosted)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 1.2,
+          "text": "~123 stars a month (new, 9 months ago, top 76% in self-hosted)"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "a license licensed"
+        }
+      ],
+      "topics": [
+        "115",
+        "flutter",
+        "jav",
+        "jav-scraper",
+        "javbus",
+        "javdb",
+        "javlibrary",
+        "media-library",
+        "nas",
+        "sakuramedia",
+        "self-hosted"
+      ],
+      "via_topics": [
+        "flutter"
+      ],
+      "created_at": "2026-03-14T09:09:17Z",
+      "pushed_at": "2026-12-06T12:52:31Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "ZhuLinsen/daily_stock_analysis",
+      "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+      "score": 11.1,
+      "stars": 76349,
+      "language": "Python",
+      "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "star_velocity",
+          "points": 4.1,
+          "text": "~6941 stars a month (new, 11 months ago, top 18% in llm)"
+        },
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic llm"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        }
+      ],
+      "topics": [
+        "a-stock",
+        "ai-agent",
+        "aigc",
+        "llm",
+        "quant",
+        "quantitative-finance",
+        "quantitative-trading"
+      ],
+      "via_topics": [
+        "llm"
+      ],
+      "created_at": "2026-01-10T06:43:20Z",
+      "pushed_at": "2026-12-06T15:17:51Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "scottsturrock/open-suite",
+      "url": "https://github.com/scottsturrock/open-suite",
+      "score": 11.1,
+      "stars": 2136,
+      "language": "Java",
+      "description": "A free, open-source alternative to Burp Suite: an intercepting proxy and web app security testing suite with Repeater, Intruder, Collaborator and a built-in OWASP ZAP scanner. Linux, AGPL-3.0.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "star_velocity",
+          "points": 4.1,
+          "text": "~1335 stars a month (new, 48d ago, top 19% in security)"
+        },
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic security"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "AGPL-3.0 licensed"
+        }
+      ],
+      "topics": [
+        "application-security",
+        "appsec",
+        "bug-bounty",
+        "burp-alternative",
+        "burp-suite",
+        "dast",
+        "http-proxy",
+        "infosec",
+        "intercepting-proxy",
+        "java",
+        "owasp",
+        "owasp-zap",
+        "penetration-testing",
+        "pentesting",
+        "security",
+        "security-tools",
+        "vulnerability-scanner",
+        "web-application-security",
+        "web-security"
+      ],
+      "via_topics": [
+        "security"
+      ],
+      "created_at": "2026-10-19T03:29:08Z",
+      "pushed_at": "2026-12-06T05:05:22Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "wquguru/cicada",
+      "url": "https://github.com/wquguru/cicada",
+      "score": 11,
+      "stars": 4275,
+      "language": "Swift",
+      "description": "知了 Cicada · 任何会议和直播的实时字幕、同声传译、AI 会议纪要，Mac、Windows、Linux、Android 免费开源。Live subtitles, interpreting and meeting notes for any call or stream, on Mac, Windows, Linux and Android.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "star_velocity",
+          "points": 4,
+          "text": "~3664 stars a month (new, 35d ago, top 20% in android)"
+        },
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic android"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 1d ago"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Apache-2.0 licensed"
+        }
+      ],
+      "topics": [
+        "android",
+        "linux",
+        "live-captions",
+        "macos",
+        "meeting-notes",
+        "menubar-app",
+        "simultaneous-interpretation",
+        "speech-recognition",
+        "subtitles",
+        "swift",
+        "swiftui",
+        "translation",
+        "windows"
+      ],
+      "via_topics": [
+        "android"
+      ],
+      "created_at": "2026-11-01T05:41:23Z",
+      "pushed_at": "2026-12-05T05:16:42Z",
+      "lang": "en",
+      "health": null
+    }
+  ]
+}

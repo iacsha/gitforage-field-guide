@@ -1,11 +1,11 @@
 {
  "version": 1,
- "generated_at": "2026-11-30T01:05:41.171Z",
+ "generated_at": "2026-12-06T15:44:38.823Z",
  "items": [
   {
    "upstream": {
     "full_name": "react/create-react-app",
-    "stars": 103217,
+    "stars": 103200,
     "archived": false,
     "pushed_at": "2025-02-15T01:32:11Z",
     "topic": "react"
@@ -29,7 +29,7 @@
   {
    "upstream": {
     "full_name": "vercel/pkg",
-    "stars": 24287,
+    "stars": 24289,
     "archived": true,
     "pushed_at": "2024-01-03T01:38:16Z",
     "topic": "cli"
@@ -53,7 +53,7 @@
   {
    "upstream": {
     "full_name": "GitSquared/edex-ui",
-    "stars": 45039,
+    "stars": 45030,
     "archived": true,
     "pushed_at": "2021-10-19T22:38:47Z",
     "topic": "terminal"
@@ -74,7 +74,7 @@
   {
    "upstream": {
     "full_name": "vercel/hyper",
-    "stars": 44739,
+    "stars": 44732,
     "archived": true,
     "pushed_at": "2026-11-04T19:31:46Z",
     "topic": "react"
@@ -94,6 +94,30 @@
    },
    "points_here": false,
    "checked_at": "2026-11-21T01:44:22.686Z"
+  },
+  {
+   "upstream": {
+    "full_name": "gophish/gophish",
+    "stars": 14479,
+    "archived": false,
+    "pushed_at": "2024-09-23T04:24:43Z",
+    "topic": "security"
+   },
+   "fork": {
+    "full_name": "geopetro/anglerphish",
+    "stars": 45,
+    "open_issues": 1,
+    "created_at": "2026-03-01T15:25:15Z",
+    "pushed_at": "2026-11-29T22:25:01Z",
+    "ahead_by": 95,
+    "behind_by": 0,
+    "release": {
+     "tag": "v1.7.0",
+     "published_at": "2026-11-29T22:28:17.000Z"
+    }
+   },
+   "points_here": false,
+   "checked_at": "2026-12-06T15:44:38.823Z"
   },
   {
    "upstream": {
@@ -122,7 +146,7 @@
   {
    "upstream": {
     "full_name": "esengine/DeepSeek-Reasonix",
-    "stars": 36065,
+    "stars": 36015,
     "archived": true,
     "pushed_at": "2026-11-12T08:30:31Z",
     "topic": "llm"
@@ -146,7 +170,7 @@
   {
    "upstream": {
     "full_name": "trimstray/the-book-of-secret-knowledge",
-    "stars": 262405,
+    "stars": 264010,
     "archived": false,
     "pushed_at": "2024-11-19T14:00:38Z",
     "topic": "security"
@@ -166,8 +190,29 @@
   },
   {
    "upstream": {
+    "full_name": "vercel/commerce",
+    "stars": 14306,
+    "archived": true,
+    "pushed_at": "2026-10-19T17:00:06Z",
+    "topic": "react"
+   },
+   "fork": {
+    "full_name": "Ecwid/ecwid-nextjs-commerce",
+    "stars": 26,
+    "open_issues": 1,
+    "created_at": "2024-02-21T17:42:32Z",
+    "pushed_at": "2026-11-10T14:14:33Z",
+    "ahead_by": 23,
+    "behind_by": 42,
+    "release": null
+   },
+   "points_here": false,
+   "checked_at": "2026-12-06T15:44:38.823Z"
+  },
+  {
+   "upstream": {
     "full_name": "maybe-finance/maybe",
-    "stars": 54178,
+    "stars": 54169,
     "archived": true,
     "pushed_at": "2025-07-24T22:20:44Z",
     "topic": "postgresql"
@@ -191,7 +236,7 @@
   {
    "upstream": {
     "full_name": "FlowiseAI/Flowise",
-    "stars": 55603,
+    "stars": 55604,
     "archived": true,
     "pushed_at": "2026-08-13T12:38:19Z",
     "topic": "react"
@@ -211,6 +256,27 @@
    },
    "points_here": false,
    "checked_at": "2026-11-21T02:23:29.460Z"
+  },
+  {
+   "upstream": {
+    "full_name": "tomnomnom/gron",
+    "stars": 14540,
+    "archived": false,
+    "pushed_at": "2025-05-31T15:00:47Z",
+    "topic": "cli"
+   },
+   "fork": {
+    "full_name": "jauderho/gron",
+    "stars": 0,
+    "open_issues": 4,
+    "created_at": "2023-09-24T06:57:20Z",
+    "pushed_at": "2026-06-30T08:22:35Z",
+    "ahead_by": 6,
+    "behind_by": 0,
+    "release": null
+   },
+   "points_here": false,
+   "checked_at": "2026-12-06T15:44:38.823Z"
   }
  ],
  "checked": {
@@ -244,6 +310,10 @@
   },
   "bcicen/ctop": {
    "at": "2026-11-21T02:13:27.654Z",
+   "item": null
+  },
+  "boltdb/bolt": {
+   "at": "2026-12-06T15:44:38.823Z",
    "item": null
   },
   "bvlc/caffe": {
@@ -501,8 +571,39 @@
     "checked_at": "2026-11-21T02:13:27.654Z"
    }
   },
+  "gophish/gophish": {
+   "at": "2026-12-06T15:44:38.823Z",
+   "item": {
+    "upstream": {
+     "full_name": "gophish/gophish",
+     "stars": 14479,
+     "archived": false,
+     "pushed_at": "2024-09-23T04:24:43Z",
+     "topic": "security"
+    },
+    "fork": {
+     "full_name": "geopetro/anglerphish",
+     "stars": 45,
+     "open_issues": 1,
+     "created_at": "2026-03-01T15:25:15Z",
+     "pushed_at": "2026-11-29T22:25:01Z",
+     "ahead_by": 95,
+     "behind_by": 0,
+     "release": {
+      "tag": "v1.7.0",
+      "published_at": "2026-11-29T22:28:17.000Z"
+     }
+    },
+    "points_here": false,
+    "checked_at": "2026-12-06T15:44:38.823Z"
+   }
+  },
   "gyoogle/tech-interview-for-developer": {
    "at": "2026-11-30T01:05:41.171Z",
+   "item": null
+  },
+  "hacker0x01/hacker101": {
+   "at": "2026-12-06T15:44:38.823Z",
    "item": null
   },
   "haizlin/fe-interview": {
@@ -511,6 +612,10 @@
   },
   "herrbischoff/awesome-macos-command-line": {
    "at": "2026-11-21T01:44:22.686Z",
+   "item": null
+  },
+  "horovod/horovod": {
+   "at": "2026-12-06T15:44:38.823Z",
    "item": null
   },
   "httpie/cli": {
@@ -623,6 +728,10 @@
    "at": "2026-11-21T02:13:27.654Z",
    "item": null
   },
+  "prisma/prisma1": {
+   "at": "2026-12-06T15:44:38.823Z",
+   "item": null
+  },
   "railsware/upterm": {
    "at": "2026-11-21T02:13:27.654Z",
    "item": null
@@ -678,8 +787,40 @@
    "at": "2026-11-30T01:05:41.171Z",
    "item": null
   },
+  "sundowndev/hacker-roadmap": {
+   "at": "2026-12-06T15:44:38.823Z",
+   "item": null
+  },
+  "tomnomnom/gron": {
+   "at": "2026-12-06T15:44:38.823Z",
+   "item": {
+    "upstream": {
+     "full_name": "tomnomnom/gron",
+     "stars": 14540,
+     "archived": false,
+     "pushed_at": "2025-05-31T15:00:47Z",
+     "topic": "cli"
+    },
+    "fork": {
+     "full_name": "jauderho/gron",
+     "stars": 0,
+     "open_issues": 4,
+     "created_at": "2023-09-24T06:57:20Z",
+     "pushed_at": "2026-06-30T08:22:35Z",
+     "ahead_by": 6,
+     "behind_by": 0,
+     "release": null
+    },
+    "points_here": false,
+    "checked_at": "2026-12-06T15:44:38.823Z"
+   }
+  },
   "transformeroptimus/superagi": {
    "at": "2026-11-30T01:05:41.171Z",
+   "item": null
+  },
+  "trimstray/nginx-admins-handbook": {
+   "at": "2026-12-06T15:44:38.823Z",
    "item": null
   },
   "trimstray/the-book-of-secret-knowledge": {
@@ -709,6 +850,30 @@
   "vanna-ai/vanna": {
    "at": "2026-11-30T01:05:41.171Z",
    "item": null
+  },
+  "vercel/commerce": {
+   "at": "2026-12-06T15:44:38.823Z",
+   "item": {
+    "upstream": {
+     "full_name": "vercel/commerce",
+     "stars": 14306,
+     "archived": true,
+     "pushed_at": "2026-10-19T17:00:06Z",
+     "topic": "react"
+    },
+    "fork": {
+     "full_name": "Ecwid/ecwid-nextjs-commerce",
+     "stars": 26,
+     "open_issues": 1,
+     "created_at": "2024-02-21T17:42:32Z",
+     "pushed_at": "2026-11-10T14:14:33Z",
+     "ahead_by": 23,
+     "behind_by": 42,
+     "release": null
+    },
+    "points_here": false,
+    "checked_at": "2026-12-06T15:44:38.823Z"
+   }
   },
   "vercel/hyper": {
    "at": "2026-11-21T01:44:22.686Z",
@@ -782,6 +947,10 @@
   },
   "yudai/gotty": {
    "at": "2026-11-21T02:13:27.654Z",
+   "item": null
+  },
+  "zai-org/chatglm2-6b": {
+   "at": "2026-12-06T15:44:38.823Z",
    "item": null
   }
  }
