@@ -4640,6 +4640,7 @@
    "stars_at_first_seen": 79682,
    "stars_last": 81584,
    "tracked_since": "2026-11-20",
+   "trending_first": "2026-12-08",
    "trending_from": "2026-11-20"
   },
   "rootprint/rootprint": {
@@ -6187,6 +6188,6 @@
    "trending_from": "2026-11-21"
   }
  },
- "updated": "2026-12-07T20:59:43.461Z",
+ "updated": "2026-12-08T19:45:04.869Z",
  "version": 1
 }
