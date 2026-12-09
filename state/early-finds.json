@@ -3393,6 +3393,7 @@
    "stars_at_first_seen": 34353,
    "stars_last": 34796,
    "tracked_since": "2026-11-20",
+   "trending_first": "2026-12-09",
    "trending_from": "2026-11-20"
   },
   "modem-dev/hunk": {
@@ -4405,6 +4406,7 @@
    "stars_at_first_seen": 4530,
    "stars_last": 4874,
    "tracked_since": "2026-11-21",
+   "trending_first": "2026-12-09",
    "trending_from": "2026-11-21"
   },
   "python-roborock/local_roborock_server": {
@@ -6188,6 +6190,6 @@
    "trending_from": "2026-11-21"
   }
  },
- "updated": "2026-12-08T19:45:04.869Z",
+ "updated": "2026-12-09T22:44:52.751Z",
  "version": 1
 }
