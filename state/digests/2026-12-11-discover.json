@@ -1,0 +1,1997 @@
+{
+  "version": 1,
+  "date": "2026-12-11",
+  "mode": "discover",
+  "generated_at": "2026-12-11T04:45:31.118Z",
+  "items": [
+    {
+      "full_name": "usememos/memos",
+      "url": "https://github.com/usememos/memos",
+      "score": 28,
+      "stars": 65017,
+      "language": "Go",
+      "description": "Memos is an open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Your data stays yours, and you choose what to keep private or share.",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "3 of your topics (docker, react, self-hosted)"
+        },
+        {
+          "rule": "stars",
+          "points": 5,
+          "text": "65017 stars, top 17% in self-hosted"
+        },
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+100 stars in 5d (~661 a month)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "release",
+          "points": 2,
+          "text": "released 26.12.0-rc.1 8d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1.5,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "affinity",
+          "points": 1.5,
+          "text": "like your stars: go"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        }
+      ],
+      "topics": [
+        "docker",
+        "foss",
+        "go",
+        "markdown",
+        "memo",
+        "microblog",
+        "note-taking",
+        "notes",
+        "open-source",
+        "own-your-data",
+        "react",
+        "self-hosted",
+        "sqlite",
+        "timeline"
+      ],
+      "via_topics": [
+        "react",
+        "self-hosted",
+        "docker"
+      ],
+      "created_at": "2021-12-08T15:30:18Z",
+      "pushed_at": "2026-12-11T01:23:14Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "heroiclabs/nakama",
+      "url": "https://github.com/heroiclabs/nakama",
+      "score": 25.6,
+      "stars": 13857,
+      "language": "Go",
+      "description": "Scalable open-source game backend server: multiplayer, matchmaking, leaderboards, chat, and social features for games.",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (gamedev, godot)"
+        },
+        {
+          "rule": "stars",
+          "points": 5.8,
+          "text": "13857 stars, top 3% in godot"
+        },
+        {
+          "rule": "star_growth",
+          "points": 4.8,
+          "text": "+36 stars in 5d (~238 a month)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "release",
+          "points": 2,
+          "text": "released v3.42.0 37d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1.5,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "affinity",
+          "points": 1.5,
+          "text": "like your stars: go"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Apache-2.0 licensed"
+        }
+      ],
+      "topics": [
+        "backend",
+        "cpp",
+        "csharp",
+        "dotnet",
+        "game",
+        "game-backend",
+        "game-framework",
+        "gamedev",
+        "go",
+        "godot",
+        "javascript",
+        "lua",
+        "multiplayer",
+        "nakama",
+        "server",
+        "typescript",
+        "unity",
+        "unity3d",
+        "unreal",
+        "unreal-engine"
+      ],
+      "via_topics": [
+        "gamedev",
+        "godot"
+      ],
+      "created_at": "2017-01-13T17:15:12Z",
+      "pushed_at": "2026-12-10T21:07:21Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "kubai087/kubai-icons",
+      "url": "https://github.com/kubai087/kubai-icons",
+      "score": 25.3,
+      "stars": 1968,
+      "language": "JavaScript",
+      "description": "An agent skill that draws animated icons in one consistent style, for Claude Code, Codex and other coding agents. Comes with 5,300+ open-source icons for React, Vue, Svelte, Solid, SwiftUI and SVG, and a website to browse them.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "3 of your topics (ai-agents, react, svelte)"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 6.8,
+          "text": "~1596 stars a month (new, 37d ago, top 9% in svelte)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 1d ago"
+        },
+        {
+          "rule": "release",
+          "points": 2,
+          "text": "released v3.1.0 2d ago"
+        },
+        {
+          "rule": "affinity",
+          "points": 2,
+          "text": "like your stars: svelte"
+        },
+        {
+          "rule": "readme",
+          "points": 1.5,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "a license licensed"
+        }
+      ],
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "animated-icons",
+        "animation",
+        "claude",
+        "claude-skill",
+        "codex",
+        "design-system",
+        "hover-effects",
+        "icon-set",
+        "iconify",
+        "icons",
+        "react",
+        "solidjs",
+        "svelte",
+        "svg",
+        "svg-icons",
+        "swiftui",
+        "vue"
+      ],
+      "via_topics": [
+        "svelte"
+      ],
+      "created_at": "2026-11-03T09:52:39Z",
+      "pushed_at": "2026-12-10T04:11:34Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "DioxusLabs/dioxus",
+      "url": "https://github.com/DioxusLabs/dioxus",
+      "score": 24.9,
+      "stars": 40116,
+      "language": "Rust",
+      "description": "Fullstack app framework for web, desktop, and mobile.",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "3 of your topics (android, react, rust)"
+        },
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+87 stars in 5d (~575 a month)"
+        },
+        {
+          "rule": "stars",
+          "points": 3.4,
+          "text": "40116 stars, top 44% in react"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "release",
+          "points": 2,
+          "text": "released v0.7.12 today"
+        },
+        {
+          "rule": "readme",
+          "points": 1.5,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Apache-2.0 licensed"
+        }
+      ],
+      "topics": [
+        "android",
+        "css",
+        "desktop",
+        "html",
+        "ios",
+        "native",
+        "react",
+        "rust",
+        "ssr",
+        "ui",
+        "virtualdom",
+        "wasm",
+        "web"
+      ],
+      "via_topics": [
+        "android"
+      ],
+      "created_at": "2021-01-15T01:57:26Z",
+      "pushed_at": "2026-12-11T01:10:21Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "CoplayDev/unity-mcp",
+      "url": "https://github.com/CoplayDev/unity-mcp",
+      "score": 24.8,
+      "stars": 16589,
+      "language": "C#",
+      "description": "Unity MCP acts as a bridge between AI assistants and your Unity Editor. Give your LLM tools to manage assets, control scenes, edit scripts, and automate tasks within Unity.",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "3 of your topics (gamedev, llm, mcp)"
+        },
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+112 stars in 5d (~741 a month)"
+        },
+        {
+          "rule": "stars",
+          "points": 4.3,
+          "text": "16589 stars, top 29% in gamedev"
+        },
+        {
+          "rule": "recent_push",
+          "points": 2,
+          "text": "pushed 23d ago"
+        },
+        {
+          "rule": "release",
+          "points": 2,
+          "text": "released v10.3.0 2 months ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1.5,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        }
+      ],
+      "topics": [
+        "ai",
+        "ai-integration",
+        "anthropic",
+        "claude",
+        "copilot",
+        "cursor",
+        "game-development",
+        "gamedev",
+        "gemini",
+        "llm",
+        "mcp",
+        "model-context-protocol",
+        "openai",
+        "unity",
+        "unity3d",
+        "videogames"
+      ],
+      "via_topics": [
+        "gamedev"
+      ],
+      "created_at": "2025-03-18T11:01:58Z",
+      "pushed_at": "2026-11-17T15:17:43Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "authelia/authelia",
+      "url": "https://github.com/authelia/authelia",
+      "score": 24.5,
+      "stars": 29905,
+      "language": "Go",
+      "description": "The Single Sign-On Multi-Factor portal for web apps. OpenID Certified™ and Post-Quantum Cryptography Ready.",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "3 of your topics (docker, golang, security)"
+        },
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+62 stars in 5d (~410 a month)"
+        },
+        {
+          "rule": "stars",
+          "points": 3,
+          "text": "29905 stars, top 50% in docker"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "release",
+          "points": 2,
+          "text": "released v4.39.28 3 months ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1.5,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Apache-2.0 licensed"
+        }
+      ],
+      "topics": [
+        "2fa",
+        "authentication",
+        "docker",
+        "golang",
+        "kubernetes",
+        "ldap",
+        "mfa",
+        "multifactor",
+        "oauth2",
+        "openid-connect",
+        "passkeys",
+        "pqc",
+        "push-notifications",
+        "security",
+        "sso",
+        "sso-authentication",
+        "totp",
+        "two-factor",
+        "two-factor-authentication",
+        "webauthn"
+      ],
+      "via_topics": [
+        "security"
+      ],
+      "created_at": "2016-12-07T00:56:57Z",
+      "pushed_at": "2026-12-10T23:12:23Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "bevyengine/bevy",
+      "url": "https://github.com/bevyengine/bevy",
+      "score": 24.3,
+      "stars": 50354,
+      "language": "Rust",
+      "description": "A refreshingly simple data-driven game engine built in Rust",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (gamedev, rust)"
+        },
+        {
+          "rule": "stars",
+          "points": 5.8,
+          "text": "50354 stars, top 4% in gamedev"
+        },
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+108 stars in 5d (~714 a month)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "release",
+          "points": 2,
+          "text": "released v0.20.1 43d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1.5,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Apache-2.0 licensed"
+        }
+      ],
+      "topics": [
+        "bevy",
+        "game-development",
+        "game-engine",
+        "gamedev",
+        "open-source",
+        "rust"
+      ],
+      "via_topics": [
+        "rust",
+        "gamedev"
+      ],
+      "created_at": "2020-01-18T21:13:55Z",
+      "pushed_at": "2026-12-11T01:16:54Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "langgenius/dify",
+      "url": "https://github.com/langgenius/dify",
+      "score": 24.2,
+      "stars": 162814,
+      "language": "Python",
+      "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (llm, mcp)"
+        },
+        {
+          "rule": "stars",
+          "points": 5.7,
+          "text": "162814 stars, top 5% in mcp"
+        },
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+301 stars in 5d (~1991 a month)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "release",
+          "points": 2,
+          "text": "released 1.20.0 22d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1.5,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "a license licensed"
+        }
+      ],
+      "topics": [
+        "agent",
+        "agentic-ai",
+        "agentic-framework",
+        "agentic-workflow",
+        "ai",
+        "automation",
+        "claude",
+        "deepseek",
+        "genai",
+        "gpt",
+        "llm",
+        "low-code",
+        "mcp",
+        "nextjs",
+        "no-code",
+        "openai",
+        "python",
+        "skills",
+        "workflow"
+      ],
+      "via_topics": [
+        "llm",
+        "mcp"
+      ],
+      "created_at": "2023-04-12T07:40:24Z",
+      "pushed_at": "2026-12-11T04:38:44Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "ChromeDevTools/chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "score": 24.2,
+      "stars": 63313,
+      "language": "TypeScript",
+      "description": "Chrome DevTools for coding agents",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (devtools, mcp)"
+        },
+        {
+          "rule": "stars",
+          "points": 5.7,
+          "text": "63313 stars, top 5% in devtools"
+        },
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+2091 stars in 5d (~13828 a month)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "release",
+          "points": 2,
+          "text": "released chrome-devtools-mcp-v1.16.0 1d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1.5,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Apache-2.0 licensed"
+        }
+      ],
+      "topics": [
+        "browser",
+        "chrome",
+        "chrome-devtools",
+        "debugging",
+        "devtools",
+        "mcp",
+        "mcp-server",
+        "puppeteer"
+      ],
+      "via_topics": [
+        "mcp",
+        "devtools"
+      ],
+      "created_at": "2025-09-11T10:39:55Z",
+      "pushed_at": "2026-12-11T04:32:02Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "tabler/tabler-icons",
+      "url": "https://github.com/tabler/tabler-icons",
+      "score": 24.2,
+      "stars": 22995,
+      "language": "JavaScript",
+      "description": "A set of over 6500 free MIT-licensed high-quality SVG icons for you to use in your web projects.",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (react, svelte)"
+        },
+        {
+          "rule": "star_growth",
+          "points": 4.8,
+          "text": "+40 stars in 5d (~265 a month)"
+        },
+        {
+          "rule": "stars",
+          "points": 3.9,
+          "text": "22995 stars, top 36% in svelte"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "release",
+          "points": 2,
+          "text": "released v3.57.0 today"
+        },
+        {
+          "rule": "affinity",
+          "points": 2,
+          "text": "like your stars: svelte"
+        },
+        {
+          "rule": "readme",
+          "points": 1.5,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        }
+      ],
+      "topics": [
+        "bootstrap-icons",
+        "components",
+        "css",
+        "icon",
+        "icon-pack",
+        "icons",
+        "icons-pack",
+        "iconset",
+        "quality-svg-icons",
+        "react",
+        "svelte",
+        "svg",
+        "svg-icons",
+        "tabler-icons"
+      ],
+      "via_topics": [
+        "svelte"
+      ],
+      "created_at": "2020-02-27T15:10:04Z",
+      "pushed_at": "2026-12-10T13:20:05Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "charmbracelet/vhs",
+      "url": "https://github.com/charmbracelet/vhs",
+      "score": 24.2,
+      "stars": 21645,
+      "language": "Go",
+      "description": "Your CLI home video recorder 📼",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (cli, terminal)"
+        },
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+70 stars in 5d (~463 a month)"
+        },
+        {
+          "rule": "stars",
+          "points": 3.5,
+          "text": "21645 stars, top 43% in cli"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 2d ago"
+        },
+        {
+          "rule": "affinity",
+          "points": 2.7,
+          "text": "like your stars: command-line, cli"
+        },
+        {
+          "rule": "release",
+          "points": 2,
+          "text": "released v2.0.0 6d ago"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        },
+        {
+          "rule": "readme",
+          "points": 1,
+          "text": "docs: README, description"
+        }
+      ],
+      "topics": [
+        "ascii",
+        "cli",
+        "command-line",
+        "gif",
+        "recording",
+        "terminal",
+        "vhs",
+        "video"
+      ],
+      "via_topics": [
+        "terminal"
+      ],
+      "created_at": "2022-07-19T14:28:36Z",
+      "pushed_at": "2026-12-08T12:48:19Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "score": 23.3,
+      "stars": 219108,
+      "language": "TypeScript",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (ai-agents, llm)"
+        },
+        {
+          "rule": "stars",
+          "points": 5.8,
+          "text": "219108 stars, top 4% in llm"
+        },
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+1634 stars in 5d (~10806 a month)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "readme",
+          "points": 1.5,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "AGPL-3.0 licensed"
+        },
+        {
+          "rule": "release",
+          "points": 1,
+          "text": "released v2.11.0 6 months ago"
+        }
+      ],
+      "topics": [
+        "ai",
+        "ai-agents",
+        "ai-crawler",
+        "ai-scraping",
+        "ai-search",
+        "crawler",
+        "data-extraction",
+        "html-to-markdown",
+        "llm",
+        "markdown",
+        "scraper",
+        "scraping",
+        "web-crawler",
+        "web-data",
+        "web-data-extraction",
+        "web-scraper",
+        "web-scraping",
+        "web-search",
+        "webscraping"
+      ],
+      "via_topics": [
+        "llm",
+        "ai-agents"
+      ],
+      "created_at": "2024-04-15T21:02:29Z",
+      "pushed_at": "2026-12-10T22:29:24Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "kovidgoyal/kitty",
+      "url": "https://github.com/kovidgoyal/kitty",
+      "score": 22.6,
+      "stars": 36126,
+      "language": "Python",
+      "description": "If you live in the terminal, kitty is made for you! Cross-platform, fast, feature-rich, GPU based.",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (golang, terminal)"
+        },
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+78 stars in 5d (~516 a month)"
+        },
+        {
+          "rule": "stars",
+          "points": 4.6,
+          "text": "36126 stars, top 24% in terminal"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "readme",
+          "points": 1.5,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "affinity",
+          "points": 1.5,
+          "text": "like your stars: go"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "GPL-3.0 licensed"
+        }
+      ],
+      "topics": [
+        "c",
+        "go",
+        "golang",
+        "golang-application",
+        "kitty",
+        "kitty-terminal",
+        "opengl",
+        "python",
+        "terminal",
+        "terminal-emulators",
+        "terminfo",
+        "vt100"
+      ],
+      "via_topics": [
+        "terminal",
+        "golang"
+      ],
+      "created_at": "2016-10-16T14:48:28Z",
+      "pushed_at": "2026-12-11T02:55:40Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "rasbt/LLMs-from-scratch",
+      "url": "https://github.com/rasbt/LLMs-from-scratch",
+      "score": 22.3,
+      "stars": 109805,
+      "language": "Jupyter Notebook",
+      "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (llm, machine-learning)"
+        },
+        {
+          "rule": "stars",
+          "points": 5.8,
+          "text": "109805 stars, top 5% in machine-learning"
+        },
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+179 stars in 5d (~1184 a month)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "readme",
+          "points": 1.5,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "a license licensed"
+        }
+      ],
+      "topics": [
+        "ai",
+        "artificial-intelligence",
+        "attention-mechanism",
+        "deep-learning",
+        "finetuning",
+        "from-scratch",
+        "generative-ai",
+        "gpt",
+        "instruction-tuning",
+        "language-model",
+        "large-language-models",
+        "llm",
+        "machine-learning",
+        "natural-language-processing",
+        "pretraining",
+        "python",
+        "pytorch",
+        "tokenizer",
+        "transformers"
+      ],
+      "via_topics": [
+        "llm",
+        "machine-learning"
+      ],
+      "created_at": "2023-07-23T18:15:57Z",
+      "pushed_at": "2026-12-10T20:07:49Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "termux/termux-app",
+      "url": "https://github.com/termux/termux-app",
+      "score": 22.3,
+      "stars": 66740,
+      "language": "Java",
+      "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (android, terminal)"
+        },
+        {
+          "rule": "stars",
+          "points": 5.8,
+          "text": "66740 stars, top 4% in terminal"
+        },
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+760 stars in 12d (~1976 a month)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "readme",
+          "points": 1.5,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "a license licensed"
+        }
+      ],
+      "topics": [
+        "android",
+        "hacktoberfest",
+        "linux",
+        "terminal",
+        "termux"
+      ],
+      "via_topics": [
+        "terminal",
+        "android"
+      ],
+      "created_at": "2015-10-23T09:42:46Z",
+      "pushed_at": "2026-12-10T13:33:06Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "MODSetter/SurfSense",
+      "url": "https://github.com/MODSetter/SurfSense",
+      "score": 20.7,
+      "stars": 17467,
+      "language": "Python",
+      "description": "Air-gapped, private AI for confidential documents. Open-source NotebookLM alternative that runs on your computer. Join our Discord: https://discord.gg/ejRNvftDp9",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "3 of your topics (mcp, privacy, self-hosted)"
+        },
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+65 stars in 5d (~430 a month)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "stars",
+          "points": 2.7,
+          "text": "17467 stars, top 56% in self-hosted"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Apache-2.0 licensed"
+        }
+      ],
+      "topics": [
+        "air-gapped",
+        "document-ai",
+        "electron",
+        "flashcards",
+        "legal-ai",
+        "local-ai",
+        "local-first",
+        "local-llm",
+        "mcp",
+        "mcp-server",
+        "notebooklm",
+        "notebooklm-alternative",
+        "notebooklm-mcp",
+        "offline",
+        "ollama",
+        "privacy",
+        "private-ai",
+        "rag",
+        "self-hosted",
+        "self-hosted-ai"
+      ],
+      "via_topics": [
+        "privacy"
+      ],
+      "created_at": "2024-07-30T23:00:09Z",
+      "pushed_at": "2026-12-11T04:23:33Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "yt-dlp/yt-dlp",
+      "url": "https://github.com/yt-dlp/yt-dlp",
+      "score": 20.6,
+      "stars": 214542,
+      "language": "Python",
+      "description": "A feature-rich command-line audio/video downloader",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "stars",
+          "points": 5.9,
+          "text": "214542 stars, top 2% in cli"
+        },
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+1177 stars in 5d (~7784 a month)"
+        },
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic cli"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "affinity",
+          "points": 2.7,
+          "text": "like your stars: command-line, cli"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Unlicense licensed"
+        }
+      ],
+      "topics": [
+        "cli",
+        "downloader",
+        "python",
+        "sponsorblock",
+        "youtube-dl",
+        "youtube-downloader",
+        "yt-dlp"
+      ],
+      "via_topics": [
+        "cli"
+      ],
+      "created_at": "2020-10-26T04:22:55Z",
+      "pushed_at": "2026-12-10T23:26:05Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "louislam/uptime-kuma",
+      "url": "https://github.com/louislam/uptime-kuma",
+      "score": 20.6,
+      "stars": 95406,
+      "language": "JavaScript",
+      "description": "A fancy self-hosted monitoring tool",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (docker, self-hosted)"
+        },
+        {
+          "rule": "stars",
+          "points": 5.6,
+          "text": "95406 stars, top 7% in docker"
+        },
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+148 stars in 5d (~979 a month)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        }
+      ],
+      "topics": [
+        "docker",
+        "monitor",
+        "monitoring",
+        "responsive",
+        "self-hosted",
+        "selfhosted",
+        "single-page-app",
+        "socket-io",
+        "uptime",
+        "uptime-monitoring",
+        "webapp",
+        "websocket"
+      ],
+      "via_topics": [
+        "self-hosted",
+        "docker"
+      ],
+      "created_at": "2021-07-03T01:02:42Z",
+      "pushed_at": "2026-12-11T01:15:43Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "henrygd/beszel",
+      "url": "https://github.com/henrygd/beszel",
+      "score": 20.6,
+      "stars": 28035,
+      "language": "Go",
+      "description": "Lightweight server monitoring with historical data, docker stats, and alerts.",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (homelab, self-hosted)"
+        },
+        {
+          "rule": "stars",
+          "points": 5.6,
+          "text": "28035 stars, top 8% in homelab"
+        },
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+128 stars in 5d (~847 a month)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        }
+      ],
+      "topics": [
+        "homelab",
+        "monitoring",
+        "self-hosted"
+      ],
+      "via_topics": [
+        "homelab"
+      ],
+      "created_at": "2024-07-07T21:36:28Z",
+      "pushed_at": "2026-12-10T21:10:37Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "wrong-nebula/sculta",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "score": 20.5,
+      "stars": 17629,
+      "language": "Rust",
+      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "3 of your topics (ai-agents, mcp, rust)"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 7.5,
+          "text": "~66109 stars a month (new, 8d ago, top 1% in mcp)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "GPL-3.0 licensed"
+        }
+      ],
+      "topics": [
+        "3d",
+        "3mf",
+        "ai-agents",
+        "cad",
+        "gltf",
+        "mcp",
+        "rust",
+        "step"
+      ],
+      "via_topics": [
+        "rust"
+      ],
+      "created_at": "2026-12-02T18:09:07Z",
+      "pushed_at": "2026-12-10T19:12:43Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "dani-garcia/vaultwarden",
+      "url": "https://github.com/dani-garcia/vaultwarden",
+      "score": 20.4,
+      "stars": 72420,
+      "language": "Rust",
+      "description": "Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (docker, rust)"
+        },
+        {
+          "rule": "stars",
+          "points": 5.4,
+          "text": "72420 stars, top 10% in docker"
+        },
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+231 stars in 5d (~1528 a month)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "AGPL-3.0 licensed"
+        }
+      ],
+      "topics": [
+        "bitwarden",
+        "bitwarden-rs",
+        "docker",
+        "rocket",
+        "rust",
+        "vaultwarden"
+      ],
+      "via_topics": [
+        "rust",
+        "docker"
+      ],
+      "created_at": "2018-02-17T22:40:20Z",
+      "pushed_at": "2026-12-10T21:06:02Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "emilk/egui",
+      "url": "https://github.com/emilk/egui",
+      "score": 20.4,
+      "stars": 32776,
+      "language": "Rust",
+      "description": "egui: an easy-to-use immediate mode GUI in Rust that runs on both web and native",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (gamedev, rust)"
+        },
+        {
+          "rule": "stars",
+          "points": 5.4,
+          "text": "32776 stars, top 10% in gamedev"
+        },
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+96 stars in 5d (~635 a month)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 2d ago"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Apache-2.0 licensed"
+        }
+      ],
+      "topics": [
+        "egui",
+        "game-development",
+        "gamedev",
+        "gui",
+        "imgui",
+        "rust",
+        "wasm"
+      ],
+      "via_topics": [
+        "gamedev"
+      ],
+      "created_at": "2019-01-13T15:39:15Z",
+      "pushed_at": "2026-12-08T09:55:25Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "Orama-Interactive/Pixelorama",
+      "url": "https://github.com/Orama-Interactive/Pixelorama",
+      "score": 20.4,
+      "stars": 11358,
+      "language": "GDScript",
+      "description": "Unleash your creativity with Pixelorama, a powerful and accessible open-source pixel art multitool. Whether you want to create sprites, tiles, animations, or just express yourself in the language of pixel art, this software will realize your pixel-perfect dreams with a vast toolbox of features. Available on Windows, Linux, macOS and the Web!",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (gamedev, godot)"
+        },
+        {
+          "rule": "stars",
+          "points": 5.5,
+          "text": "11358 stars, top 9% in godot"
+        },
+        {
+          "rule": "star_growth",
+          "points": 4.9,
+          "text": "+41 stars in 5d (~271 a month)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        }
+      ],
+      "topics": [
+        "animation",
+        "art",
+        "draw",
+        "game-development",
+        "gamedev",
+        "gdscript",
+        "godot",
+        "godot-engine",
+        "godotengine",
+        "graphics",
+        "paint",
+        "pixel",
+        "pixel-art",
+        "pixel-art-maker",
+        "pixel-editor",
+        "pixelart",
+        "pixelorama",
+        "sprite-animation",
+        "sprites",
+        "spritesheet"
+      ],
+      "via_topics": [
+        "gamedev",
+        "godot"
+      ],
+      "created_at": "2019-08-18T09:28:54Z",
+      "pushed_at": "2026-12-10T10:55:40Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "score": 20.3,
+      "stars": 83212,
+      "language": "Python",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (llm, self-hosted)"
+        },
+        {
+          "rule": "stars",
+          "points": 5.3,
+          "text": "83212 stars, top 12% in self-hosted"
+        },
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+1696 stars in 5d (~11216 a month)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Apache-2.0 licensed"
+        }
+      ],
+      "topics": [
+        "agent",
+        "ai",
+        "chatgpt",
+        "deepseek",
+        "fine-tuning",
+        "gemma",
+        "image-generation",
+        "llama",
+        "llm",
+        "llms",
+        "openai",
+        "python",
+        "qwen",
+        "reinforcement-learning",
+        "self-hosted",
+        "stable-diffusion",
+        "text-to-speech",
+        "tts",
+        "ui",
+        "unsloth"
+      ],
+      "via_topics": [
+        "llm",
+        "self-hosted"
+      ],
+      "created_at": "2023-11-29T16:50:09Z",
+      "pushed_at": "2026-12-11T04:40:23Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "a2ui-project/a2ui",
+      "url": "https://github.com/a2ui-project/a2ui",
+      "score": 20.3,
+      "stars": 19664,
+      "language": "TypeScript",
+      "description": "Open-source generative UI framework: agents stream layout data, and apps render it with native components in React, Angular, Lit, Flutter, SwiftUI and Jetpack Compose.",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "4 of your topics (flutter, llm, mcp, react)"
+        },
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+249 stars in 5d (~1647 a month)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "stars",
+          "points": 2.3,
+          "text": "19664 stars, top 62% in react"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Apache-2.0 licensed"
+        }
+      ],
+      "topics": [
+        "a2a",
+        "a2ui",
+        "agent",
+        "angular",
+        "flutter",
+        "generative-ui",
+        "jetpack-compose",
+        "lit",
+        "llm",
+        "mcp",
+        "react",
+        "swiftui"
+      ],
+      "via_topics": [
+        "flutter"
+      ],
+      "created_at": "2025-09-24T23:14:02Z",
+      "pushed_at": "2026-12-11T04:38:08Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "BerriAI/litellm",
+      "url": "https://github.com/BerriAI/litellm",
+      "score": 20,
+      "stars": 64933,
+      "language": "Python",
+      "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (llm, rust)"
+        },
+        {
+          "rule": "stars",
+          "points": 5,
+          "text": "64933 stars, top 17% in rust"
+        },
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+332 stars in 5d (~2196 a month)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "a license licensed"
+        }
+      ],
+      "topics": [
+        "ai-gateway",
+        "anthropic",
+        "azure-openai",
+        "bedrock",
+        "gateway",
+        "langchain",
+        "litellm",
+        "llm",
+        "llm-gateway",
+        "llmops",
+        "mcp-gateway",
+        "openai",
+        "openai-proxy",
+        "rust",
+        "rust-ai",
+        "vertex-ai"
+      ],
+      "via_topics": [
+        "llm",
+        "rust"
+      ],
+      "created_at": "2023-07-27T00:09:52Z",
+      "pushed_at": "2026-12-11T04:40:17Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "screenpipe/screenpipe",
+      "url": "https://github.com/screenpipe/screenpipe",
+      "score": 19.9,
+      "stars": 22728,
+      "language": "Rust",
+      "description": "YC (S26) | Screenpipe finds the work worth automating | Continuously record computer work locally, discover recurring workflows, and hand the result to any agent you already use.",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "4 of your topics (llm, machine-learning, mcp, privacy)"
+        },
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+49 stars in 5d (~324 a month)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "stars",
+          "points": 1.9,
+          "text": "22728 stars, top 68% in privacy"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "a license licensed"
+        }
+      ],
+      "topics": [
+        "agents",
+        "agi",
+        "ai",
+        "ai-memory",
+        "audio-recording",
+        "computer-vision",
+        "hermes",
+        "hermes-agent",
+        "llm",
+        "local-ai",
+        "local-first",
+        "machine-learning",
+        "mcp",
+        "multimodal",
+        "openclaw",
+        "privacy",
+        "rewind",
+        "screen-recording",
+        "speech-to-text",
+        "ycombinator"
+      ],
+      "via_topics": [
+        "privacy"
+      ],
+      "created_at": "2024-06-19T13:23:56Z",
+      "pushed_at": "2026-12-11T03:59:31Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "EL4CTEO/rust-blender-mcp",
+      "url": "https://github.com/EL4CTEO/rust-blender-mcp",
+      "score": 19.9,
+      "stars": 1225,
+      "language": "Rust",
+      "description": "Blender MCP, in Rust. 20x faster tool calls.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "5 of your topics (ai-agents, gamedev, llm, mcp)"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 6.9,
+          "text": "~5250 stars a month (new, 7d ago, top 8% in gamedev)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Apache-2.0 licensed"
+        }
+      ],
+      "topics": [
+        "3d",
+        "3d-modeling",
+        "ai-agents",
+        "blender",
+        "blender-addon",
+        "claude",
+        "claude-code",
+        "gamedev",
+        "llm",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "pyo3",
+        "rendering",
+        "rust"
+      ],
+      "via_topics": [
+        "gamedev"
+      ],
+      "created_at": "2026-12-03T19:33:16Z",
+      "pushed_at": "2026-12-10T15:33:50Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "Tencent/WeKnora",
+      "url": "https://github.com/Tencent/WeKnora",
+      "score": 19.8,
+      "stars": 39297,
+      "language": "Go",
+      "description": "Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (golang, llm)"
+        },
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+336 stars in 5d (~2222 a month)"
+        },
+        {
+          "rule": "stars",
+          "points": 4.8,
+          "text": "39297 stars, top 21% in golang"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "a license licensed"
+        }
+      ],
+      "topics": [
+        "agent",
+        "agentic",
+        "ai",
+        "chatbot",
+        "dsh-plugin",
+        "embeddings",
+        "evaluation",
+        "generative-ai",
+        "golang",
+        "knowledge-base",
+        "llm",
+        "multi-tenant",
+        "ollama",
+        "openai",
+        "question-answering",
+        "rag",
+        "reranking",
+        "semantic-search",
+        "vector-search",
+        "wiki"
+      ],
+      "via_topics": [
+        "golang"
+      ],
+      "created_at": "2025-07-22T08:01:23Z",
+      "pushed_at": "2026-12-10T08:55:29Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "AdguardTeam/AdGuardHome",
+      "url": "https://github.com/AdguardTeam/AdGuardHome",
+      "score": 19.8,
+      "stars": 39229,
+      "language": "TypeScript",
+      "description": "Network-wide ads & trackers blocking DNS server",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (golang, privacy)"
+        },
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+135 stars in 5d (~893 a month)"
+        },
+        {
+          "rule": "stars",
+          "points": 4.8,
+          "text": "39229 stars, top 21% in privacy"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "GPL-3.0 licensed"
+        }
+      ],
+      "topics": [
+        "adblock",
+        "adguard",
+        "dns",
+        "dns-over-https",
+        "dns-over-quic",
+        "dns-over-tls",
+        "dnscrypt",
+        "golang",
+        "open-source",
+        "privacy"
+      ],
+      "via_topics": [
+        "privacy",
+        "golang"
+      ],
+      "created_at": "2016-07-06T10:31:47Z",
+      "pushed_at": "2026-12-10T09:38:22Z",
+      "lang": "und",
+      "health": null
+    }
+  ]
+}

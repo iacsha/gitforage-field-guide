@@ -1,11 +1,11 @@
 {
  "version": 1,
- "generated_at": "2026-12-07T13:10:58.659Z",
+ "generated_at": "2026-12-11T04:37:14.919Z",
  "items": [
   {
    "upstream": {
     "full_name": "react/create-react-app",
-    "stars": 103199,
+    "stars": 103195,
     "archived": false,
     "pushed_at": "2025-02-15T01:32:11Z",
     "topic": "react"
@@ -29,7 +29,7 @@
   {
    "upstream": {
     "full_name": "vercel/pkg",
-    "stars": 24289,
+    "stars": 24286,
     "archived": true,
     "pushed_at": "2024-01-03T01:38:16Z",
     "topic": "cli"
@@ -53,7 +53,7 @@
   {
    "upstream": {
     "full_name": "jopohl/urh",
-    "stars": 12644,
+    "stars": 12647,
     "archived": true,
     "pushed_at": "2025-12-19T14:25:58Z",
     "topic": "security"
@@ -62,8 +62,8 @@
     "full_name": "PentHertz/urh-ng",
     "stars": 163,
     "open_issues": 1,
-    "created_at": "2026-02-05T22:52:16Z",
-    "pushed_at": "2026-07-10T19:47:42Z",
+    "created_at": "2026-02-05T22:52:16.000Z",
+    "pushed_at": "2026-07-10T19:47:42.000Z",
     "ahead_by": 63,
     "behind_by": 10,
     "release": {
@@ -98,7 +98,7 @@
   {
    "upstream": {
     "full_name": "vercel/hyper",
-    "stars": 44732,
+    "stars": 44729,
     "archived": true,
     "pushed_at": "2026-11-04T19:31:46Z",
     "topic": "react"
@@ -122,7 +122,7 @@
   {
    "upstream": {
     "full_name": "gophish/gophish",
-    "stars": 14482,
+    "stars": 14498,
     "archived": false,
     "pushed_at": "2024-09-23T04:24:43Z",
     "topic": "security"
@@ -146,7 +146,7 @@
   {
    "upstream": {
     "full_name": "fathyb/carbonyl",
-    "stars": 19618,
+    "stars": 19625,
     "archived": false,
     "pushed_at": "2024-07-01T14:31:50Z",
     "topic": "terminal"
@@ -170,7 +170,7 @@
   {
    "upstream": {
     "full_name": "esengine/DeepSeek-Reasonix",
-    "stars": 36005,
+    "stars": 35992,
     "archived": true,
     "pushed_at": "2026-11-12T08:30:31Z",
     "topic": "llm"
@@ -194,7 +194,7 @@
   {
    "upstream": {
     "full_name": "trimstray/the-book-of-secret-knowledge",
-    "stars": 264232,
+    "stars": 265096,
     "archived": false,
     "pushed_at": "2024-11-19T14:00:38Z",
     "topic": "security"
@@ -215,7 +215,7 @@
   {
    "upstream": {
     "full_name": "theatre-js/theatre",
-    "stars": 13270,
+    "stars": 13300,
     "archived": false,
     "pushed_at": "2024-08-14T13:20:18Z",
     "topic": "devtools"
@@ -224,8 +224,8 @@
     "full_name": "tomorrowevening/theatre",
     "stars": 27,
     "open_issues": 1,
-    "created_at": "2023-11-20T00:18:45Z",
-    "pushed_at": "2026-11-30T02:39:56Z",
+    "created_at": "2023-11-20T00:18:45.000Z",
+    "pushed_at": "2026-11-30T02:39:56.000Z",
     "ahead_by": 148,
     "behind_by": 39,
     "release": {
@@ -260,7 +260,7 @@
   {
    "upstream": {
     "full_name": "maybe-finance/maybe",
-    "stars": 54165,
+    "stars": 54161,
     "archived": true,
     "pushed_at": "2025-07-24T22:20:44Z",
     "topic": "postgresql"
@@ -284,7 +284,7 @@
   {
    "upstream": {
     "full_name": "FlowiseAI/Flowise",
-    "stars": 55607,
+    "stars": 55615,
     "archived": true,
     "pushed_at": "2026-08-13T12:38:19Z",
     "topic": "react"
@@ -307,8 +307,29 @@
   },
   {
    "upstream": {
+    "full_name": "tensorzero/tensorzero",
+    "stars": 11704,
+    "archived": true,
+    "pushed_at": "2026-06-11T01:48:44Z",
+    "topic": "llm"
+   },
+   "fork": {
+    "full_name": "RouterBase/tensorzero",
+    "stars": 6,
+    "open_issues": 1,
+    "created_at": "2026-01-13T10:58:36Z",
+    "pushed_at": "2026-12-11T00:54:22Z",
+    "ahead_by": 85,
+    "behind_by": 805,
+    "release": null
+   },
+   "points_here": false,
+   "checked_at": "2026-12-11T04:37:14.919Z"
+  },
+  {
+   "upstream": {
     "full_name": "RightNow-AI/openfang",
-    "stars": 18312,
+    "stars": 18310,
     "archived": true,
     "pushed_at": "2026-07-02T08:13:12Z",
     "topic": "llm"
@@ -317,8 +338,8 @@
     "full_name": "FreecoDAO/freeco-ai-open",
     "stars": 1,
     "open_issues": 9,
-    "created_at": "2026-05-30T13:44:38Z",
-    "pushed_at": "2026-11-02T13:23:49Z",
+    "created_at": "2026-05-30T13:44:38.000Z",
+    "pushed_at": "2026-11-02T13:23:49.000Z",
     "ahead_by": 332,
     "behind_by": 0,
     "release": {
@@ -332,7 +353,7 @@
   {
    "upstream": {
     "full_name": "tomnomnom/gron",
-    "stars": 14540,
+    "stars": 14542,
     "archived": false,
     "pushed_at": "2025-05-31T15:00:47Z",
     "topic": "cli"
@@ -364,12 +385,20 @@
    "at": "2026-11-21T01:55:37.868Z",
    "item": null
   },
+  "albumentations-team/albumentations": {
+   "at": "2026-12-11T04:37:14.919Z",
+   "item": null
+  },
   "alebcay/awesome-shell": {
    "at": "2026-11-21T01:44:22.686Z",
    "item": null
   },
   "amai-gmbh/ai-expert-roadmap": {
    "at": "2026-11-22T14:39:39.487Z",
+   "item": null
+  },
+  "apsdehal/awesome-ctf": {
+   "at": "2026-12-11T04:37:14.919Z",
    "item": null
   },
   "atlassian/react-beautiful-dnd": {
@@ -390,6 +419,10 @@
   },
   "bvlc/caffe": {
    "at": "2026-11-22T14:39:39.487Z",
+   "item": null
+  },
+  "bytebot-ai/bytebot": {
+   "at": "2026-12-11T04:37:14.919Z",
    "item": null
   },
   "bytedance/ui-tars-desktop": {
@@ -627,6 +660,10 @@
    "at": "2026-11-30T01:05:41.171Z",
    "item": null
   },
+  "googlechromelabs/ndb": {
+   "at": "2026-12-11T04:37:14.919Z",
+   "item": null
+  },
   "googlecontainertools/kaniko": {
    "at": "2026-11-21T02:13:27.654Z",
    "item": {
@@ -729,15 +766,15 @@
      "full_name": "jopohl/urh",
      "stars": 12644,
      "archived": true,
-     "pushed_at": "2025-12-19T14:25:58Z",
+     "pushed_at": "2025-12-19T14:25:58.000Z",
      "topic": "security"
     },
     "fork": {
      "full_name": "PentHertz/urh-ng",
      "stars": 163,
      "open_issues": 1,
-     "created_at": "2026-02-05T22:52:16Z",
-     "pushed_at": "2026-07-10T19:47:42Z",
+     "created_at": "2026-02-05T22:52:16.000Z",
+     "pushed_at": "2026-07-10T19:47:42.000Z",
      "ahead_by": 63,
      "behind_by": 10,
      "release": {
@@ -823,6 +860,10 @@
    "at": "2026-11-21T01:55:37.868Z",
    "item": null
   },
+  "mistralai/mistral-inference": {
+   "at": "2026-12-11T04:37:14.919Z",
+   "item": null
+  },
   "nvidia/nvidia-docker": {
    "at": "2026-11-21T02:13:27.654Z",
    "item": null
@@ -833,6 +874,10 @@
   },
   "p-e-w/heretic": {
    "at": "2026-11-29T15:38:10.444Z",
+   "item": null
+  },
+  "pingcap/awesome-database-learning": {
+   "at": "2026-12-11T04:37:14.919Z",
    "item": null
   },
   "plandex-ai/plandex": {
@@ -878,6 +923,10 @@
     "checked_at": "2026-11-21T02:23:29.460Z"
    }
   },
+  "realm/realm-java": {
+   "at": "2026-12-11T04:37:14.919Z",
+   "item": null
+  },
   "reworkd/agentgpt": {
    "at": "2026-11-22T14:39:39.487Z",
    "item": null
@@ -893,15 +942,15 @@
      "full_name": "RightNow-AI/openfang",
      "stars": 18312,
      "archived": true,
-     "pushed_at": "2026-07-02T08:13:12Z",
+     "pushed_at": "2026-07-02T08:13:12.000Z",
      "topic": "llm"
     },
     "fork": {
      "full_name": "FreecoDAO/freeco-ai-open",
      "stars": 1,
      "open_issues": 9,
-     "created_at": "2026-05-30T13:44:38Z",
-     "pushed_at": "2026-11-02T13:23:49Z",
+     "created_at": "2026-05-30T13:44:38.000Z",
+     "pushed_at": "2026-11-02T13:23:49.000Z",
      "ahead_by": 332,
      "behind_by": 0,
      "release": {
@@ -929,9 +978,37 @@
    "at": "2026-12-06T15:44:38.823Z",
    "item": null
   },
+  "tadata-org/fastapi_mcp": {
+   "at": "2026-12-11T04:37:14.919Z",
+   "item": null
+  },
   "tencent/secguide": {
    "at": "2026-12-07T13:10:58.659Z",
    "item": null
+  },
+  "tensorzero/tensorzero": {
+   "at": "2026-12-11T04:37:14.919Z",
+   "item": {
+    "upstream": {
+     "full_name": "tensorzero/tensorzero",
+     "stars": 11704,
+     "archived": true,
+     "pushed_at": "2026-06-11T01:48:44Z",
+     "topic": "llm"
+    },
+    "fork": {
+     "full_name": "RouterBase/tensorzero",
+     "stars": 6,
+     "open_issues": 1,
+     "created_at": "2026-01-13T10:58:36Z",
+     "pushed_at": "2026-12-11T00:54:22Z",
+     "ahead_by": 85,
+     "behind_by": 805,
+     "release": null
+    },
+    "points_here": false,
+    "checked_at": "2026-12-11T04:37:14.919Z"
+   }
   },
   "theatre-js/theatre": {
    "at": "2026-12-07T13:10:58.659Z",
@@ -940,15 +1017,15 @@
      "full_name": "theatre-js/theatre",
      "stars": 13270,
      "archived": false,
-     "pushed_at": "2024-08-14T13:20:18Z",
+     "pushed_at": "2024-08-14T13:20:18.000Z",
      "topic": "devtools"
     },
     "fork": {
      "full_name": "tomorrowevening/theatre",
      "stars": 27,
      "open_issues": 1,
-     "created_at": "2023-11-20T00:18:45Z",
-     "pushed_at": "2026-11-30T02:39:56Z",
+     "created_at": "2023-11-20T00:18:45.000Z",
+     "pushed_at": "2026-11-30T02:39:56.000Z",
      "ahead_by": 148,
      "behind_by": 39,
      "release": {
@@ -990,6 +1067,10 @@
   },
   "transformeroptimus/superagi": {
    "at": "2026-11-30T01:05:41.171Z",
+   "item": null
+  },
+  "triggerdotdev/jsonhero-web": {
+   "at": "2026-12-11T04:37:14.919Z",
    "item": null
   },
   "trimstray/nginx-admins-handbook": {

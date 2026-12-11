@@ -1,0 +1,2305 @@
+{
+  "version": 1,
+  "date": "2026-12-11",
+  "mode": "contribute",
+  "generated_at": "2026-12-11T04:46:20.564Z",
+  "items": [
+    {
+      "full_name": "GyulyVGC/sniffnet",
+      "url": "https://github.com/GyulyVGC/sniffnet",
+      "score": 29.3,
+      "stars": 43803,
+      "language": "Rust",
+      "description": "Comfortably monitor your network traffic 🕵️♂️",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (rust, security)"
+        },
+        {
+          "rule": "outside_prs",
+          "points": 5,
+          "text": "merged 18 outside PRs in 90 days"
+        },
+        {
+          "rule": "star_growth",
+          "points": 3.8,
+          "text": "+189 stars in 5d (~1248 a month)"
+        },
+        {
+          "rule": "stars",
+          "points": 3,
+          "text": "43803 stars, top 27% in security"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "issue_response",
+          "points": 3,
+          "text": "answered 7 of 7 recent issues"
+        },
+        {
+          "rule": "good_first_issue",
+          "points": 1.5,
+          "text": "9 good first issues, 9 help wanted"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Apache-2.0 licensed"
+        },
+        {
+          "rule": "contributing",
+          "points": 1,
+          "text": "has a CONTRIBUTING guide"
+        },
+        {
+          "rule": "release",
+          "points": 1,
+          "text": "released v1.6.0 24d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1,
+          "text": "docs: README, description, homepage"
+        }
+      ],
+      "topics": [
+        "app",
+        "application",
+        "cybersecurity",
+        "gui",
+        "iced",
+        "ip-geolocation",
+        "ipfix",
+        "linux",
+        "macos",
+        "network",
+        "network-monitoring",
+        "networking",
+        "packet-capture",
+        "packet-sniffer",
+        "pcap",
+        "rust",
+        "security",
+        "tool",
+        "utility",
+        "windows"
+      ],
+      "via_topics": [
+        "security",
+        "rust"
+      ],
+      "created_at": "2022-07-31T21:55:56Z",
+      "pushed_at": "2026-12-10T21:29:30Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 18,
+        "issue_response": {
+          "answered": 7,
+          "total": 7
+        }
+      }
+    },
+    {
+      "full_name": "clipy-recorder/clipy",
+      "url": "https://github.com/clipy-recorder/clipy",
+      "score": 29,
+      "stars": 2310,
+      "language": "Rust",
+      "description": "Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "3 of your topics (ai-agents, privacy, rust)"
+        },
+        {
+          "rule": "outside_prs",
+          "points": 5,
+          "text": "merged 99 outside PRs in 90 days"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 4.2,
+          "text": "~3850 stars a month (new, 18d ago, top 17% in privacy)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "issue_response",
+          "points": 2.3,
+          "text": "answered 3 of 4 recent issues"
+        },
+        {
+          "rule": "good_first_issue",
+          "points": 1.5,
+          "text": "1 good first issue, 10+ help wanted"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Apache-2.0 licensed"
+        },
+        {
+          "rule": "contributing",
+          "points": 1,
+          "text": "has a CONTRIBUTING guide"
+        },
+        {
+          "rule": "release",
+          "points": 1,
+          "text": "released v1.1.103 today"
+        },
+        {
+          "rule": "readme",
+          "points": 1,
+          "text": "docs: README, description, homepage"
+        }
+      ],
+      "topics": [
+        "agent-readable",
+        "ai-agents",
+        "ai-screen-recorder",
+        "arec",
+        "claude-code",
+        "claude-code-plugin",
+        "codex",
+        "cursor",
+        "local-first",
+        "macos",
+        "mcp-server",
+        "privacy",
+        "rust",
+        "screen-recorder",
+        "screen-recording",
+        "tauri",
+        "transcription",
+        "typescript",
+        "video-to-markdown",
+        "windows"
+      ],
+      "via_topics": [
+        "privacy"
+      ],
+      "created_at": "2026-11-22T16:08:49Z",
+      "pushed_at": "2026-12-10T23:04:33Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 99,
+        "issue_response": {
+          "answered": 3,
+          "total": 4
+        }
+      }
+    },
+    {
+      "full_name": "zeroclaw-labs/zeroclaw",
+      "url": "https://github.com/zeroclaw-labs/zeroclaw",
+      "score": 27,
+      "stars": 33737,
+      "language": "Rust",
+      "description": "Fast, small, and fully autonomous AI personal assistant infrastructure, any OS, any platform — deploy anywhere, swap anything 🦀",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "3 of your topics (llm, rust, self-hosted)"
+        },
+        {
+          "rule": "outside_prs",
+          "points": 5,
+          "text": "merged 47 outside PRs in 90 days"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 4.5,
+          "text": "~3374 stars a month (new, 10 months ago, top 11% in self-hosted)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "good_first_issue",
+          "points": 1.5,
+          "text": "4 help wanted"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Apache-2.0 licensed"
+        },
+        {
+          "rule": "contributing",
+          "points": 1,
+          "text": "has a CONTRIBUTING guide"
+        },
+        {
+          "rule": "release",
+          "points": 1,
+          "text": "released v0.9.0 29d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1,
+          "text": "docs: README, description, homepage"
+        }
+      ],
+      "topics": [
+        "agent",
+        "agentic",
+        "ai",
+        "ai-assistant",
+        "hermes-agent",
+        "infra",
+        "llm",
+        "ml",
+        "openclaw",
+        "os",
+        "rust",
+        "self-hosted",
+        "zeroclaw"
+      ],
+      "via_topics": [
+        "llm",
+        "rust",
+        "self-hosted"
+      ],
+      "created_at": "2026-02-13T08:56:04Z",
+      "pushed_at": "2026-12-11T02:46:48Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 47,
+        "issue_response": {
+          "answered": 0,
+          "total": 0
+        }
+      }
+    },
+    {
+      "full_name": "av/harbor",
+      "url": "https://github.com/av/harbor",
+      "score": 27,
+      "stars": 3299,
+      "language": "Python",
+      "description": "Stop configuring your AI stack. Start using it. One command brings a complete pre-wired LLM stack with hundreds of services to explore.",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "6 of your topics (cli, docker, homelab, llm)"
+        },
+        {
+          "rule": "outside_prs",
+          "points": 5,
+          "text": "merged 6 outside PRs in 90 days"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 3d ago"
+        },
+        {
+          "rule": "star_growth",
+          "points": 2.4,
+          "text": "+6 stars in 5d (~40 a month)"
+        },
+        {
+          "rule": "issue_response",
+          "points": 2.3,
+          "text": "answered 6 of 8 recent issues"
+        },
+        {
+          "rule": "stars",
+          "points": 1.6,
+          "text": "3299 stars, top 60% in homelab"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Apache-2.0 licensed"
+        },
+        {
+          "rule": "release",
+          "points": 1,
+          "text": "released v0.5.22 3d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "affinity",
+          "points": 0.7,
+          "text": "like your stars: cli"
+        }
+      ],
+      "topics": [
+        "ai",
+        "automation",
+        "bash",
+        "cli",
+        "container",
+        "docker",
+        "docker-compose",
+        "homelab",
+        "llm",
+        "local",
+        "mcp",
+        "npm",
+        "package",
+        "pypi",
+        "safetensors",
+        "self-hosted",
+        "server",
+        "tool",
+        "tools"
+      ],
+      "via_topics": [
+        "homelab"
+      ],
+      "created_at": "2024-07-27T18:46:59Z",
+      "pushed_at": "2026-12-07T11:08:24Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 6,
+        "issue_response": {
+          "answered": 6,
+          "total": 8
+        }
+      }
+    },
+    {
+      "full_name": "bytedance/deer-flow",
+      "url": "https://github.com/bytedance/deer-flow",
+      "score": 26.3,
+      "stars": 86358,
+      "language": "Python",
+      "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (ai-agents, llm)"
+        },
+        {
+          "rule": "outside_prs",
+          "points": 5,
+          "text": "merged 73 outside PRs in 90 days"
+        },
+        {
+          "rule": "star_growth",
+          "points": 3.8,
+          "text": "+176 stars in 5d (~1162 a month)"
+        },
+        {
+          "rule": "stars",
+          "points": 3,
+          "text": "86358 stars, top 25% in ai-agents"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "good_first_issue",
+          "points": 1.5,
+          "text": "9 help wanted"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        },
+        {
+          "rule": "contributing",
+          "points": 1,
+          "text": "has a CONTRIBUTING guide"
+        },
+        {
+          "rule": "release",
+          "points": 1,
+          "text": "released v2.2.0 36d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1,
+          "text": "docs: README, description, homepage"
+        }
+      ],
+      "topics": [
+        "agent",
+        "agentic",
+        "agentic-framework",
+        "agentic-workflow",
+        "ai",
+        "ai-agents",
+        "deep-research",
+        "harness",
+        "langchain",
+        "langgraph",
+        "langmanus",
+        "llm",
+        "multi-agent",
+        "nodejs",
+        "podcast",
+        "python",
+        "superagent",
+        "typescript"
+      ],
+      "via_topics": [
+        "llm",
+        "ai-agents"
+      ],
+      "created_at": "2025-05-07T02:50:19Z",
+      "pushed_at": "2026-12-11T02:44:40Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 73,
+        "issue_response": {
+          "answered": 0,
+          "total": 0
+        }
+      }
+    },
+    {
+      "full_name": "netbootxyz/netboot.xyz",
+      "url": "https://github.com/netbootxyz/netboot.xyz",
+      "score": 25.5,
+      "stars": 12821,
+      "language": "Jinja",
+      "description": "Your favorite operating systems in one place. A network-based bootable operating system installer based on iPXE.",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (docker, homelab)"
+        },
+        {
+          "rule": "outside_prs",
+          "points": 4,
+          "text": "merged 4 outside PRs in 90 days"
+        },
+        {
+          "rule": "star_growth",
+          "points": 3.5,
+          "text": "+31 stars in 5d (~205 a month)"
+        },
+        {
+          "rule": "stars",
+          "points": 3.3,
+          "text": "12821 stars, top 17% in homelab"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "issue_response",
+          "points": 2.2,
+          "text": "answered 8 of 11 recent issues"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Apache-2.0 licensed"
+        },
+        {
+          "rule": "contributing",
+          "points": 1,
+          "text": "has a CONTRIBUTING guide"
+        },
+        {
+          "rule": "readme",
+          "points": 1,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "release",
+          "points": 0.5,
+          "text": "released 3.0.3 3 months ago"
+        }
+      ],
+      "topics": [
+        "ansible",
+        "baremetal",
+        "boot",
+        "dhcp",
+        "docker",
+        "hacktoberfest",
+        "homelab",
+        "install",
+        "installer",
+        "ipxe",
+        "linux",
+        "liveos",
+        "menu",
+        "netboot",
+        "netbootxyz",
+        "operating-systems",
+        "provisioning",
+        "pxe",
+        "pxeboot",
+        "tftp"
+      ],
+      "via_topics": [
+        "homelab"
+      ],
+      "created_at": "2015-08-30T17:11:23Z",
+      "pushed_at": "2026-12-10T19:01:45Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 4,
+        "issue_response": {
+          "answered": 8,
+          "total": 11
+        }
+      }
+    },
+    {
+      "full_name": "nobodywho-ooo/nobodywho",
+      "url": "https://github.com/nobodywho-ooo/nobodywho",
+      "score": 25.2,
+      "stars": 1726,
+      "language": "Rust",
+      "description": "NobodyWho is an inference engine that lets you run LLMs locally and efficiently on any device.",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "3 of your topics (flutter, godot, llm)"
+        },
+        {
+          "rule": "outside_prs",
+          "points": 5,
+          "text": "merged 63 outside PRs in 90 days"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "star_growth",
+          "points": 2.4,
+          "text": "+6 stars in 5d (~40 a month)"
+        },
+        {
+          "rule": "stars",
+          "points": 1.8,
+          "text": "1726 stars, top 56% in godot"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "EUPL-1.2 licensed"
+        },
+        {
+          "rule": "contributing",
+          "points": 1,
+          "text": "has a CONTRIBUTING guide"
+        },
+        {
+          "rule": "release",
+          "points": 1,
+          "text": "released nobodywho-swift-v7.0.0 today"
+        },
+        {
+          "rule": "readme",
+          "points": 1,
+          "text": "docs: README, description, homepage"
+        }
+      ],
+      "topics": [
+        "ai",
+        "expo",
+        "flutter",
+        "gguf",
+        "godot",
+        "godot-engine",
+        "godot-plugin",
+        "godot4",
+        "inference-engine",
+        "kotlin",
+        "llm",
+        "local-llm",
+        "on-device-ai",
+        "python",
+        "python-llm",
+        "react-native",
+        "slm",
+        "stt",
+        "swift",
+        "tts"
+      ],
+      "via_topics": [
+        "godot"
+      ],
+      "created_at": "2024-09-03T12:53:14Z",
+      "pushed_at": "2026-12-11T00:07:43Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 63,
+        "issue_response": {
+          "answered": 1,
+          "total": 2
+        }
+      }
+    },
+    {
+      "full_name": "ZimengXiong/ExcaliDash",
+      "url": "https://github.com/ZimengXiong/ExcaliDash",
+      "score": 24.9,
+      "stars": 1909,
+      "language": "TypeScript",
+      "description": "Self-hosted Excalidraw workspace and Excalidraw+ alternative with saved drawings, collections, real-time collaboration, and OIDC SSO in Docker Compose.",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "3 of your topics (homelab, postgresql, self-hosted)"
+        },
+        {
+          "rule": "outside_prs",
+          "points": 5,
+          "text": "merged 21 outside PRs in 90 days"
+        },
+        {
+          "rule": "star_growth",
+          "points": 3.2,
+          "text": "+22 stars in 5d (~145 a month)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 1d ago"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "LGPL-3.0 licensed"
+        },
+        {
+          "rule": "issue_response",
+          "points": 1,
+          "text": "answered 3 of 9 recent issues"
+        },
+        {
+          "rule": "release",
+          "points": 1,
+          "text": "released v0.7.0 18d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "stars",
+          "points": 0.7,
+          "text": "1909 stars, top 84% in homelab"
+        }
+      ],
+      "topics": [
+        "collaboration",
+        "diagrams",
+        "docker-compose",
+        "excalidash",
+        "excalidraw",
+        "excalidraw-alternative",
+        "excalidraw-platform",
+        "excalidraw-plus-alternative",
+        "homelab",
+        "oidc",
+        "postgresql",
+        "self-hosted",
+        "selfhosted",
+        "sso",
+        "websocket",
+        "whiteboard"
+      ],
+      "via_topics": [
+        "homelab"
+      ],
+      "created_at": "2025-11-22T01:52:29Z",
+      "pushed_at": "2026-12-09T12:14:42Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 21,
+        "issue_response": {
+          "answered": 3,
+          "total": 9
+        }
+      }
+    },
+    {
+      "full_name": "twentyhq/twenty",
+      "url": "https://github.com/twentyhq/twenty",
+      "score": 24.8,
+      "stars": 62123,
+      "language": "TypeScript",
+      "description": "The open alternative to Salesforce, designed for AI.",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (postgresql, react)"
+        },
+        {
+          "rule": "outside_prs",
+          "points": 5,
+          "text": "merged 11 outside PRs in 90 days"
+        },
+        {
+          "rule": "star_growth",
+          "points": 3.8,
+          "text": "+182 stars in 5d (~1202 a month)"
+        },
+        {
+          "rule": "stars",
+          "points": 3,
+          "text": "62123 stars, top 25% in postgresql"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "a license licensed"
+        },
+        {
+          "rule": "contributing",
+          "points": 1,
+          "text": "has a CONTRIBUTING guide"
+        },
+        {
+          "rule": "release",
+          "points": 1,
+          "text": "released twenty/v2.70.0 3d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1,
+          "text": "docs: README, description, homepage"
+        }
+      ],
+      "topics": [
+        "crm",
+        "crm-system",
+        "customer",
+        "good-first-issue",
+        "graphql",
+        "hacktoberfest",
+        "javascript",
+        "marketing",
+        "monorepo",
+        "nestjs",
+        "open-source",
+        "postgresql",
+        "react",
+        "reactjs",
+        "sales",
+        "typescript",
+        "web"
+      ],
+      "via_topics": [
+        "react",
+        "postgresql"
+      ],
+      "created_at": "2022-12-01T13:04:40Z",
+      "pushed_at": "2026-12-11T00:24:57Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 11,
+        "issue_response": {
+          "answered": 0,
+          "total": 0
+        }
+      }
+    },
+    {
+      "full_name": "Dictionarry-Hub/profilarr",
+      "url": "https://github.com/Dictionarry-Hub/profilarr",
+      "score": 24.8,
+      "stars": 2811,
+      "language": "TypeScript",
+      "description": "Configuration Management Platform for Radarr/Sonarr",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "3 of your topics (docker, homelab, self-hosted)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 3d ago"
+        },
+        {
+          "rule": "issue_response",
+          "points": 3,
+          "text": "answered 5 of 5 recent issues"
+        },
+        {
+          "rule": "star_growth",
+          "points": 2.4,
+          "text": "+6 stars in 5d (~40 a month)"
+        },
+        {
+          "rule": "outside_prs",
+          "points": 2,
+          "text": "merged 2 outside PRs in 90 days"
+        },
+        {
+          "rule": "stars",
+          "points": 1.4,
+          "text": "2811 stars, top 65% in homelab"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "AGPL-3.0 licensed"
+        },
+        {
+          "rule": "contributing",
+          "points": 1,
+          "text": "has a CONTRIBUTING guide"
+        },
+        {
+          "rule": "release",
+          "points": 1,
+          "text": "released v2.3.1 50d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1,
+          "text": "docs: README, description, homepage"
+        }
+      ],
+      "topics": [
+        "arr-stack",
+        "custom-formats",
+        "deno",
+        "docker",
+        "homelab",
+        "quality-profiles",
+        "radarr",
+        "self-hosted",
+        "sonarr",
+        "sveltekit",
+        "typescript"
+      ],
+      "via_topics": [
+        "homelab"
+      ],
+      "created_at": "2023-09-29T07:52:08Z",
+      "pushed_at": "2026-12-07T20:46:11Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 2,
+        "issue_response": {
+          "answered": 5,
+          "total": 5
+        }
+      }
+    },
+    {
+      "full_name": "team-spotube/spotube",
+      "url": "https://github.com/team-spotube/spotube",
+      "score": 24.3,
+      "stars": 51296,
+      "language": "Kotlin",
+      "description": "🎧 Open source music streaming app! Available for both desktop & mobile!",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (android, flutter)"
+        },
+        {
+          "rule": "outside_prs",
+          "points": 4,
+          "text": "merged 4 outside PRs in 90 days"
+        },
+        {
+          "rule": "star_growth",
+          "points": 3.8,
+          "text": "+105 stars in 5d (~694 a month)"
+        },
+        {
+          "rule": "stars",
+          "points": 3.1,
+          "text": "51296 stars, top 23% in android"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 3d ago"
+        },
+        {
+          "rule": "issue_response",
+          "points": 1.4,
+          "text": "answered 5 of 11 recent issues"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "AGPL-3.0 licensed"
+        },
+        {
+          "rule": "release",
+          "points": 1,
+          "text": "released v6.2.0 3d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1,
+          "text": "docs: README, description, homepage"
+        }
+      ],
+      "topics": [
+        "android",
+        "android-client",
+        "android-music-player",
+        "desktop-client",
+        "fdroid",
+        "flutter",
+        "flutter-desktop",
+        "linux",
+        "macos",
+        "music",
+        "music-player",
+        "windows",
+        "youtube"
+      ],
+      "via_topics": [
+        "android",
+        "flutter"
+      ],
+      "created_at": "2021-02-14T03:17:58Z",
+      "pushed_at": "2026-12-08T03:28:40Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 4,
+        "issue_response": {
+          "answered": 5,
+          "total": 11
+        }
+      }
+    },
+    {
+      "full_name": "almeidapaulopt/tsdproxy",
+      "url": "https://github.com/almeidapaulopt/tsdproxy",
+      "score": 22.9,
+      "stars": 1822,
+      "language": "Go",
+      "description": "Automatic Tailscale reverse proxy for Docker containers. Zero sidecars. Label-based config. Automatic HTTPS.",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "3 of your topics (docker, homelab, self-hosted)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 3d ago"
+        },
+        {
+          "rule": "star_growth",
+          "points": 2.7,
+          "text": "+9 stars in 5d (~59 a month)"
+        },
+        {
+          "rule": "issue_response",
+          "points": 2.6,
+          "text": "answered 6 of 7 recent issues"
+        },
+        {
+          "rule": "affinity",
+          "points": 1.1,
+          "text": "like your stars: go"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        },
+        {
+          "rule": "contributing",
+          "points": 1,
+          "text": "has a CONTRIBUTING guide"
+        },
+        {
+          "rule": "release",
+          "points": 1,
+          "text": "released v3.0.0-beta.4 2 months ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "stars",
+          "points": 0.5,
+          "text": "1822 stars, top 89% in homelab"
+        }
+      ],
+      "topics": [
+        "automatic",
+        "containers",
+        "docker",
+        "docker-compose",
+        "go",
+        "homelab",
+        "https",
+        "networking",
+        "proxy",
+        "reverse-proxy",
+        "self-hosted",
+        "sidecar",
+        "ssl",
+        "tailscale",
+        "traefik-alternative",
+        "tsnet",
+        "vpn",
+        "wireguard"
+      ],
+      "via_topics": [
+        "homelab"
+      ],
+      "created_at": "2024-10-07T08:57:00Z",
+      "pushed_at": "2026-12-07T20:20:34Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 0,
+        "issue_response": {
+          "answered": 6,
+          "total": 7
+        }
+      }
+    },
+    {
+      "full_name": "ItzCrazyKns/Vane",
+      "url": "https://github.com/ItzCrazyKns/Vane",
+      "score": 20.8,
+      "stars": 38485,
+      "language": "TypeScript",
+      "description": "Vane is an AI-powered answering engine.",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "3 of your topics (ai-agents, llm, machine-learning)"
+        },
+        {
+          "rule": "star_growth",
+          "points": 3.8,
+          "text": "+64 stars in 5d (~423 a month)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 2,
+          "text": "pushed 9d ago"
+        },
+        {
+          "rule": "stars",
+          "points": 1.8,
+          "text": "38485 stars, top 55% in machine-learning"
+        },
+        {
+          "rule": "outside_prs",
+          "points": 1,
+          "text": "merged 1 outside PR in 90 days"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        },
+        {
+          "rule": "contributing",
+          "points": 1,
+          "text": "has a CONTRIBUTING guide"
+        },
+        {
+          "rule": "readme",
+          "points": 0.7,
+          "text": "docs: README, description"
+        },
+        {
+          "rule": "release",
+          "points": 0.5,
+          "text": "released v1.12.2 8 months ago"
+        }
+      ],
+      "topics": [
+        "ai-agents",
+        "ai-search-engine",
+        "answering-engine",
+        "artificial-intelligence",
+        "llm",
+        "machine-learning",
+        "open-source-ai-search-engine",
+        "perplexica",
+        "rag",
+        "search-engine",
+        "searxng",
+        "searxng-copilot",
+        "self-hosted-ai",
+        "vane"
+      ],
+      "via_topics": [
+        "ai-agents",
+        "machine-learning"
+      ],
+      "created_at": "2024-04-09T10:51:32Z",
+      "pushed_at": "2026-12-01T18:45:16Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 1,
+        "issue_response": {
+          "answered": 0,
+          "total": 8
+        }
+      }
+    },
+    {
+      "full_name": "hslr-s/sun-panel",
+      "url": "https://github.com/hslr-s/sun-panel",
+      "score": 20.8,
+      "stars": 5447,
+      "language": "Vue",
+      "description": "A server, NAS navigation panel, Homepage, browser homepage. | 一个服务器、NAS导航面板、Homepage、浏览器首页。",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "4 of your topics (docker, golang, homelab, self-hosted)"
+        },
+        {
+          "rule": "star_growth",
+          "points": 3,
+          "text": "+15 stars in 5d (~99 a month)"
+        },
+        {
+          "rule": "stars",
+          "points": 2.4,
+          "text": "5447 stars, top 41% in homelab"
+        },
+        {
+          "rule": "recent_push",
+          "points": 2,
+          "text": "pushed 9d ago"
+        },
+        {
+          "rule": "issue_response",
+          "points": 1.4,
+          "text": "answered 13 of 28 recent issues"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        },
+        {
+          "rule": "release",
+          "points": 1,
+          "text": "released v2.0.2 14d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1,
+          "text": "docs: README, description, homepage"
+        }
+      ],
+      "topics": [
+        "docker",
+        "gin",
+        "golang",
+        "homelab",
+        "homepage",
+        "nas",
+        "navigationpage",
+        "raspberry-pi",
+        "self-hosted",
+        "startpage",
+        "synology",
+        "vue3"
+      ],
+      "via_topics": [
+        "homelab"
+      ],
+      "created_at": "2023-11-09T04:39:08Z",
+      "pushed_at": "2026-12-01T11:59:22Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 0,
+        "issue_response": {
+          "answered": 13,
+          "total": 28
+        }
+      }
+    },
+    {
+      "full_name": "e2b-dev/runtime",
+      "url": "https://github.com/e2b-dev/runtime",
+      "score": 20.2,
+      "stars": 1929,
+      "language": "Go",
+      "description": "The runtime behind every E2B stack: Cloud, Enterprise, and your own machine.",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "4 of your topics (ai-agents, devtools, golang, llm)"
+        },
+        {
+          "rule": "star_growth",
+          "points": 3.3,
+          "text": "+23 stars in 5d (~152 a month)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 1d ago"
+        },
+        {
+          "rule": "affinity",
+          "points": 1.1,
+          "text": "like your stars: go"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Apache-2.0 licensed"
+        },
+        {
+          "rule": "contributing",
+          "points": 1,
+          "text": "has a CONTRIBUTING guide"
+        },
+        {
+          "rule": "readme",
+          "points": 1,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "release",
+          "points": 0.5,
+          "text": "released 2026.30 3 months ago"
+        },
+        {
+          "rule": "stars",
+          "points": 0.3,
+          "text": "1929 stars, top 92% in llm"
+        }
+      ],
+      "topics": [
+        "ai-agents",
+        "code-interpreter",
+        "consul",
+        "devtools",
+        "firecracker",
+        "gcp",
+        "go",
+        "golang",
+        "gpt",
+        "infra",
+        "kvm",
+        "llm",
+        "microvm",
+        "nomad",
+        "sandbox",
+        "terraform",
+        "vm",
+        "vmm"
+      ],
+      "via_topics": [
+        "devtools"
+      ],
+      "created_at": "2023-08-10T17:37:55Z",
+      "pushed_at": "2026-12-09T23:12:22Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 0,
+        "issue_response": {
+          "answered": 0,
+          "total": 0
+        }
+      }
+    },
+    {
+      "full_name": "ruvnet/ruflo",
+      "url": "https://github.com/ruvnet/ruflo",
+      "score": 16.7,
+      "stars": 84057,
+      "language": "TypeScript",
+      "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (ai-agents, mcp)"
+        },
+        {
+          "rule": "star_growth",
+          "points": 3.8,
+          "text": "+1116 stars in 5d (~7371 a month)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "stars",
+          "points": 2.9,
+          "text": "84057 stars, top 27% in mcp"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        }
+      ],
+      "topics": [
+        "agent-memory",
+        "agent-orchestration",
+        "agentic-ai",
+        "agentic-workflow",
+        "ai-agents",
+        "autonomous-agents",
+        "claude",
+        "claude-code",
+        "codex",
+        "hnsw",
+        "mcp",
+        "mcp-server",
+        "multi-agent",
+        "multi-agent-systems",
+        "plugins",
+        "rvf",
+        "swarm",
+        "swarm-intelligence",
+        "typescript",
+        "vector-search"
+      ],
+      "via_topics": [
+        "ai-agents",
+        "mcp"
+      ],
+      "created_at": "2025-06-02T21:24:20Z",
+      "pushed_at": "2026-12-10T15:41:52Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "siyuan-note/siyuan",
+      "url": "https://github.com/siyuan-note/siyuan",
+      "score": 16.7,
+      "stars": 47640,
+      "language": "TypeScript",
+      "description": "An open-source, privacy-first, self-hosted knowledge workspace where humans and AI agents work together 开源、隐私优先、自托管的知识工作空间，让人与智能体在此协作",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (mcp, self-hosted)"
+        },
+        {
+          "rule": "star_growth",
+          "points": 3.8,
+          "text": "+76 stars in 5d (~502 a month)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "stars",
+          "points": 2.9,
+          "text": "47640 stars, top 27% in self-hosted"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "AGPL-3.0 licensed"
+        }
+      ],
+      "topics": [
+        "agentic-ai",
+        "ai-agent",
+        "knowledge-base",
+        "local-first",
+        "markdown",
+        "mcp",
+        "mindmap",
+        "note-taking",
+        "self-hosted",
+        "siyuan",
+        "workspace"
+      ],
+      "via_topics": [
+        "mcp",
+        "self-hosted"
+      ],
+      "created_at": "2020-08-30T09:21:35Z",
+      "pushed_at": "2026-12-11T03:38:02Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "zereight/gitlab-mcp",
+      "url": "https://github.com/zereight/gitlab-mcp",
+      "score": 16.7,
+      "stars": 2148,
+      "language": "TypeScript",
+      "description": "MCP server for GitLab: 288 tools for projects, MRs, issues, pipelines, wikis and more via the GitLab REST/GraphQL API",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "3 of your topics (devtools, llm, mcp)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "star_growth",
+          "points": 2.8,
+          "text": "+11 stars in 5d (~73 a month)"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        },
+        {
+          "rule": "stars",
+          "points": 0.9,
+          "text": "2148 stars, top 78% in devtools"
+        }
+      ],
+      "topics": [
+        "ai",
+        "claude",
+        "cursor",
+        "devtools",
+        "gitlab",
+        "gitlab-api",
+        "llm",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol"
+      ],
+      "via_topics": [
+        "devtools"
+      ],
+      "created_at": "2025-02-11T01:34:31Z",
+      "pushed_at": "2026-12-11T03:22:21Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "upstash/context7",
+      "url": "https://github.com/upstash/context7",
+      "score": 16.6,
+      "stars": 66230,
+      "language": "TypeScript",
+      "description": "Context7 Platform -- Up-to-date docs for AI agents",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (llm, mcp)"
+        },
+        {
+          "rule": "star_growth",
+          "points": 3.8,
+          "text": "+254 stars in 5d (~1678 a month)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "stars",
+          "points": 2.8,
+          "text": "66230 stars, top 30% in mcp"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        }
+      ],
+      "topics": [
+        "llm",
+        "mcp",
+        "mcp-server",
+        "vibe-coding"
+      ],
+      "via_topics": [
+        "llm",
+        "mcp"
+      ],
+      "created_at": "2025-03-26T23:40:39Z",
+      "pushed_at": "2026-12-10T15:22:34Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "directus/directus",
+      "url": "https://github.com/directus/directus",
+      "score": 16.6,
+      "stars": 39074,
+      "language": "TypeScript",
+      "description": "The flexible backend for all your projects 🐰 Turn your DB into a headless CMS, admin panels, or apps with a custom UI, instant APIs, auth & more.",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (database, postgresql)"
+        },
+        {
+          "rule": "star_growth",
+          "points": 3.8,
+          "text": "+214 stars in 5d (~1413 a month)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "stars",
+          "points": 2.8,
+          "text": "39074 stars, top 31% in database"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "a license licensed"
+        }
+      ],
+      "topics": [
+        "api",
+        "app",
+        "cms",
+        "composable",
+        "data-visualization",
+        "database",
+        "directus",
+        "graphql",
+        "headless-cms",
+        "javascript",
+        "mariadb",
+        "mssql",
+        "mysql",
+        "no-code",
+        "node",
+        "postgresql",
+        "sql",
+        "sqlite",
+        "typescript",
+        "vue"
+      ],
+      "via_topics": [
+        "database",
+        "postgresql"
+      ],
+      "created_at": "2012-12-12T01:35:36Z",
+      "pushed_at": "2026-12-10T20:19:40Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "ImranR98/Obtainium",
+      "url": "https://github.com/ImranR98/Obtainium",
+      "score": 16.6,
+      "stars": 22482,
+      "language": "Dart",
+      "description": "Get Android app updates straight from the source.",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "3 of your topics (android, privacy, security)"
+        },
+        {
+          "rule": "star_growth",
+          "points": 3.8,
+          "text": "+159 stars in 5d (~1050 a month)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 2,
+          "text": "pushed 17d ago"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "GPL-3.0 licensed"
+        },
+        {
+          "rule": "stars",
+          "points": 0.8,
+          "text": "22482 stars, top 80% in privacy"
+        }
+      ],
+      "topics": [
+        "android",
+        "apk",
+        "apk-update",
+        "apk-updater",
+        "app-updater",
+        "automation",
+        "foss",
+        "github",
+        "github-apk-updater",
+        "gitlab",
+        "notifications",
+        "obtainium",
+        "privacy",
+        "security",
+        "update-checker",
+        "updater"
+      ],
+      "via_topics": [
+        "privacy"
+      ],
+      "created_at": "2022-08-11T00:16:36Z",
+      "pushed_at": "2026-11-23T20:00:26Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "tailscale-dev/ScaleTail",
+      "url": "https://github.com/tailscale-dev/ScaleTail",
+      "score": 16.6,
+      "stars": 2342,
+      "language": "Python",
+      "description": "Ready-to-run Docker Compose stacks for 120+ self-hosted apps, each with a Tailscale sidecar and automatic HTTPS",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "3 of your topics (docker, homelab, self-hosted)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 4d ago"
+        },
+        {
+          "rule": "star_growth",
+          "points": 2.4,
+          "text": "+6 stars in 5d (~40 a month)"
+        },
+        {
+          "rule": "stars",
+          "points": 1.2,
+          "text": "2342 stars, top 70% in homelab"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        }
+      ],
+      "topics": [
+        "docker",
+        "docker-compose",
+        "docker-compose-templates",
+        "hacktoberfest",
+        "homelab",
+        "self-hosted",
+        "selfhosted",
+        "sidecar",
+        "tailnet",
+        "tailscale",
+        "tailscale-serve",
+        "zero-trust"
+      ],
+      "via_topics": [
+        "homelab"
+      ],
+      "created_at": "2024-08-29T07:35:40Z",
+      "pushed_at": "2026-12-06T21:21:05Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "alpic-ai/skybridge",
+      "url": "https://github.com/alpic-ai/skybridge",
+      "score": 16.6,
+      "stars": 2223,
+      "language": "TypeScript",
+      "description": "Skybridge is a full-stack TypeScript framework for MCP Apps and ChatGPT Apps. Type-safe. React-powered. Platform-agnostic.",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "3 of your topics (devtools, mcp, react)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 1d ago"
+        },
+        {
+          "rule": "star_growth",
+          "points": 2.3,
+          "text": "+5 stars in 5d (~33 a month)"
+        },
+        {
+          "rule": "stars",
+          "points": 1.3,
+          "text": "2223 stars, top 69% in devtools"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        }
+      ],
+      "topics": [
+        "agent",
+        "ai",
+        "apps-sdk",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "devtools",
+        "ext-apps",
+        "llms",
+        "mcp",
+        "mcp-apps",
+        "mcp-server",
+        "mcp-ui",
+        "modelcontextprotocol",
+        "openai",
+        "react",
+        "skills",
+        "tooling",
+        "typescript"
+      ],
+      "via_topics": [
+        "devtools"
+      ],
+      "created_at": "2025-10-07T05:53:48Z",
+      "pushed_at": "2026-12-09T08:07:42Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "asgeirtj/system_prompts_leaks",
+      "url": "https://github.com/asgeirtj/system_prompts_leaks",
+      "score": 16.5,
+      "stars": 74409,
+      "language": "Python",
+      "description": "Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthropic Claude Code, OpenAI Codex, Google Antigravity, xAI Grok, Meta Muse, Moonshot Kimi, Alibaba Qwen, Z.ai GLM ZCode, MiniMax, Cursor, Perplexity, DeepSeek and 30+ others. Updated daily.",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (ai-agents, llm)"
+        },
+        {
+          "rule": "star_growth",
+          "points": 3.8,
+          "text": "+212 stars in 5d (~1400 a month)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "stars",
+          "points": 2.7,
+          "text": "74409 stars, top 32% in llm"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "CC0-1.0 licensed"
+        }
+      ],
+      "topics": [
+        "ai",
+        "ai-agents",
+        "ai-prompts",
+        "anthropic",
+        "chatbot",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "codex",
+        "cursor",
+        "gemini",
+        "generative-ai",
+        "google",
+        "grok",
+        "llm",
+        "openai",
+        "prompt",
+        "prompt-engineering",
+        "system-prompt",
+        "system-prompts"
+      ],
+      "via_topics": [
+        "llm",
+        "ai-agents"
+      ],
+      "created_at": "2025-05-03T02:43:56Z",
+      "pushed_at": "2026-12-10T22:16:04Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "mem0ai/mem0",
+      "url": "https://github.com/mem0ai/mem0",
+      "score": 16.5,
+      "stars": 70327,
+      "language": "Python",
+      "description": "The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (ai-agents, llm)"
+        },
+        {
+          "rule": "star_growth",
+          "points": 3.8,
+          "text": "+202 stars in 5d (~1334 a month)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 1d ago"
+        },
+        {
+          "rule": "stars",
+          "points": 2.7,
+          "text": "70327 stars, top 34% in llm"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Apache-2.0 licensed"
+        }
+      ],
+      "topics": [
+        "agentic-memory",
+        "agentic-memory-system",
+        "agents",
+        "ai",
+        "ai-agents",
+        "chatgpt",
+        "genai",
+        "llm",
+        "long-term-memory",
+        "memory",
+        "memory-management",
+        "python",
+        "rag",
+        "state-management"
+      ],
+      "via_topics": [
+        "llm",
+        "ai-agents"
+      ],
+      "created_at": "2023-06-20T08:58:36Z",
+      "pushed_at": "2026-12-09T09:26:50Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "reactive-resume/reactive-resume",
+      "url": "https://github.com/reactive-resume/reactive-resume",
+      "score": 16.5,
+      "stars": 46542,
+      "language": "TypeScript",
+      "description": "A one-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable, portable, open-source and free forever. Try it out today!",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (react, self-hosted)"
+        },
+        {
+          "rule": "star_growth",
+          "points": 3.8,
+          "text": "+137 stars in 5d (~905 a month)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 3d ago"
+        },
+        {
+          "rule": "stars",
+          "points": 2.7,
+          "text": "46542 stars, top 33% in self-hosted"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        }
+      ],
+      "topics": [
+        "agent-skills",
+        "ai",
+        "dsh-plugin",
+        "hacktoberfest",
+        "javascript",
+        "mcp-server",
+        "react",
+        "resume-builder",
+        "self-hosted",
+        "typescript"
+      ],
+      "via_topics": [
+        "react",
+        "self-hosted"
+      ],
+      "created_at": "2020-03-25T14:08:22Z",
+      "pushed_at": "2026-12-07T21:09:41Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "keepassxreboot/keepassxc",
+      "url": "https://github.com/keepassxreboot/keepassxc",
+      "score": 16.5,
+      "stars": 30517,
+      "language": "C++",
+      "description": "KeePassXC is a cross-platform community-driven port of the Windows application “KeePass Password Safe”.",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (privacy, security)"
+        },
+        {
+          "rule": "star_growth",
+          "points": 3.8,
+          "text": "+84 stars in 5d (~555 a month)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 1d ago"
+        },
+        {
+          "rule": "stars",
+          "points": 2.7,
+          "text": "30517 stars, top 33% in privacy"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "a license licensed"
+        }
+      ],
+      "topics": [
+        "cross-platform",
+        "hacktoberfest",
+        "keepass",
+        "keepassxc",
+        "linux",
+        "macos",
+        "password",
+        "password-manager",
+        "privacy",
+        "security",
+        "windows",
+        "yubikey"
+      ],
+      "via_topics": [
+        "security",
+        "privacy"
+      ],
+      "created_at": "2016-02-28T15:52:40Z",
+      "pushed_at": "2026-12-09T18:20:50Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "Freika/dawarich",
+      "url": "https://github.com/Freika/dawarich",
+      "score": 16.5,
+      "stars": 11117,
+      "language": "Ruby",
+      "description": "Your favorite self-hostable alternative to Google Timeline (Google Location History)",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (homelab, self-hosted)"
+        },
+        {
+          "rule": "star_growth",
+          "points": 3.4,
+          "text": "+30 stars in 5d (~198 a month)"
+        },
+        {
+          "rule": "stars",
+          "points": 3.1,
+          "text": "11117 stars, top 22% in homelab"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "AGPL-3.0 licensed"
+        }
+      ],
+      "topics": [
+        "google-maps",
+        "gpslogger",
+        "hacktoberfest",
+        "homelab",
+        "maps",
+        "memory",
+        "owntracks",
+        "self-hosted",
+        "timeline"
+      ],
+      "via_topics": [
+        "homelab"
+      ],
+      "created_at": "2024-03-24T19:46:00Z",
+      "pushed_at": "2026-12-10T22:01:13Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "Mintplex-Labs/anything-llm",
+      "url": "https://github.com/Mintplex-Labs/anything-llm",
+      "score": 16.4,
+      "stars": 69083,
+      "language": "JavaScript",
+      "description": "Stop renting your intelligence. Own it with AnythingLLM. Everything you need for a powerful local-first agent experience",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (ai-agents, llm)"
+        },
+        {
+          "rule": "star_growth",
+          "points": 3.8,
+          "text": "+126 stars in 5d (~832 a month)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "stars",
+          "points": 2.6,
+          "text": "69083 stars, top 37% in llm"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        }
+      ],
+      "topics": [
+        "agent-computer",
+        "agent-harness",
+        "agent-orchestration",
+        "agentic-ai",
+        "agentic-workflow",
+        "ai-agents",
+        "computer-use",
+        "hermes-agent",
+        "llm",
+        "local-ai",
+        "localai",
+        "multimodal",
+        "rag",
+        "self-hosted-ai",
+        "vector-database"
+      ],
+      "via_topics": [
+        "llm",
+        "ai-agents"
+      ],
+      "created_at": "2023-06-04T02:29:14Z",
+      "pushed_at": "2026-12-11T01:12:51Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "aaif-goose/goose",
+      "url": "https://github.com/aaif-goose/goose",
+      "score": 16.4,
+      "stars": 57528,
+      "language": "Rust",
+      "description": "an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and test with any LLM",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (ai-agents, mcp)"
+        },
+        {
+          "rule": "star_growth",
+          "points": 3.8,
+          "text": "+169 stars in 5d (~1116 a month)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "stars",
+          "points": 2.6,
+          "text": "57528 stars, top 36% in mcp"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Apache-2.0 licensed"
+        }
+      ],
+      "topics": [
+        "acp",
+        "ai",
+        "ai-agents",
+        "mcp"
+      ],
+      "via_topics": [
+        "ai-agents",
+        "mcp"
+      ],
+      "created_at": "2024-08-23T19:03:36Z",
+      "pushed_at": "2026-12-10T20:11:44Z",
+      "lang": "en",
+      "health": null
+    }
+  ]
+}

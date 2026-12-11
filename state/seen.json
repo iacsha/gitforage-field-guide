@@ -37,6 +37,14 @@
       "first_seen": "2026-11-21T02:22:18.024Z",
       "score": 15.3
     },
+    "a2ui-project/a2ui": {
+      "first_seen": "2026-12-11T04:45:31.112Z",
+      "score": 20.3
+    },
+    "aaif-goose/goose": {
+      "first_seen": "2026-12-11T04:46:20.559Z",
+      "score": 16.4
+    },
     "addyosmani/agent-skills": {
       "first_seen": "2026-11-21T01:53:28.376Z",
       "score": 11.6
@@ -44,6 +52,10 @@
     "aden-hive/hive": {
       "first_seen": "2026-11-21T02:03:52.621Z",
       "score": 16.6
+    },
+    "adguardteam/adguardhome": {
+      "first_seen": "2026-12-11T04:45:31.112Z",
+      "score": 19.8
     },
     "adminsyspro/proxcenter-ui": {
       "first_seen": "2026-11-20T15:16:01.255Z",
@@ -125,6 +137,10 @@
       "first_seen": "2026-11-21T02:04:34.922Z",
       "score": 15.3
     },
+    "almeidapaulopt/tsdproxy": {
+      "first_seen": "2026-12-11T04:46:20.559Z",
+      "score": 22.9
+    },
     "almeidazs/better-drizzle": {
       "first_seen": "2026-11-30T01:14:35.820Z",
       "score": 12
@@ -132,6 +148,10 @@
     "alpcanaydin/tusk": {
       "first_seen": "2026-11-21T02:32:20.595Z",
       "score": 20.5
+    },
+    "alpic-ai/skybridge": {
+      "first_seen": "2026-12-11T04:46:20.559Z",
+      "score": 16.6
     },
     "altimateai/altimate-code": {
       "first_seen": "2026-11-22T14:48:30.311Z",
@@ -197,6 +217,10 @@
       "first_seen": "2026-11-29T15:47:04.215Z",
       "score": 13.5
     },
+    "asgeirtj/system_prompts_leaks": {
+      "first_seen": "2026-12-11T04:46:20.559Z",
+      "score": 16.5
+    },
     "asklokesh/loki-mode": {
       "first_seen": "2026-11-21T02:04:34.922Z",
       "score": 15.8
@@ -217,6 +241,10 @@
       "first_seen": "2026-12-07T13:19:21.054Z",
       "score": 18.6
     },
+    "authelia/authelia": {
+      "first_seen": "2026-12-11T04:45:31.112Z",
+      "score": 24.5
+    },
     "automatous-io/shelly-1-gen4-matter-thread": {
       "first_seen": "2026-11-20T20:24:07.829Z",
       "score": 19.7
@@ -228,6 +256,10 @@
     "automattic/harper": {
       "first_seen": "2026-12-06T15:52:40.259Z",
       "score": 25.6
+    },
+    "av/harbor": {
+      "first_seen": "2026-12-11T04:46:20.559Z",
+      "score": 27
     },
     "awbx/fhir-dsl": {
       "first_seen": "2026-11-20T13:31:38.346Z",
@@ -249,9 +281,17 @@
       "first_seen": "2026-11-20T20:24:07.829Z",
       "score": 20
     },
+    "berriai/litellm": {
+      "first_seen": "2026-12-11T04:45:31.112Z",
+      "score": 20
+    },
     "betterleaks/betterleaks": {
       "first_seen": "2026-11-30T01:13:48.099Z",
       "score": 18.6
+    },
+    "bevyengine/bevy": {
+      "first_seen": "2026-12-11T04:45:31.112Z",
+      "score": 24.3
     },
     "binaricat/netcatty": {
       "first_seen": "2026-11-30T01:13:48.099Z",
@@ -329,6 +369,10 @@
       "first_seen": "2026-11-21T02:32:20.595Z",
       "score": 16.2
     },
+    "bytedance/deer-flow": {
+      "first_seen": "2026-12-11T04:46:20.559Z",
+      "score": 26.3
+    },
     "c0rnelone/sensor-presencia": {
       "first_seen": "2026-11-20T20:24:45.097Z",
       "score": 15
@@ -389,6 +433,10 @@
       "first_seen": "2026-12-06T15:52:40.259Z",
       "score": 25.2
     },
+    "charmbracelet/vhs": {
+      "first_seen": "2026-12-11T04:45:31.112Z",
+      "score": 24.2
+    },
     "cheaper-inference/omniroute": {
       "first_seen": "2026-11-20T13:32:28.157Z",
       "score": 17.6
@@ -400,6 +448,10 @@
     "chiefgyk3d/clouds-against-humanity": {
       "first_seen": "2026-11-30T01:13:48.099Z",
       "score": 13.8
+    },
+    "chromedevtools/chrome-devtools-mcp": {
+      "first_seen": "2026-12-11T04:45:31.112Z",
+      "score": 24.2
     },
     "claudiodangelis/qrcp": {
       "first_seen": "2026-11-22T14:47:44.356Z",
@@ -416,6 +468,10 @@
     "clinia/context-engine-studio": {
       "first_seen": "2026-11-21T01:52:42.278Z",
       "score": 14.4
+    },
+    "clipy-recorder/clipy": {
+      "first_seen": "2026-12-11T04:46:20.559Z",
+      "score": 29
     },
     "cloakhq/cloakbrowser": {
       "first_seen": "2026-11-21T02:22:18.024Z",
@@ -457,6 +513,10 @@
       "first_seen": "2026-11-29T15:46:25.362Z",
       "score": 29.1
     },
+    "coplaydev/unity-mcp": {
+      "first_seen": "2026-12-11T04:45:31.112Z",
+      "score": 24.8
+    },
     "coreyhaines31/marketingskills": {
       "first_seen": "2026-11-20T20:24:45.097Z",
       "score": 22
@@ -484,6 +544,10 @@
     "dakheera47/job-ops": {
       "first_seen": "2026-11-21T01:53:28.376Z",
       "score": 21.9
+    },
+    "dani-garcia/vaultwarden": {
+      "first_seen": "2026-12-11T04:45:31.112Z",
+      "score": 20.4
     },
     "danielwh2/sprite-stacking": {
       "first_seen": "2026-11-30T01:13:48.099Z",
@@ -557,6 +621,10 @@
       "first_seen": "2026-12-07T13:19:21.054Z",
       "score": 12.7
     },
+    "dictionarry-hub/profilarr": {
+      "first_seen": "2026-12-11T04:46:20.559Z",
+      "score": 24.8
+    },
     "different-ai/openwork": {
       "first_seen": "2026-12-06T15:53:21.653Z",
       "score": 20.2
@@ -568,6 +636,14 @@
     "diginaat/godot": {
       "first_seen": "2026-12-07T13:19:21.054Z",
       "score": 16.3
+    },
+    "dioxuslabs/dioxus": {
+      "first_seen": "2026-12-11T04:45:31.112Z",
+      "score": 24.9
+    },
+    "directus/directus": {
+      "first_seen": "2026-12-11T04:46:20.559Z",
+      "score": 16.6
     },
     "dmellok/tesserae": {
       "first_seen": "2026-11-20T13:47:58.838Z",
@@ -613,6 +689,10 @@
       "first_seen": "2026-12-06T15:52:40.259Z",
       "score": 21.4
     },
+    "e2b-dev/runtime": {
+      "first_seen": "2026-12-11T04:46:20.559Z",
+      "score": 20.2
+    },
     "ebony-vinyl/dsh-our-free-model": {
       "first_seen": "2026-11-21T01:52:42.278Z",
       "score": 17.4
@@ -637,6 +717,10 @@
       "first_seen": "2026-11-21T02:31:38.834Z",
       "score": 23.1
     },
+    "el4cteo/rust-blender-mcp": {
+      "first_seen": "2026-12-11T04:45:31.112Z",
+      "score": 19.9
+    },
     "elie222/rakazo": {
       "first_seen": "2026-11-20T13:31:38.346Z",
       "score": 24.6
@@ -644,6 +728,10 @@
     "elliotfontaine/yard-godot": {
       "first_seen": "2026-12-07T13:19:59.200Z",
       "score": 22.1
+    },
+    "emilk/egui": {
+      "first_seen": "2026-12-11T04:45:31.112Z",
+      "score": 20.4
     },
     "emilkowalski/skills": {
       "first_seen": "2026-11-21T02:21:27.609Z",
@@ -721,6 +809,10 @@
       "first_seen": "2026-12-07T13:19:59.200Z",
       "score": 9.9
     },
+    "firecrawl/firecrawl": {
+      "first_seen": "2026-12-11T04:45:31.112Z",
+      "score": 23.3
+    },
     "firecrawl/pdf-inspector": {
       "first_seen": "2026-12-07T13:19:59.200Z",
       "score": 12.6
@@ -748,6 +840,10 @@
     "frameleaf/frameleaf-app": {
       "first_seen": "2026-11-20T13:32:28.157Z",
       "score": 20.4
+    },
+    "freika/dawarich": {
+      "first_seen": "2026-12-11T04:46:20.559Z",
+      "score": 16.5
     },
     "frigadehq/yogurt": {
       "first_seen": "2026-11-22T14:47:44.356Z",
@@ -917,6 +1013,10 @@
       "first_seen": "2026-11-20T20:24:07.829Z",
       "score": 16.1
     },
+    "gyulyvgc/sniffnet": {
+      "first_seen": "2026-12-11T04:46:20.559Z",
+      "score": 29.3
+    },
     "h4ckf0r0day/obscura": {
       "first_seen": "2026-12-06T15:53:21.653Z",
       "score": 11.2
@@ -969,6 +1069,10 @@
       "first_seen": "2026-11-22T14:47:44.356Z",
       "score": 18.4
     },
+    "henrygd/beszel": {
+      "first_seen": "2026-12-11T04:45:31.112Z",
+      "score": 20.6
+    },
     "henryndubuaku/intelligent-systems-compendium": {
       "first_seen": "2026-12-07T13:19:21.054Z",
       "score": 14.3
@@ -976,6 +1080,10 @@
     "herdrdev/herdr": {
       "first_seen": "2026-11-20T13:31:38.346Z",
       "score": 24.6
+    },
+    "heroiclabs/nakama": {
+      "first_seen": "2026-12-11T04:45:31.112Z",
+      "score": 25.6
     },
     "hexmora/fluxdown": {
       "first_seen": "2026-11-22T14:47:44.356Z",
@@ -1029,6 +1137,10 @@
       "first_seen": "2026-11-22T14:47:44.356Z",
       "score": 20.7
     },
+    "hslr-s/sun-panel": {
+      "first_seen": "2026-12-11T04:46:20.559Z",
+      "score": 20.8
+    },
     "htdt/godogen": {
       "first_seen": "2026-12-07T13:19:21.054Z",
       "score": 12.5
@@ -1069,6 +1181,10 @@
       "first_seen": "2026-11-21T02:21:27.609Z",
       "score": 12.1
     },
+    "imranr98/obtainium": {
+      "first_seen": "2026-12-11T04:46:20.559Z",
+      "score": 16.6
+    },
     "inlitx/streak": {
       "first_seen": "2026-11-22T14:47:44.356Z",
       "score": 16.9
@@ -1084,6 +1200,10 @@
     "iofficeai/officecli": {
       "first_seen": "2026-11-20T15:16:42.294Z",
       "score": 25.4
+    },
+    "itzcrazykns/vane": {
+      "first_seen": "2026-12-11T04:46:20.559Z",
+      "score": 20.8
     },
     "ivanmurzak/godot-mcp": {
       "first_seen": "2026-11-21T02:32:20.595Z",
@@ -1189,6 +1309,10 @@
       "first_seen": "2026-12-06T15:53:21.653Z",
       "score": 25.7
     },
+    "keepassxreboot/keepassxc": {
+      "first_seen": "2026-12-11T04:46:20.559Z",
+      "score": 16.5
+    },
     "kellyjonbrazil/jc": {
       "first_seen": "2026-12-07T13:19:21.054Z",
       "score": 12.4
@@ -1241,6 +1365,14 @@
       "first_seen": "2026-11-21T01:53:28.376Z",
       "score": 16.2
     },
+    "kovidgoyal/kitty": {
+      "first_seen": "2026-12-11T04:45:31.112Z",
+      "score": 22.6
+    },
+    "kubai087/kubai-icons": {
+      "first_seen": "2026-12-11T04:45:31.112Z",
+      "score": 25.3
+    },
     "kuberwastaken/claurst": {
       "first_seen": "2026-11-21T01:53:28.376Z",
       "score": 19.2
@@ -1264,6 +1396,10 @@
     "labtether/labtether": {
       "first_seen": "2026-11-20T20:24:45.097Z",
       "score": 21.8
+    },
+    "langgenius/dify": {
+      "first_seen": "2026-12-11T04:45:31.112Z",
+      "score": 24.2
     },
     "layhorn/script-automation-toolkit": {
       "first_seen": "2026-11-21T02:21:27.609Z",
@@ -1316,6 +1452,10 @@
     "lnkiai/m3e-canvas": {
       "first_seen": "2026-11-30T01:14:35.820Z",
       "score": 11.3
+    },
+    "louislam/uptime-kuma": {
+      "first_seen": "2026-12-11T04:45:31.112Z",
+      "score": 20.6
     },
     "lucas-martinic/polyfork-catalog": {
       "first_seen": "2026-12-07T13:19:21.054Z",
@@ -1421,6 +1561,10 @@
       "first_seen": "2026-11-20T13:31:38.346Z",
       "score": 20.8
     },
+    "mem0ai/mem0": {
+      "first_seen": "2026-12-11T04:46:20.559Z",
+      "score": 16.5
+    },
     "mempalace/mempalace": {
       "first_seen": "2026-11-21T02:03:52.621Z",
       "score": 17
@@ -1481,6 +1625,10 @@
       "first_seen": "2026-11-20T20:24:07.829Z",
       "score": 16.1
     },
+    "mintplex-labs/anything-llm": {
+      "first_seen": "2026-12-11T04:46:20.559Z",
+      "score": 16.4
+    },
     "mjmirza/app-store-compliance": {
       "first_seen": "2026-11-30T01:13:48.099Z",
       "score": 18.3
@@ -1492,6 +1640,10 @@
     "modem-dev/hunk": {
       "first_seen": "2026-11-20T15:16:42.294Z",
       "score": 14.5
+    },
+    "modsetter/surfsense": {
+      "first_seen": "2026-12-11T04:45:31.112Z",
+      "score": 20.7
     },
     "momenbasel/puremac": {
       "first_seen": "2026-12-07T13:19:59.200Z",
@@ -1569,6 +1721,10 @@
       "first_seen": "2026-11-29T15:47:04.215Z",
       "score": 27.1
     },
+    "netbootxyz/netboot.xyz": {
+      "first_seen": "2026-12-11T04:46:20.559Z",
+      "score": 25.5
+    },
     "netease-youdao/lobsterai": {
       "first_seen": "2026-11-21T02:32:20.595Z",
       "score": 15.8
@@ -1608,6 +1764,10 @@
     "nirholas/servers": {
       "first_seen": "2026-11-20T20:55:09.685Z",
       "score": 12.9
+    },
+    "nobodywho-ooo/nobodywho": {
+      "first_seen": "2026-12-11T04:46:20.559Z",
+      "score": 25.2
     },
     "nolabs-ai/nono": {
       "first_seen": "2026-11-21T02:32:20.595Z",
@@ -1752,6 +1912,10 @@
     "openselena/libreget": {
       "first_seen": "2026-11-21T02:31:38.834Z",
       "score": 18.6
+    },
+    "orama-interactive/pixelorama": {
+      "first_seen": "2026-12-11T04:45:31.112Z",
+      "score": 20.4
     },
     "orf/gping": {
       "first_seen": "2026-11-22T14:47:44.356Z",
@@ -1977,6 +2141,10 @@
       "first_seen": "2026-11-20T20:24:45.097Z",
       "score": 13.8
     },
+    "rasbt/llms-from-scratch": {
+      "first_seen": "2026-12-11T04:45:31.112Z",
+      "score": 22.3
+    },
     "rasonyang/ai-native-callcenter": {
       "first_seen": "2026-11-29T15:47:04.215Z",
       "score": 26.2
@@ -1992,6 +2160,10 @@
     "rcourtman/pulse": {
       "first_seen": "2026-11-29T15:46:25.362Z",
       "score": 27.4
+    },
+    "reactive-resume/reactive-resume": {
+      "first_seen": "2026-12-11T04:46:20.559Z",
+      "score": 16.5
     },
     "real-lab-nu/medicalrsi": {
       "first_seen": "2026-12-06T15:53:21.653Z",
@@ -2081,6 +2253,10 @@
       "first_seen": "2026-11-21T02:04:34.922Z",
       "score": 11
     },
+    "ruvnet/ruflo": {
+      "first_seen": "2026-12-11T04:46:20.559Z",
+      "score": 16.7
+    },
     "ruvnet/ruview": {
       "first_seen": "2026-11-29T15:46:25.362Z",
       "score": 27.3
@@ -2124,6 +2300,10 @@
     "scottsturrock/open-suite": {
       "first_seen": "2026-12-06T15:53:21.653Z",
       "score": 11.1
+    },
+    "screenpipe/screenpipe": {
+      "first_seen": "2026-12-11T04:45:31.112Z",
+      "score": 19.9
     },
     "sealambda/chironium": {
       "first_seen": "2026-11-30T01:14:35.820Z",
@@ -2184,6 +2364,10 @@
     "six2dez/burp-ai-agent": {
       "first_seen": "2026-11-30T01:14:35.820Z",
       "score": 17.8
+    },
+    "siyuan-note/siyuan": {
+      "first_seen": "2026-12-11T04:46:20.559Z",
+      "score": 16.7
     },
     "skalesapp/skales": {
       "first_seen": "2026-11-29T15:47:04.215Z",
@@ -2325,9 +2509,17 @@
       "first_seen": "2026-11-21T02:31:38.834Z",
       "score": 19.1
     },
+    "tabler/tabler-icons": {
+      "first_seen": "2026-12-11T04:45:31.112Z",
+      "score": 24.2
+    },
     "tabularisdb/tabularis": {
       "first_seen": "2026-11-21T02:32:20.595Z",
       "score": 26.3
+    },
+    "tailscale-dev/scaletail": {
+      "first_seen": "2026-12-11T04:46:20.559Z",
+      "score": 16.6
     },
     "takuma-komatsu/godot-dn2cpp": {
       "first_seen": "2026-11-29T15:47:04.215Z",
@@ -2357,6 +2549,10 @@
       "first_seen": "2026-11-20T13:48:44.477Z",
       "score": 22.6
     },
+    "team-spotube/spotube": {
+      "first_seen": "2026-12-11T04:46:20.559Z",
+      "score": 24.3
+    },
     "tejas-ta/predikit": {
       "first_seen": "2026-11-30T01:14:35.820Z",
       "score": 11.8
@@ -2369,6 +2565,10 @@
       "first_seen": "2026-11-20T15:16:42.294Z",
       "score": 20.3
     },
+    "tencent/weknora": {
+      "first_seen": "2026-12-11T04:45:31.112Z",
+      "score": 19.8
+    },
     "tencentcloud/tencentdb-agent-memory": {
       "first_seen": "2026-12-07T13:19:21.054Z",
       "score": 16.2
@@ -2380,6 +2580,10 @@
     "termix-ssh/termix": {
       "first_seen": "2026-11-29T15:46:25.362Z",
       "score": 23.2
+    },
+    "termux/termux-app": {
+      "first_seen": "2026-12-11T04:45:31.112Z",
+      "score": 22.3
     },
     "the-poom/the_poom": {
       "first_seen": "2026-11-20T20:55:09.685Z",
@@ -2485,6 +2689,10 @@
       "first_seen": "2026-12-06T15:52:40.259Z",
       "score": 21.1
     },
+    "twentyhq/twenty": {
+      "first_seen": "2026-12-11T04:46:20.559Z",
+      "score": 24.8
+    },
     "twigpine/openclaude": {
       "first_seen": "2026-11-21T01:53:28.376Z",
       "score": 11.8
@@ -2501,9 +2709,21 @@
       "first_seen": "2026-11-20T13:31:38.346Z",
       "score": 25.3
     },
+    "unslothai/unsloth": {
+      "first_seen": "2026-12-11T04:45:31.112Z",
+      "score": 20.3
+    },
     "unstablebuild/rune": {
       "first_seen": "2026-11-20T15:16:01.255Z",
       "score": 20.8
+    },
+    "upstash/context7": {
+      "first_seen": "2026-12-11T04:46:20.559Z",
+      "score": 16.6
+    },
+    "usememos/memos": {
+      "first_seen": "2026-12-11T04:45:31.112Z",
+      "score": 28
     },
     "vaibhav-kakde-in/mdhero": {
       "first_seen": "2026-12-07T13:19:21.054Z",
@@ -2601,6 +2821,10 @@
       "first_seen": "2026-12-07T13:19:21.054Z",
       "score": 23.5
     },
+    "wrong-nebula/sculta": {
+      "first_seen": "2026-12-11T04:45:31.112Z",
+      "score": 20.5
+    },
     "wso2/fhir-mcp-server": {
       "first_seen": "2026-11-20T20:54:28.201Z",
       "score": 15.1
@@ -2661,6 +2885,10 @@
       "first_seen": "2026-11-29T15:47:04.215Z",
       "score": 22.9
     },
+    "yt-dlp/yt-dlp": {
+      "first_seen": "2026-12-11T04:45:31.112Z",
+      "score": 20.6
+    },
     "yusufceng1z/ding": {
       "first_seen": "2026-11-21T02:31:38.834Z",
       "score": 18.9
@@ -2685,6 +2913,14 @@
       "first_seen": "2026-11-22T14:47:44.356Z",
       "score": 20.6
     },
+    "zereight/gitlab-mcp": {
+      "first_seen": "2026-12-11T04:46:20.559Z",
+      "score": 16.7
+    },
+    "zeroclaw-labs/zeroclaw": {
+      "first_seen": "2026-12-11T04:46:20.559Z",
+      "score": 27
+    },
     "zhayujie/cowagent": {
       "first_seen": "2026-12-06T15:52:40.259Z",
       "score": 21.2
@@ -2696,6 +2932,10 @@
     "zibo-chen/subnetdesk": {
       "first_seen": "2026-11-21T02:32:20.595Z",
       "score": 15.8
+    },
+    "zimengxiong/excalidash": {
+      "first_seen": "2026-12-11T04:46:20.559Z",
+      "score": 24.9
     },
     "zimengxiong/pancakeslicer": {
       "first_seen": "2026-11-29T15:47:04.215Z",
