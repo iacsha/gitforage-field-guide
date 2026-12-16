@@ -497,6 +497,7 @@
    "stars_at_first_seen": 39879,
    "stars_last": 40161,
    "tracked_since": "2026-11-29",
+   "trending_first": "2026-12-16",
    "trending_from": "2026-11-29"
   },
   "arcboxlabs/arcbox": {
@@ -7319,6 +7320,6 @@
    "trending_from": "2026-11-21"
   }
  },
- "updated": "2026-12-16T03:10:03.410Z",
+ "updated": "2026-12-16T18:21:27.186Z",
  "version": 1
 }
