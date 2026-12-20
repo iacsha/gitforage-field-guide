@@ -1,22 +1,22 @@
 {
  "version": 1,
- "generated_at": "2026-12-13T21:46:46.095Z",
+ "generated_at": "2026-12-20T12:27:11.310Z",
  "items": [
   {
    "upstream": {
     "full_name": "react/create-react-app",
-    "stars": 103191,
+    "stars": 103187,
     "archived": false,
     "pushed_at": "2025-02-15T01:32:11Z",
     "topic": "react"
    },
    "fork": {
     "full_name": "kitze/custom-react-scripts",
-    "stars": 987,
-    "open_issues": 44,
-    "created_at": "2016-09-24T09:56:20.000Z",
-    "pushed_at": "2026-10-28T11:42:16.000Z",
-    "ahead_by": 201,
+    "stars": 986,
+    "open_issues": 40,
+    "created_at": "2016-09-24T09:56:20Z",
+    "pushed_at": "2026-12-13T07:11:02Z",
+    "ahead_by": 211,
     "behind_by": 1430,
     "release": {
      "tag": "v0.0.11",
@@ -24,36 +24,12 @@
     }
    },
    "points_here": false,
-   "checked_at": "2026-11-21T02:23:29.460Z"
-  },
-  {
-   "upstream": {
-    "full_name": "vercel/pkg",
-    "stars": 24282,
-    "archived": true,
-    "pushed_at": "2024-01-03T01:38:16Z",
-    "topic": "cli"
-   },
-   "fork": {
-    "full_name": "yao-pkg/pkg",
-    "stars": 934,
-    "open_issues": 56,
-    "created_at": "2023-10-03T06:33:58.000Z",
-    "pushed_at": "2026-11-18T16:23:35.000Z",
-    "ahead_by": 217,
-    "behind_by": 1,
-    "release": {
-     "tag": "v6.25.0",
-     "published_at": "2026-11-02T14:59:57.000Z"
-    }
-   },
-   "points_here": false,
-   "checked_at": "2026-11-21T01:55:37.868Z"
+   "checked_at": "2026-12-20T12:27:11.310Z"
   },
   {
    "upstream": {
     "full_name": "jopohl/urh",
-    "stars": 12647,
+    "stars": 12648,
     "archived": true,
     "pushed_at": "2025-12-19T14:25:58Z",
     "topic": "security"
@@ -77,39 +53,39 @@
   {
    "upstream": {
     "full_name": "GitSquared/edex-ui",
-    "stars": 45033,
+    "stars": 45028,
     "archived": true,
     "pushed_at": "2021-10-19T22:38:47Z",
     "topic": "terminal"
    },
    "fork": {
     "full_name": "andreas-hartmann/xdex-ui",
-    "stars": 107,
-    "open_issues": 15,
-    "created_at": "2025-05-24T16:30:04.000Z",
-    "pushed_at": "2026-11-01T12:26:41.000Z",
-    "ahead_by": 272,
+    "stars": 109,
+    "open_issues": 23,
+    "created_at": "2025-05-24T16:30:04Z",
+    "pushed_at": "2026-12-17T05:20:32Z",
+    "ahead_by": 277,
     "behind_by": 0,
     "release": null
    },
    "points_here": false,
-   "checked_at": "2026-11-21T01:44:22.686Z"
+   "checked_at": "2026-12-20T12:27:11.310Z"
   },
   {
    "upstream": {
     "full_name": "vercel/hyper",
-    "stars": 44726,
+    "stars": 44717,
     "archived": true,
     "pushed_at": "2026-11-04T19:31:46Z",
     "topic": "react"
    },
    "fork": {
     "full_name": "quine-global/hyper",
-    "stars": 81,
-    "open_issues": 55,
-    "created_at": "2024-09-18T02:35:09.000Z",
-    "pushed_at": "2026-11-16T04:37:55.000Z",
-    "ahead_by": 225,
+    "stars": 84,
+    "open_issues": 16,
+    "created_at": "2024-09-18T02:35:09Z",
+    "pushed_at": "2026-12-20T09:47:09Z",
+    "ahead_by": 327,
     "behind_by": 2,
     "release": {
      "tag": "v4.0.0-q-canary.22",
@@ -117,12 +93,12 @@
     }
    },
    "points_here": false,
-   "checked_at": "2026-11-21T01:44:22.686Z"
+   "checked_at": "2026-12-20T12:27:11.310Z"
   },
   {
    "upstream": {
     "full_name": "gophish/gophish",
-    "stars": 14503,
+    "stars": 14515,
     "archived": false,
     "pushed_at": "2024-09-23T04:24:43Z",
     "topic": "security"
@@ -145,77 +121,8 @@
   },
   {
    "upstream": {
-    "full_name": "fathyb/carbonyl",
-    "stars": 19628,
-    "archived": false,
-    "pushed_at": "2024-07-01T14:31:50Z",
-    "topic": "terminal"
-   },
-   "fork": {
-    "full_name": "jmagly/carbonyl",
-    "stars": 37,
-    "open_issues": 0,
-    "created_at": "2026-04-02T01:40:13.000Z",
-    "pushed_at": "2026-09-04T05:06:25.000Z",
-    "ahead_by": 464,
-    "behind_by": 0,
-    "release": {
-     "tag": "v0.2.0-alpha.18",
-     "published_at": "2026-07-05T14:27:04.000Z"
-    }
-   },
-   "points_here": false,
-   "checked_at": "2026-11-21T02:13:27.654Z"
-  },
-  {
-   "upstream": {
-    "full_name": "esengine/DeepSeek-Reasonix",
-    "stars": 35972,
-    "archived": true,
-    "pushed_at": "2026-11-12T08:30:31Z",
-    "topic": "llm"
-   },
-   "fork": {
-    "full_name": "Linearl/DeepSeek-Reasonix",
-    "stars": 33,
-    "open_issues": 1,
-    "created_at": "2026-08-12T10:27:51.000Z",
-    "pushed_at": "2026-11-21T01:17:10.000Z",
-    "ahead_by": 7666,
-    "behind_by": 7898,
-    "release": {
-     "tag": "desktop-v1.38.3-20261120-1645",
-     "published_at": "2026-11-20T07:07:37.000Z"
-    }
-   },
-   "points_here": false,
-   "checked_at": "2026-11-21T01:44:22.686Z"
-  },
-  {
-   "upstream": {
-    "full_name": "trimstray/the-book-of-secret-knowledge",
-    "stars": 265757,
-    "archived": false,
-    "pushed_at": "2024-11-19T14:00:38Z",
-    "topic": "security"
-   },
-   "fork": {
-    "full_name": "jacob-kraniak/the-book-of-secret-knowledge",
-    "stars": 28,
-    "open_issues": 6,
-    "created_at": "2026-03-03T20:48:15.000Z",
-    "pushed_at": "2026-05-27T15:45:25.000Z",
-    "ahead_by": 152,
-    "behind_by": 0,
-    "release": null
-   },
-   "points_here": false,
-   "checked_at": "2026-11-21T02:23:29.460Z"
-  },
-  {
-   "upstream": {
     "full_name": "theatre-js/theatre",
-    "stars": 13310,
+    "stars": 13353,
     "archived": false,
     "pushed_at": "2024-08-14T13:20:18Z",
     "topic": "devtools"
@@ -239,7 +146,7 @@
   {
    "upstream": {
     "full_name": "vercel/commerce",
-    "stars": 14300,
+    "stars": 14301,
     "archived": true,
     "pushed_at": "2026-10-19T17:00:06Z",
     "topic": "react"
@@ -260,7 +167,7 @@
   {
    "upstream": {
     "full_name": "maybe-finance/maybe",
-    "stars": 54156,
+    "stars": 54149,
     "archived": true,
     "pushed_at": "2025-07-24T22:20:44Z",
     "topic": "postgresql"
@@ -269,8 +176,8 @@
     "full_name": "chancenhq/sure",
     "stars": 20,
     "open_issues": 13,
-    "created_at": "2025-07-28T15:51:48.000Z",
-    "pushed_at": "2026-10-11T22:37:48.000Z",
+    "created_at": "2025-07-28T15:51:48Z",
+    "pushed_at": "2026-10-11T22:37:48Z",
     "ahead_by": 1023,
     "behind_by": 0,
     "release": {
@@ -279,22 +186,22 @@
     }
    },
    "points_here": false,
-   "checked_at": "2026-11-21T02:23:29.460Z"
+   "checked_at": "2026-12-20T12:27:11.310Z"
   },
   {
    "upstream": {
     "full_name": "FlowiseAI/Flowise",
-    "stars": 55612,
+    "stars": 55626,
     "archived": true,
     "pushed_at": "2026-08-13T12:38:19Z",
     "topic": "react"
    },
    "fork": {
-    "full_name": "dblagbro/flow-wiser",
-    "stars": 10,
-    "open_issues": 1,
-    "created_at": "2023-12-21T16:21:53.000Z",
-    "pushed_at": "2026-11-14T16:45:41.000Z",
+    "full_name": "aiguru-info/flow-wiser",
+    "stars": 12,
+    "open_issues": 7,
+    "created_at": "2023-12-21T16:21:53Z",
+    "pushed_at": "2026-12-13T00:03:09Z",
     "ahead_by": 263,
     "behind_by": 7,
     "release": {
@@ -303,7 +210,28 @@
     }
    },
    "points_here": false,
-   "checked_at": "2026-11-21T02:23:29.460Z"
+   "checked_at": "2026-12-20T12:27:11.310Z"
+  },
+  {
+   "upstream": {
+    "full_name": "bytedance/UI-TARS-desktop",
+    "stars": 39603,
+    "archived": true,
+    "pushed_at": "2026-10-09T01:29:53Z",
+    "topic": "mcp"
+   },
+   "fork": {
+    "full_name": "rain2create/Cyrvis",
+    "stars": 6,
+    "open_issues": 1,
+    "created_at": "2026-11-14T12:22:07Z",
+    "pushed_at": "2026-11-21T13:12:03Z",
+    "ahead_by": 106,
+    "behind_by": 0,
+    "release": null
+   },
+   "points_here": false,
+   "checked_at": "2026-12-20T12:27:11.310Z"
   },
   {
    "upstream": {
@@ -329,7 +257,7 @@
   {
    "upstream": {
     "full_name": "RightNow-AI/openfang",
-    "stars": 18305,
+    "stars": 18302,
     "archived": true,
     "pushed_at": "2026-07-02T08:13:12Z",
     "topic": "llm"
@@ -353,7 +281,7 @@
   {
    "upstream": {
     "full_name": "tomnomnom/gron",
-    "stars": 14543,
+    "stars": 14548,
     "archived": false,
     "pushed_at": "2025-05-31T15:00:47Z",
     "topic": "cli"
@@ -410,7 +338,7 @@
    "item": null
   },
   "avik-jain/100-days-of-ml-code": {
-   "at": "2026-11-21T02:23:29.460Z",
+   "at": "2026-12-20T12:27:11.310Z",
    "item": null
   },
   "bcicen/ctop": {
@@ -434,8 +362,28 @@
    "item": null
   },
   "bytedance/ui-tars-desktop": {
-   "at": "2026-11-21T02:23:29.460Z",
-   "item": null
+   "at": "2026-12-20T12:27:11.310Z",
+   "item": {
+    "upstream": {
+     "full_name": "bytedance/UI-TARS-desktop",
+     "stars": 39603,
+     "archived": true,
+     "pushed_at": "2026-10-09T01:29:53Z",
+     "topic": "mcp"
+    },
+    "fork": {
+     "full_name": "rain2create/Cyrvis",
+     "stars": 6,
+     "open_issues": 1,
+     "created_at": "2026-11-14T12:22:07Z",
+     "pushed_at": "2026-11-21T13:12:03Z",
+     "ahead_by": 106,
+     "behind_by": 0,
+     "release": null
+    },
+    "points_here": false,
+    "checked_at": "2026-12-20T12:27:11.310Z"
+   }
   },
   "chainlit/chainlit": {
    "at": "2026-12-07T13:10:58.659Z",
@@ -485,7 +433,7 @@
    "item": null
   },
   "d2l-ai/d2l-zh": {
-   "at": "2026-11-21T02:23:29.460Z",
+   "at": "2026-12-20T12:27:11.310Z",
    "item": null
   },
   "datawhalechina/llm-cookbook": {
@@ -497,7 +445,7 @@
    "item": null
   },
   "daytonaio/daytona": {
-   "at": "2026-11-21T02:23:29.460Z",
+   "at": "2026-12-20T12:27:11.310Z",
    "item": null
   },
   "deepseek-ai/janus": {
@@ -610,21 +558,21 @@
    }
   },
   "flowiseai/flowise": {
-   "at": "2026-11-21T02:23:29.460Z",
+   "at": "2026-12-20T12:27:11.310Z",
    "item": {
     "upstream": {
      "full_name": "FlowiseAI/Flowise",
-     "stars": 55584,
+     "stars": 55626,
      "archived": true,
-     "pushed_at": "2026-08-13T12:38:19.000Z",
+     "pushed_at": "2026-08-13T12:38:19Z",
      "topic": "react"
     },
     "fork": {
-     "full_name": "dblagbro/flow-wiser",
-     "stars": 10,
-     "open_issues": 1,
-     "created_at": "2023-12-21T16:21:53.000Z",
-     "pushed_at": "2026-11-14T16:45:41.000Z",
+     "full_name": "aiguru-info/flow-wiser",
+     "stars": 12,
+     "open_issues": 7,
+     "created_at": "2023-12-21T16:21:53Z",
+     "pushed_at": "2026-12-13T00:03:09Z",
      "ahead_by": 263,
      "behind_by": 7,
      "release": {
@@ -633,7 +581,7 @@
      }
     },
     "points_here": false,
-    "checked_at": "2026-11-21T02:23:29.460Z"
+    "checked_at": "2026-12-20T12:27:11.310Z"
    }
   },
   "formidablelabs/webpack-dashboard": {
@@ -645,27 +593,27 @@
    "item": null
   },
   "gitsquared/edex-ui": {
-   "at": "2026-11-21T01:44:22.686Z",
+   "at": "2026-12-20T12:27:11.310Z",
    "item": {
     "upstream": {
      "full_name": "GitSquared/edex-ui",
-     "stars": 45036,
+     "stars": 45028,
      "archived": true,
-     "pushed_at": "2021-10-19T22:38:47.000Z",
+     "pushed_at": "2021-10-19T22:38:47Z",
      "topic": "terminal"
     },
     "fork": {
      "full_name": "andreas-hartmann/xdex-ui",
-     "stars": 107,
-     "open_issues": 15,
-     "created_at": "2025-05-24T16:30:04.000Z",
-     "pushed_at": "2026-11-01T12:26:41.000Z",
-     "ahead_by": 272,
+     "stars": 109,
+     "open_issues": 23,
+     "created_at": "2025-05-24T16:30:04Z",
+     "pushed_at": "2026-12-17T05:20:32Z",
+     "ahead_by": 277,
      "behind_by": 0,
      "release": null
     },
     "points_here": false,
-    "checked_at": "2026-11-21T01:44:22.686Z"
+    "checked_at": "2026-12-20T12:27:11.310Z"
    }
   },
   "goldbergyoni/javascript-testing-best-practices": {
@@ -846,21 +794,21 @@
    }
   },
   "maybe-finance/maybe": {
-   "at": "2026-11-21T02:23:29.460Z",
+   "at": "2026-12-20T12:27:11.310Z",
    "item": {
     "upstream": {
      "full_name": "maybe-finance/maybe",
-     "stars": 54187,
+     "stars": 54149,
      "archived": true,
-     "pushed_at": "2025-07-24T22:20:44.000Z",
+     "pushed_at": "2025-07-24T22:20:44Z",
      "topic": "postgresql"
     },
     "fork": {
      "full_name": "chancenhq/sure",
      "stars": 20,
      "open_issues": 13,
-     "created_at": "2025-07-28T15:51:48.000Z",
-     "pushed_at": "2026-10-11T22:37:48.000Z",
+     "created_at": "2025-07-28T15:51:48Z",
+     "pushed_at": "2026-10-11T22:37:48Z",
      "ahead_by": 1023,
      "behind_by": 0,
      "release": {
@@ -869,7 +817,7 @@
      }
     },
     "points_here": false,
-    "checked_at": "2026-11-21T02:23:29.460Z"
+    "checked_at": "2026-12-20T12:27:11.310Z"
    }
   },
   "mikeroyal/self-hosting-guide": {
@@ -921,22 +869,22 @@
    "item": null
   },
   "react/create-react-app": {
-   "at": "2026-11-21T02:23:29.460Z",
+   "at": "2026-12-20T12:27:11.310Z",
    "item": {
     "upstream": {
      "full_name": "react/create-react-app",
-     "stars": 103223,
+     "stars": 103187,
      "archived": false,
-     "pushed_at": "2025-02-15T01:32:11.000Z",
+     "pushed_at": "2025-02-15T01:32:11Z",
      "topic": "react"
     },
     "fork": {
      "full_name": "kitze/custom-react-scripts",
-     "stars": 987,
-     "open_issues": 44,
-     "created_at": "2016-09-24T09:56:20.000Z",
-     "pushed_at": "2026-10-28T11:42:16.000Z",
-     "ahead_by": 201,
+     "stars": 986,
+     "open_issues": 40,
+     "created_at": "2016-09-24T09:56:20Z",
+     "pushed_at": "2026-12-13T07:11:02Z",
+     "ahead_by": 211,
      "behind_by": 1430,
      "release": {
       "tag": "v0.0.11",
@@ -944,7 +892,7 @@
      }
     },
     "points_here": false,
-    "checked_at": "2026-11-21T02:23:29.460Z"
+    "checked_at": "2026-12-20T12:27:11.310Z"
    }
   },
   "reactide/reactide": {
@@ -1110,28 +1058,8 @@
    "item": null
   },
   "trimstray/the-book-of-secret-knowledge": {
-   "at": "2026-11-21T02:23:29.460Z",
-   "item": {
-    "upstream": {
-     "full_name": "trimstray/the-book-of-secret-knowledge",
-     "stars": 260043,
-     "archived": false,
-     "pushed_at": "2024-11-19T14:00:38.000Z",
-     "topic": "security"
-    },
-    "fork": {
-     "full_name": "jacob-kraniak/the-book-of-secret-knowledge",
-     "stars": 28,
-     "open_issues": 6,
-     "created_at": "2026-03-03T20:48:15.000Z",
-     "pushed_at": "2026-05-27T15:45:25.000Z",
-     "ahead_by": 152,
-     "behind_by": 0,
-     "release": null
-    },
-    "points_here": false,
-    "checked_at": "2026-11-21T02:23:29.460Z"
-   }
+   "at": "2026-12-20T12:27:11.310Z",
+   "item": null
   },
   "typicode/hotel": {
    "at": "2026-12-13T21:46:46.095Z",
@@ -1166,22 +1094,22 @@
    }
   },
   "vercel/hyper": {
-   "at": "2026-11-21T01:44:22.686Z",
+   "at": "2026-12-20T12:27:11.310Z",
    "item": {
     "upstream": {
      "full_name": "vercel/hyper",
-     "stars": 44745,
+     "stars": 44717,
      "archived": true,
-     "pushed_at": "2026-11-04T19:31:46.000Z",
-     "topic": "terminal"
+     "pushed_at": "2026-11-04T19:31:46Z",
+     "topic": "react"
     },
     "fork": {
      "full_name": "quine-global/hyper",
-     "stars": 81,
-     "open_issues": 55,
-     "created_at": "2024-09-18T02:35:09.000Z",
-     "pushed_at": "2026-11-16T04:37:55.000Z",
-     "ahead_by": 225,
+     "stars": 84,
+     "open_issues": 16,
+     "created_at": "2024-09-18T02:35:09Z",
+     "pushed_at": "2026-12-20T09:47:09Z",
+     "ahead_by": 327,
      "behind_by": 2,
      "release": {
       "tag": "v4.0.0-q-canary.22",
@@ -1189,7 +1117,7 @@
      }
     },
     "points_here": false,
-    "checked_at": "2026-11-21T01:44:22.686Z"
+    "checked_at": "2026-12-20T12:27:11.310Z"
    }
   },
   "vercel/pkg": {

@@ -1,0 +1,1743 @@
+{
+  "version": 1,
+  "date": "2026-12-20",
+  "mode": "contribute",
+  "generated_at": "2026-12-20T12:35:57.964Z",
+  "items": [
+    {
+      "full_name": "Gradiated/grad",
+      "url": "https://github.com/Gradiated/grad",
+      "score": 21.9,
+      "stars": 1523,
+      "language": "Python",
+      "description": "Open-source post-training stack for developers. Train, evaluate and ship task-specific models.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (llm, machine-learning)"
+        },
+        {
+          "rule": "outside_prs",
+          "points": 5,
+          "text": "merged 95 outside PRs in 90 days"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 3.9,
+          "text": "~1987 stars a month (new, 23d ago, top 22% in machine-learning)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        },
+        {
+          "rule": "contributing",
+          "points": 1,
+          "text": "has a CONTRIBUTING guide"
+        },
+        {
+          "rule": "release",
+          "points": 1,
+          "text": "released v0.7.0 1d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1,
+          "text": "docs: README, description, homepage"
+        }
+      ],
+      "topics": [
+        "ai",
+        "fine-tuning",
+        "llm",
+        "lora",
+        "machine-learning",
+        "mlops",
+        "post-training",
+        "training"
+      ],
+      "via_topics": [
+        "machine-learning"
+      ],
+      "created_at": "2026-11-26T23:13:51Z",
+      "pushed_at": "2026-12-20T03:46:49Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 95,
+        "issue_response": {
+          "answered": 0,
+          "total": 1
+        }
+      }
+    },
+    {
+      "full_name": "lynxbase/lynxdb",
+      "url": "https://github.com/lynxbase/lynxdb",
+      "score": 20.8,
+      "stars": 511,
+      "language": "Go",
+      "description": "A lightweight schema-on-read analytics in a single binary",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (database, golang)"
+        },
+        {
+          "rule": "outside_prs",
+          "points": 5,
+          "text": "merged 8 outside PRs in 90 days"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 1d ago"
+        },
+        {
+          "rule": "good_first_issue",
+          "points": 1.5,
+          "text": "2 good first issues, 1 help wanted"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 1.3,
+          "text": "~53 stars a month (new, 10 months ago, top 74% in database)"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Apache-2.0 licensed"
+        },
+        {
+          "rule": "contributing",
+          "points": 1,
+          "text": "has a CONTRIBUTING guide"
+        },
+        {
+          "rule": "release",
+          "points": 1,
+          "text": "released v26.12.3.29-stable 12d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1,
+          "text": "docs: README, description, homepage"
+        }
+      ],
+      "topics": [
+        "analytics",
+        "database",
+        "devops",
+        "golang",
+        "logging",
+        "splunk"
+      ],
+      "via_topics": [
+        "database"
+      ],
+      "created_at": "2026-03-03T12:48:10Z",
+      "pushed_at": "2026-12-18T22:09:52Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 8,
+        "issue_response": {
+          "answered": 1,
+          "total": 1
+        }
+      }
+    },
+    {
+      "full_name": "likelovewant/ollama-for-amd",
+      "url": "https://github.com/likelovewant/ollama-for-amd",
+      "score": 20.4,
+      "stars": 1791,
+      "language": "Go",
+      "description": "Get up and running with Llama 3, Mistral, Gemma, and other large language models.by adding more amd gpu support.",
+      "sources": [
+        "fork"
+      ],
+      "reasons": [
+        {
+          "rule": "fork_ahead",
+          "points": 10,
+          "text": "live fork of ollama/ollama: 241 commits ahead, 59 behind"
+        },
+        {
+          "rule": "stars",
+          "points": 3.3,
+          "text": "1791 stars, top 17% of this run"
+        },
+        {
+          "rule": "issue_response",
+          "points": 2.9,
+          "text": "answered 27 of 28 recent issues"
+        },
+        {
+          "rule": "recent_push",
+          "points": 2,
+          "text": "pushed 8d ago"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        },
+        {
+          "rule": "readme",
+          "points": 0.7,
+          "text": "docs: description, homepage"
+        },
+        {
+          "rule": "release",
+          "points": 0.5,
+          "text": "released v0.33.0 4 months ago"
+        }
+      ],
+      "topics": [],
+      "via_topics": [],
+      "created_at": "2024-05-03T15:51:18Z",
+      "pushed_at": "2026-12-12T08:59:48Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 0,
+        "issue_response": {
+          "answered": 27,
+          "total": 28
+        }
+      }
+    },
+    {
+      "full_name": "gelenmedya/rustyfiles",
+      "url": "https://github.com/gelenmedya/rustyfiles",
+      "score": 19.7,
+      "stars": 16239,
+      "language": "Rust",
+      "description": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "outside_prs",
+          "points": 5,
+          "text": "merged 85 outside PRs in 90 days"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 4.7,
+          "text": "~11599 stars a month (new, 42d ago, top 7% in rust)"
+        },
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic rust"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        },
+        {
+          "rule": "contributing",
+          "points": 1,
+          "text": "has a CONTRIBUTING guide"
+        },
+        {
+          "rule": "release",
+          "points": 1,
+          "text": "released v1.3.1 1d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1,
+          "text": "docs: README, description, homepage"
+        }
+      ],
+      "topics": [
+        "archive-manager",
+        "desktop-app",
+        "dual-pane",
+        "explorer-alternative",
+        "file-browser",
+        "file-explorer",
+        "file-manager",
+        "fluent-design",
+        "gpu-accelerated",
+        "gpui",
+        "macos",
+        "mica",
+        "productivity",
+        "quick-look",
+        "rust",
+        "rust-gui",
+        "tabs",
+        "windows",
+        "windows-11",
+        "windows-explorer"
+      ],
+      "via_topics": [
+        "rust"
+      ],
+      "created_at": "2026-11-07T19:58:59Z",
+      "pushed_at": "2026-12-20T12:23:12Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 85,
+        "issue_response": {
+          "answered": 0,
+          "total": 0
+        }
+      }
+    },
+    {
+      "full_name": "openhackai/OpenHack",
+      "url": "https://github.com/openhackai/OpenHack",
+      "score": 18.9,
+      "stars": 2393,
+      "language": "TypeScript",
+      "description": "The #1 Open Source Pentest Harness",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (llm, security)"
+        },
+        {
+          "rule": "outside_prs",
+          "points": 5,
+          "text": "merged 10 outside PRs in 90 days"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 1.9,
+          "text": "~340 stars a month (new, 7 months ago, top 63% in security)"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "AGPL-3.0 licensed"
+        },
+        {
+          "rule": "release",
+          "points": 1,
+          "text": "released v2.1.1 1d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1,
+          "text": "docs: README, description, homepage"
+        }
+      ],
+      "topics": [
+        "agents",
+        "ai",
+        "cybersecurity",
+        "hacking",
+        "llm",
+        "pentest",
+        "sast",
+        "security"
+      ],
+      "via_topics": [
+        "security"
+      ],
+      "created_at": "2026-05-23T06:52:21Z",
+      "pushed_at": "2026-12-20T03:40:21Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 10,
+        "issue_response": {
+          "answered": 0,
+          "total": 0
+        }
+      }
+    },
+    {
+      "full_name": "DarrellBest-Org/godot",
+      "url": "https://github.com/DarrellBest-Org/godot",
+      "score": 18.7,
+      "stars": 0,
+      "language": "C++",
+      "description": "Godot Engine – Multi-platform 2D and 3D game engine",
+      "sources": [
+        "fork"
+      ],
+      "reasons": [
+        {
+          "rule": "fork_ahead",
+          "points": 10,
+          "text": "live fork of godotengine/godot: 63 commits ahead"
+        },
+        {
+          "rule": "outside_prs",
+          "points": 4,
+          "text": "merged 4 outside PRs in 90 days"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        },
+        {
+          "rule": "readme",
+          "points": 0.7,
+          "text": "docs: description, homepage"
+        }
+      ],
+      "topics": [],
+      "via_topics": [],
+      "created_at": "2026-12-19T09:22:35Z",
+      "pushed_at": "2026-12-20T12:25:01Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 4,
+        "issue_response": {
+          "answered": 0,
+          "total": 0
+        }
+      }
+    },
+    {
+      "full_name": "igor-alexandrov/tabletist",
+      "url": "https://github.com/igor-alexandrov/tabletist",
+      "score": 18.6,
+      "stars": 325,
+      "language": "Rust",
+      "description": "Fast, native database GUI built in Rust. Query databases and files together with DuckDB. Supports PostgreSQL, MySQL, MariaDB, SQLite, Redis and BigQuery. Linux, macOS and Windows. MIT licensed.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "4 of your topics (database, mcp, postgresql, rust)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 2.6,
+          "text": "~120 stars a month (new, 3 months ago, top 49% in database)"
+        },
+        {
+          "rule": "outside_prs",
+          "points": 1,
+          "text": "merged 1 outside PR in 90 days"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        },
+        {
+          "rule": "release",
+          "points": 1,
+          "text": "released v0.11.1 1d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1,
+          "text": "docs: README, description, homepage"
+        }
+      ],
+      "topics": [
+        "bigquery",
+        "database",
+        "database-client",
+        "database-gui",
+        "duckdb",
+        "egui",
+        "hyprland",
+        "linux",
+        "macos",
+        "mcp",
+        "mysql",
+        "omarchy",
+        "postgresql",
+        "redis",
+        "rust",
+        "sql",
+        "sql-client",
+        "sqlite",
+        "wayland",
+        "windows"
+      ],
+      "via_topics": [
+        "database"
+      ],
+      "created_at": "2026-09-29T14:30:54Z",
+      "pushed_at": "2026-12-20T04:52:26Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 1,
+        "issue_response": {
+          "answered": 0,
+          "total": 0
+        }
+      }
+    },
+    {
+      "full_name": "ZOUMIGAstudio/zoumiga-engine-",
+      "url": "https://github.com/ZOUMIGAstudio/zoumiga-engine-",
+      "score": 18.5,
+      "stars": 1,
+      "language": "C++",
+      "description": "ZOUMIGA Engine – Multi-platform 2D and 3D game engine",
+      "sources": [
+        "fork"
+      ],
+      "reasons": [
+        {
+          "rule": "fork_ahead",
+          "points": 10,
+          "text": "live fork of godotengine/godot: 38 commits ahead"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 4.2,
+          "text": "~4 stars a month (new, today, top 17% of this run)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        },
+        {
+          "rule": "readme",
+          "points": 0.3,
+          "text": "docs: description"
+        }
+      ],
+      "topics": [],
+      "via_topics": [],
+      "created_at": "2026-12-20T06:21:37Z",
+      "pushed_at": "2026-12-20T08:54:13Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 0,
+        "issue_response": {
+          "answered": 0,
+          "total": 0
+        }
+      }
+    },
+    {
+      "full_name": "DeadInternetStudios/unslop-godot",
+      "url": "https://github.com/DeadInternetStudios/unslop-godot",
+      "score": 17.2,
+      "stars": 1348,
+      "language": "JavaScript",
+      "description": "Find broken GDScript and scene connections in Godot 4. Test fixes in a copy of your game with Codex, Claude Code or Cursor",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (gamedev, godot)"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 4.2,
+          "text": "~2528 stars a month (new, 16d ago, top 17% in godot)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 3d ago"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        },
+        {
+          "rule": "contributing",
+          "points": 1,
+          "text": "has a CONTRIBUTING guide"
+        },
+        {
+          "rule": "release",
+          "points": 1,
+          "text": "released v0.3.0 3d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1,
+          "text": "docs: README, description, homepage"
+        }
+      ],
+      "topics": [
+        "agent-skills",
+        "ai-agent-skills",
+        "ai-code-review",
+        "claude-code-skill",
+        "code-review",
+        "codex-skill",
+        "cursor-ai",
+        "debugging",
+        "game-testing",
+        "gamedev",
+        "gamedev-tools",
+        "gdscript",
+        "github-actions",
+        "godot",
+        "godot-4",
+        "godot-engine",
+        "godot4",
+        "linter",
+        "mcp-server",
+        "static-analysis"
+      ],
+      "via_topics": [
+        "gamedev",
+        "godot"
+      ],
+      "created_at": "2026-12-03T14:50:15Z",
+      "pushed_at": "2026-12-16T21:47:00Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 0,
+        "issue_response": {
+          "answered": 0,
+          "total": 0
+        }
+      }
+    },
+    {
+      "full_name": "woods6205/ren-py-8",
+      "url": "https://github.com/woods6205/ren-py-8",
+      "score": 14.9,
+      "stars": 389,
+      "language": "Rust",
+      "description": "Ren Py 8 is an open-source visual novel engine that lets writers and developers script branching narrative games with Python and a custom dialogue language.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (gamedev, godot)"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 3.9,
+          "text": "~1667 stars a month (new, 4d ago, top 23% in gamedev)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 2d ago"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "a license licensed"
+        },
+        {
+          "rule": "readme",
+          "points": 1,
+          "text": "docs: README, description, homepage"
+        }
+      ],
+      "topics": [
+        "3d",
+        "beginner-ren-py-8",
+        "directx",
+        "game",
+        "game-engine",
+        "gamedev",
+        "godot",
+        "graphics",
+        "homebrew",
+        "opengl",
+        "playstation-portable",
+        "py-8",
+        "ren-py",
+        "ren-py-8-basics",
+        "ren-py-8-course",
+        "ren-py-8-guide",
+        "ren-py-8-tutorial",
+        "ren-py-8-windows-11",
+        "rendering",
+        "visual-novel"
+      ],
+      "via_topics": [
+        "godot"
+      ],
+      "created_at": "2026-12-15T23:09:33Z",
+      "pushed_at": "2026-12-17T16:51:26Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 0,
+        "issue_response": {
+          "answered": 0,
+          "total": 0
+        }
+      }
+    },
+    {
+      "full_name": "Gargantua-GameEngine/gargantua-engine",
+      "url": "https://github.com/Gargantua-GameEngine/gargantua-engine",
+      "score": 14.7,
+      "stars": 0,
+      "language": null,
+      "description": "Gargantua engine: Godot fork with changes for AI agent control. Not an official Godot release.",
+      "sources": [
+        "fork"
+      ],
+      "reasons": [
+        {
+          "rule": "fork_ahead",
+          "points": 10,
+          "text": "live fork of godotengine/godot: 152 commits ahead, 4553 behind"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        },
+        {
+          "rule": "readme",
+          "points": 0.7,
+          "text": "docs: description, homepage"
+        }
+      ],
+      "topics": [],
+      "via_topics": [],
+      "created_at": "2026-12-20T01:37:40Z",
+      "pushed_at": "2026-12-20T01:45:09Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 0,
+        "issue_response": {
+          "answered": 0,
+          "total": 0
+        }
+      }
+    },
+    {
+      "full_name": "jamilarman96-hash/immich",
+      "url": "https://github.com/jamilarman96-hash/immich",
+      "score": 12.1,
+      "stars": 1,
+      "language": "TypeScript",
+      "description": "High performance self-hosted photo and video management solution.",
+      "sources": [
+        "fork"
+      ],
+      "reasons": [
+        {
+          "rule": "star_velocity",
+          "points": 4.2,
+          "text": "~4 stars a month (new, today, top 17% of this run)"
+        },
+        {
+          "rule": "fork_ahead",
+          "points": 3.2,
+          "text": "live fork of immich-app/immich: 2 commits ahead"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "AGPL-3.0 licensed"
+        },
+        {
+          "rule": "readme",
+          "points": 0.7,
+          "text": "docs: description, homepage"
+        }
+      ],
+      "topics": [],
+      "via_topics": [],
+      "created_at": "2026-12-19T20:07:01Z",
+      "pushed_at": "2026-12-19T20:10:44Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 0,
+        "issue_response": {
+          "answered": 0,
+          "total": 0
+        }
+      }
+    },
+    {
+      "full_name": "Blu3Plus87/godot-4-4",
+      "url": "https://github.com/Blu3Plus87/godot-4-4",
+      "score": 12,
+      "stars": 390,
+      "language": "Rust",
+      "description": "Godot 4 4 is a free open source game engine for 2D and 3D projects, giving developers a scene based editor and node system to build and export games.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "star_velocity",
+          "points": 4,
+          "text": "~1671 stars a month (new, 4d ago, top 20% in godot)"
+        },
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic godot"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 2d ago"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "a license licensed"
+        },
+        {
+          "rule": "readme",
+          "points": 1,
+          "text": "docs: README, description, homepage"
+        }
+      ],
+      "topics": [
+        "addon",
+        "game",
+        "game-development",
+        "gdscript",
+        "godot",
+        "godot-4-4",
+        "godot-4-4-tutorial",
+        "godot-4-6",
+        "godot-4-rpg-tutorial",
+        "godot-engine",
+        "godot-game",
+        "godot-plugin",
+        "godot-tutorial",
+        "jit",
+        "modding",
+        "mpv",
+        "sandbox",
+        "tools",
+        "ugc",
+        "windows"
+      ],
+      "via_topics": [
+        "godot"
+      ],
+      "created_at": "2026-12-15T22:33:24Z",
+      "pushed_at": "2026-12-17T16:46:23Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 0,
+        "issue_response": {
+          "answered": 0,
+          "total": 0
+        }
+      }
+    },
+    {
+      "full_name": "reylosql/kyber",
+      "url": "https://github.com/reylosql/kyber",
+      "score": 10.6,
+      "stars": 771,
+      "language": "TypeScript",
+      "description": "An in-database reactivity engine & extension for live queries in Postgres",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "star_velocity",
+          "points": 3.6,
+          "text": "~482 stars a month (new, 48d ago, top 29% in postgresql)"
+        },
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic postgresql"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        }
+      ],
+      "topics": [
+        "backend",
+        "postgresql",
+        "reactivity"
+      ],
+      "via_topics": [
+        "postgresql"
+      ],
+      "created_at": "2026-11-02T07:50:31Z",
+      "pushed_at": "2026-12-20T11:49:55Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "mizorewww/laya-mlx",
+      "url": "https://github.com/mizorewww/laya-mlx",
+      "score": 10.3,
+      "stars": 7162,
+      "language": "Python",
+      "description": "Native MLX runtime for Laya typed decision models — 7–14 ms short decisions on M3 Max. No text generation, PyTorch, or cloud API.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "star_velocity",
+          "points": 4.3,
+          "text": "~2361 stars a month (new, 3 months ago, top 15% in machine-learning)"
+        },
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic machine-learning"
+        },
+        {
+          "rule": "recent_push",
+          "points": 2,
+          "text": "pushed 8d ago"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Apache-2.0 licensed"
+        }
+      ],
+      "topics": [
+        "apple-silicon",
+        "decision-model",
+        "inference",
+        "laya",
+        "local-ai",
+        "machine-learning",
+        "mlx",
+        "modernbert",
+        "system-one",
+        "typed-decisions"
+      ],
+      "via_topics": [
+        "machine-learning"
+      ],
+      "created_at": "2026-09-19T13:50:26Z",
+      "pushed_at": "2026-12-12T07:28:41Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "yjeanrenaud/yj_nearbyglasses",
+      "url": "https://github.com/yjeanrenaud/yj_nearbyglasses",
+      "score": 9.6,
+      "stars": 2668,
+      "language": "Kotlin",
+      "description": "attempting to detect smart glasses nearby and warn you",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (android, privacy)"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 1.6,
+          "text": "~257 stars a month (new, 10 months ago, top 69% in privacy)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 1,
+          "text": "pushed 48d ago"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "AGPL-3.0 licensed"
+        }
+      ],
+      "topics": [
+        "android",
+        "android-app",
+        "meta",
+        "privacy",
+        "privacy-protection",
+        "ray-ban-meta-smart-glasses",
+        "self-defense",
+        "smartglasses",
+        "smartphone"
+      ],
+      "via_topics": [
+        "privacy"
+      ],
+      "created_at": "2026-02-11T13:56:36Z",
+      "pushed_at": "2026-11-01T20:41:10Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "SkepticMystic/svelte",
+      "url": "https://github.com/SkepticMystic/svelte",
+      "score": 9.5,
+      "stars": 0,
+      "language": "JavaScript",
+      "description": "web development for the rest of us",
+      "sources": [
+        "fork"
+      ],
+      "reasons": [
+        {
+          "rule": "fork_ahead",
+          "points": 4,
+          "text": "live fork of sveltejs/svelte: 3 commits ahead"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "affinity",
+          "points": 1.5,
+          "text": "like your stars: svelte"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        }
+      ],
+      "topics": [],
+      "via_topics": [],
+      "created_at": "2026-12-19T17:26:45Z",
+      "pushed_at": "2026-12-20T06:09:56Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "motiful/cc-gateway",
+      "url": "https://github.com/motiful/cc-gateway",
+      "score": 9.3,
+      "stars": 3098,
+      "language": "TypeScript",
+      "description": "AI API identity gateway — reverse proxy that normalizes device fingerprints and telemetry for privacy-preserving API proxying",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (docker, privacy)"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 2.3,
+          "text": "~353 stars a month (new, 9 months ago, top 55% in docker)"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        }
+      ],
+      "topics": [
+        "anthropic",
+        "api-gateway",
+        "claude-code",
+        "docker",
+        "fingerprint",
+        "privacy",
+        "reverse-proxy",
+        "telemetry",
+        "typescript"
+      ],
+      "via_topics": [
+        "privacy",
+        "docker"
+      ],
+      "created_at": "2026-03-31T22:07:01Z",
+      "pushed_at": "2026-04-02T10:50:07Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "denislupookov/altersend",
+      "url": "https://github.com/denislupookov/altersend",
+      "score": 9.2,
+      "stars": 2836,
+      "language": "TypeScript",
+      "description": "Send files directly between devices over the internet - no cloud storage, no size limits.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic privacy"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 2.2,
+          "text": "~390 stars a month (new, 7 months ago, top 57% in privacy)"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Apache-2.0 licensed"
+        }
+      ],
+      "topics": [
+        "cross-platform",
+        "data-transfer",
+        "decentralized",
+        "file-sharing",
+        "file-transfer",
+        "hole-punching",
+        "open-source",
+        "p2p",
+        "peer-to-peer",
+        "privacy",
+        "privacy-tools"
+      ],
+      "via_topics": [
+        "privacy"
+      ],
+      "created_at": "2026-05-15T17:28:55Z",
+      "pushed_at": "2026-12-20T10:46:17Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "LUC4N3X/Levyra-deepsound",
+      "url": "https://github.com/LUC4N3X/Levyra-deepsound",
+      "score": 9.1,
+      "stars": 4157,
+      "language": "Kotlin",
+      "description": "Made for listening, not logging in. Levyra is an open-source music player for Android and Windows, bringing music discovery, synced lyrics, radio and beautiful artwork together. No ads, no tracking, just music ♫",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic android"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 2.1,
+          "text": "~717 stars a month (new, 6 months ago, top 58% in android)"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "GPL-3.0 licensed"
+        }
+      ],
+      "topics": [
+        "ad-free-music",
+        "android",
+        "android-music-player",
+        "apple-music",
+        "audio-player",
+        "foss",
+        "jetpack-compose",
+        "jiosaavn",
+        "kotlin",
+        "material3-expressive",
+        "music-client",
+        "music-downloader",
+        "music-player",
+        "music-streaming",
+        "newpipe",
+        "offline-music-player",
+        "open-source",
+        "spotify",
+        "youtube",
+        "youtube-music"
+      ],
+      "via_topics": [
+        "android"
+      ],
+      "created_at": "2026-06-28T19:00:45Z",
+      "pushed_at": "2026-12-20T12:21:47Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "ljagiello/ctf-skills",
+      "url": "https://github.com/ljagiello/ctf-skills",
+      "score": 9.1,
+      "stars": 3905,
+      "language": "Python",
+      "description": "Agent skills for solving CTF challenges - web exploitation, binary pwn, crypto, reverse engineering, forensics, OSINT, and more",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic security"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 3d ago"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 2.1,
+          "text": "~365 stars a month (new, 11 months ago, top 59% in security)"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        }
+      ],
+      "topics": [
+        "agent-skills",
+        "claude-code",
+        "claude-code-skills",
+        "codex",
+        "codex-cli",
+        "ctf",
+        "ctf-challenges",
+        "ctf-tools",
+        "gemini",
+        "gemini-cli",
+        "opencode",
+        "security"
+      ],
+      "via_topics": [
+        "security"
+      ],
+      "created_at": "2026-02-01T23:49:52Z",
+      "pushed_at": "2026-12-17T05:13:13Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "Veirt/weathr",
+      "url": "https://github.com/Veirt/weathr",
+      "score": 9.1,
+      "stars": 3115,
+      "language": "Rust",
+      "description": "a terminal weather app with ascii animation",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (cli, terminal)"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 1.4,
+          "text": "~298 stars a month (new, 10 months ago, top 73% in cli)"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "GPL-3.0 licensed"
+        },
+        {
+          "rule": "affinity",
+          "points": 0.7,
+          "text": "like your stars: cli"
+        }
+      ],
+      "topics": [
+        "cli",
+        "rust-lang",
+        "terminal",
+        "tui",
+        "weather"
+      ],
+      "via_topics": [
+        "terminal"
+      ],
+      "created_at": "2026-02-08T17:52:29Z",
+      "pushed_at": "2026-08-12T04:43:30Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "kaltwrk/motion-core",
+      "url": "https://github.com/kaltwrk/motion-core",
+      "score": 9.1,
+      "stars": 590,
+      "language": "Svelte",
+      "description": "Curated Motion Core Svelte components",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (rust, svelte)"
+        },
+        {
+          "rule": "affinity",
+          "points": 1.5,
+          "text": "like your stars: svelte"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 0.6,
+          "text": "~49 stars a month (new, 12 months ago, top 88% in svelte)"
+        }
+      ],
+      "topics": [
+        "animation",
+        "gsap",
+        "rust",
+        "svelte",
+        "sveltekit",
+        "threejs",
+        "webgl"
+      ],
+      "via_topics": [
+        "svelte"
+      ],
+      "created_at": "2025-12-26T12:11:02Z",
+      "pushed_at": "2026-08-01T07:01:19Z",
+      "lang": "und",
+      "health": null
+    },
+    {
+      "full_name": "espkvm/espkvm",
+      "url": "https://github.com/espkvm/espkvm",
+      "score": 9,
+      "stars": 818,
+      "language": "C",
+      "description": "IP-KVM on the ESP32-P4: HDMI capture, USB keyboard and mouse, and a browser console over HTTPS",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic homelab"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 3d ago"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 2,
+          "text": "~164 stars a month (new, 5 months ago, top 61% in homelab)"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Apache-2.0 licensed"
+        }
+      ],
+      "topics": [
+        "esp3",
+        "esp32p4",
+        "hdmi-capture",
+        "homelab",
+        "ipkvm",
+        "ipmi-alternative",
+        "kvm",
+        "kvm-over-ip",
+        "remote-control",
+        "remote-desktop"
+      ],
+      "via_topics": [
+        "homelab"
+      ],
+      "created_at": "2026-07-22T20:25:01Z",
+      "pushed_at": "2026-12-16T23:57:35Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "aidenybai/element-source",
+      "url": "https://github.com/aidenybai/element-source",
+      "score": 8.9,
+      "stars": 454,
+      "language": "TypeScript",
+      "description": "Get the source file location of any DOM element. Works with React, Vue, Svelte, Solid, Preact",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (react, svelte)"
+        },
+        {
+          "rule": "affinity",
+          "points": 1.5,
+          "text": "like your stars: svelte"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 0.4,
+          "text": "~48 stars a month (new, 9 months ago, top 92% in svelte)"
+        }
+      ],
+      "topics": [
+        "element-source",
+        "react",
+        "solid",
+        "source",
+        "svelte",
+        "vue"
+      ],
+      "via_topics": [
+        "svelte"
+      ],
+      "created_at": "2026-03-11T10:35:57Z",
+      "pushed_at": "2026-03-17T05:22:45Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "nyakang/nyaterm",
+      "url": "https://github.com/nyakang/nyaterm",
+      "score": 8.8,
+      "stars": 3092,
+      "language": "Rust",
+      "description": "A modern remote terminal workspace",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic terminal"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 1.8,
+          "text": "~393 stars a month (new, 8 months ago, top 65% in terminal)"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Apache-2.0 licensed"
+        }
+      ],
+      "topics": [
+        "adb",
+        "gpui",
+        "otp",
+        "rdp",
+        "rdp-client",
+        "serialport",
+        "sftp",
+        "sftp-client",
+        "ssh",
+        "ssh-client",
+        "telnet",
+        "telnet-client",
+        "terminal",
+        "vnc-client"
+      ],
+      "via_topics": [
+        "terminal"
+      ],
+      "created_at": "2026-04-27T15:31:38Z",
+      "pushed_at": "2026-12-20T12:19:44Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "cisco-ai-defense/skill-scanner",
+      "url": "https://github.com/cisco-ai-defense/skill-scanner",
+      "score": 8.7,
+      "stars": 2866,
+      "language": "Python",
+      "description": "Security Scanner for Agent Skills",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic security"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 1.7,
+          "text": "~265 stars a month (new, 11 months ago, top 67% in security)"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "a license licensed"
+        }
+      ],
+      "topics": [
+        "agent",
+        "agent-skills",
+        "security"
+      ],
+      "via_topics": [
+        "security"
+      ],
+      "created_at": "2026-01-29T01:31:32Z",
+      "pushed_at": "2026-12-20T10:55:15Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "wellingfeng/UltraGameStudio",
+      "url": "https://github.com/wellingfeng/UltraGameStudio",
+      "score": 8.7,
+      "stars": 388,
+      "language": "TypeScript",
+      "description": "UltraGameStudio - AI coding agent for game development: engine workflows, gameplay code, and asset generation.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic godot"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 1d ago"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 1.7,
+          "text": "~57 stars a month (new, 7 months ago, top 67% in godot)"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        }
+      ],
+      "topics": [
+        "ai-agent",
+        "ai-coding",
+        "asset-generation",
+        "claude-code",
+        "codex",
+        "coding-assistant",
+        "game-assets",
+        "game-dev",
+        "game-development",
+        "gemini",
+        "godot",
+        "local-first",
+        "tauri",
+        "unity",
+        "unreal-engine"
+      ],
+      "via_topics": [
+        "godot"
+      ],
+      "created_at": "2026-05-30T08:20:36Z",
+      "pushed_at": "2026-12-19T08:00:00Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "lucasmarkes/hairline",
+      "url": "https://github.com/lucasmarkes/hairline",
+      "score": 8.6,
+      "stars": 5162,
+      "language": "TypeScript",
+      "description": "Isometric line figures that answer the pointer. For React and for anything with a DOM.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "star_velocity",
+          "points": 3.6,
+          "text": "~1960 stars a month (new, 3 months ago, top 28% in react)"
+        },
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic react"
+        },
+        {
+          "rule": "recent_push",
+          "points": 1,
+          "text": "pushed 36d ago"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        }
+      ],
+      "topics": [
+        "animation",
+        "isometric",
+        "react",
+        "shadcn",
+        "svg",
+        "typescript"
+      ],
+      "via_topics": [
+        "react"
+      ],
+      "created_at": "2026-10-01T13:52:19Z",
+      "pushed_at": "2026-11-13T20:50:40Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "collabs-inc/collab-public",
+      "url": "https://github.com/collabs-inc/collab-public",
+      "score": 8.6,
+      "stars": 3089,
+      "language": "TypeScript",
+      "description": "Collaborator is a place to create with agents.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic terminal"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 7d ago"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 1.6,
+          "text": "~331 stars a month (new, 9 months ago, top 68% in terminal)"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "a license licensed"
+        }
+      ],
+      "topics": [
+        "agents",
+        "ai",
+        "claude-code",
+        "codex-cli",
+        "ide",
+        "terminal"
+      ],
+      "via_topics": [
+        "terminal"
+      ],
+      "created_at": "2026-03-15T07:46:32Z",
+      "pushed_at": "2026-12-12T22:24:47Z",
+      "lang": "en",
+      "health": null
+    }
+  ]
+}

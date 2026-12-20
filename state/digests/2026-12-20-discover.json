@@ -1,0 +1,2015 @@
+{
+  "version": 1,
+  "date": "2026-12-20",
+  "mode": "discover",
+  "generated_at": "2026-12-20T12:35:22.875Z",
+  "items": [
+    {
+      "full_name": "community-scripts/ProxmoxVE",
+      "url": "https://github.com/community-scripts/ProxmoxVE",
+      "score": 27,
+      "stars": 30382,
+      "language": "Shell",
+      "description": "Proxmox VE Helper-Scripts (Community Edition)",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "5 of your topics (docker, home-assistant, homelab, security)"
+        },
+        {
+          "rule": "stars",
+          "points": 5.5,
+          "text": "30382 stars, top 9% in homelab"
+        },
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+74 stars in 7d (~336 a month)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "release",
+          "points": 2,
+          "text": "released 2026-12-19 today"
+        },
+        {
+          "rule": "readme",
+          "points": 1.5,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        }
+      ],
+      "topics": [
+        "alpine",
+        "authentification",
+        "container",
+        "debian",
+        "docker",
+        "home-assistant",
+        "home-automation",
+        "homelab",
+        "homelab-setup",
+        "lxc",
+        "network",
+        "proxmox",
+        "proxmox-ve",
+        "scripts",
+        "security",
+        "self-hosted",
+        "self-hosting",
+        "smarthome",
+        "ubuntu",
+        "vm"
+      ],
+      "via_topics": [
+        "security",
+        "homelab",
+        "home-assistant"
+      ],
+      "created_at": "2024-11-01T14:06:43Z",
+      "pushed_at": "2026-12-20T11:51:43Z",
+      "lang": "und",
+      "health": null
+    },
+    {
+      "full_name": "plausible/analytics",
+      "url": "https://github.com/plausible/analytics",
+      "score": 25.4,
+      "stars": 30176,
+      "language": "Elixir",
+      "description": "Open source, privacy-first web analytics. Lightweight, cookie-free Google Analytics alternative. Self-hosted or cloud.",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "3 of your topics (postgresql, privacy, self-hosted)"
+        },
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+80 stars in 7d (~363 a month)"
+        },
+        {
+          "rule": "stars",
+          "points": 3.9,
+          "text": "30176 stars, top 35% in privacy"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 1d ago"
+        },
+        {
+          "rule": "release",
+          "points": 2,
+          "text": "released v3.2.2 26d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1.5,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "AGPL-3.0 licensed"
+        }
+      ],
+      "topics": [
+        "analytics",
+        "analytics-dashboard",
+        "clickhouse",
+        "elixir",
+        "google-analytics",
+        "marketing",
+        "open-source-analytics",
+        "phoenix",
+        "plausible-analytics",
+        "postgresql",
+        "privacy",
+        "privacy-friendly",
+        "self-hosted",
+        "simple-analytics",
+        "statistics",
+        "tailwindcss",
+        "web-analytics",
+        "website-analytics",
+        "website-stats",
+        "website-tracking"
+      ],
+      "via_topics": [
+        "postgresql",
+        "privacy"
+      ],
+      "created_at": "2018-12-04T22:33:36Z",
+      "pushed_at": "2026-12-18T13:52:13Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "docker/compose",
+      "url": "https://github.com/docker/compose",
+      "score": 24.3,
+      "stars": 39387,
+      "language": "Go",
+      "description": "Define and run multi-container applications with Docker",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (docker, golang)"
+        },
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+184 stars in 7d (~835 a month)"
+        },
+        {
+          "rule": "stars",
+          "points": 4.3,
+          "text": "39387 stars, top 29% in golang"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 1d ago"
+        },
+        {
+          "rule": "release",
+          "points": 2,
+          "text": "released v5.8.1 22d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1.5,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "affinity",
+          "points": 1.5,
+          "text": "like your stars: go"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Apache-2.0 licensed"
+        }
+      ],
+      "topics": [
+        "docker",
+        "docker-compose",
+        "go",
+        "golang",
+        "orchestration"
+      ],
+      "via_topics": [
+        "golang",
+        "docker"
+      ],
+      "created_at": "2013-12-09T11:40:58Z",
+      "pushed_at": "2026-12-18T13:56:49Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "Zen-Labs-Corp/hatamoto",
+      "url": "https://github.com/Zen-Labs-Corp/hatamoto",
+      "score": 24.2,
+      "stars": 2180,
+      "language": "Go",
+      "description": "Hatamoto: a fast, secure, self-hosted CMS in Go, with signed WebAssembly plugins and auto-updates and built in AI analytics",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "3 of your topics (golang, mcp, self-hosted)"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 6.2,
+          "text": "~1211 stars a month (new, 54d ago, top 18% in golang)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "release",
+          "points": 2,
+          "text": "released v1.5.9 2d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1.5,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "affinity",
+          "points": 1.5,
+          "text": "like your stars: go"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Apache-2.0 licensed"
+        }
+      ],
+      "topics": [
+        "aeo",
+        "api",
+        "cms",
+        "extism",
+        "geo",
+        "go",
+        "golang",
+        "headless-cms",
+        "htmx",
+        "mcp",
+        "mcp-server",
+        "open-source",
+        "postgres",
+        "sdk",
+        "self-hosted",
+        "seo",
+        "wasm",
+        "wazero",
+        "webassembly",
+        "wordpress-alternative"
+      ],
+      "via_topics": [
+        "golang"
+      ],
+      "created_at": "2026-10-27T03:50:28Z",
+      "pushed_at": "2026-12-20T01:43:07Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "windmill-labs/windmill",
+      "url": "https://github.com/windmill-labs/windmill",
+      "score": 23.9,
+      "stars": 19175,
+      "language": "Rust",
+      "description": "Code-first platform for workflows, apps and AI agents, on the fastest self-hostable orchestrator (benchmarked against Airflow, Prefect and Temporal). Business teams build with AI, engineers control what ships. Open-source alternative to Lovable, Retool and n8n.",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "4 of your topics (ai-agents, postgresql, rust, self-hosted)"
+        },
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+169 stars in 14d (~366 a month)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "stars",
+          "points": 2.4,
+          "text": "19175 stars, top 61% in self-hosted"
+        },
+        {
+          "rule": "release",
+          "points": 2,
+          "text": "released v1.917.0 1d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1.5,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "a license licensed"
+        }
+      ],
+      "topics": [
+        "ai-agents",
+        "airflow-alternative",
+        "internal-tools",
+        "open-source",
+        "orchestration",
+        "postgresql",
+        "python",
+        "rust",
+        "self-hostable",
+        "self-hosted",
+        "typescript",
+        "vibe-coding",
+        "workflow-engine"
+      ],
+      "via_topics": [
+        "postgresql"
+      ],
+      "created_at": "2022-05-05T02:21:17Z",
+      "pushed_at": "2026-12-19T14:01:29Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "mirabase/mirabase",
+      "url": "https://github.com/mirabase/mirabase",
+      "score": 23.4,
+      "stars": 961,
+      "language": "TypeScript",
+      "description": "An open-source context system for AI agents and teams. Agentic Dropbox with memory and more: people and agents share versioned files and knowledge, and each agent gets cited context for its task.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "5 of your topics (ai-agents, llm, mcp, postgresql)"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 6.9,
+          "text": "~2218 stars a month (new, 13d ago, top 9% in postgresql)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "release",
+          "points": 2,
+          "text": "released v0.11.8 1d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1.5,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Apache-2.0 licensed"
+        }
+      ],
+      "topics": [
+        "agent-memory",
+        "agentic-ai",
+        "ai-agents",
+        "ai-memory",
+        "claude-code",
+        "context-engineering",
+        "filesystem",
+        "knowledge-base",
+        "langchain",
+        "llm",
+        "long-term-memory",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "multi-agent",
+        "postgresql",
+        "rag",
+        "self-hosted",
+        "token-optimization",
+        "versioning"
+      ],
+      "via_topics": [
+        "postgresql"
+      ],
+      "created_at": "2026-12-07T09:34:39Z",
+      "pushed_at": "2026-12-20T12:09:02Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "supabase/supabase",
+      "url": "https://github.com/supabase/supabase",
+      "score": 23.1,
+      "stars": 116220,
+      "language": "TypeScript",
+      "description": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (database, postgresql)"
+        },
+        {
+          "rule": "stars",
+          "points": 5.6,
+          "text": "116220 stars, top 7% in postgresql"
+        },
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+284 stars in 7d (~1289 a month)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "readme",
+          "points": 1.5,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Apache-2.0 licensed"
+        },
+        {
+          "rule": "release",
+          "points": 1,
+          "text": "released v1.26.08 4 months ago"
+        }
+      ],
+      "topics": [
+        "ai",
+        "alternative",
+        "auth",
+        "database",
+        "deno",
+        "embeddings",
+        "example",
+        "firebase",
+        "nextjs",
+        "oauth2",
+        "pgvector",
+        "postgis",
+        "postgres",
+        "postgresql",
+        "postgrest",
+        "realtime",
+        "supabase",
+        "vectors",
+        "websockets"
+      ],
+      "via_topics": [
+        "database",
+        "postgresql"
+      ],
+      "created_at": "2019-10-12T05:56:49Z",
+      "pushed_at": "2026-12-20T04:34:37Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "danielwh2/ply2d",
+      "url": "https://github.com/danielwh2/ply2d",
+      "score": 23.1,
+      "stars": 2940,
+      "language": "TypeScript",
+      "description": "ply2d: zero-WebGL 2.5D pixel-art engine (6.9 KiB gzip), model importers, React components, engine adapters, and coding-agent skill.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "3 of your topics (gamedev, godot, react)"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 6.6,
+          "text": "~3041 stars a month (new, 29d ago, top 13% in godot)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 2d ago"
+        },
+        {
+          "rule": "release",
+          "points": 2,
+          "text": "released v0.1.1 2d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1.5,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        }
+      ],
+      "topics": [
+        "agent-skills",
+        "aseprite",
+        "canvas",
+        "claude-code",
+        "codex",
+        "cursor",
+        "fake-3d",
+        "game-engine",
+        "gamedev",
+        "gltf",
+        "godot",
+        "isometric",
+        "magicavoxel",
+        "phaser",
+        "pixel-art",
+        "react",
+        "sprite-stacking",
+        "typescript",
+        "unity",
+        "voxel"
+      ],
+      "via_topics": [
+        "gamedev",
+        "godot"
+      ],
+      "created_at": "2026-11-20T14:32:43Z",
+      "pushed_at": "2026-12-17T23:12:35Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "beclab/Olares",
+      "url": "https://github.com/beclab/Olares",
+      "score": 22.6,
+      "stars": 5431,
+      "language": "Go",
+      "description": "Open-Source Personal Cloud OS for Always-On Agents",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "3 of your topics (ai-agents, homelab, self-hosted)"
+        },
+        {
+          "rule": "star_growth",
+          "points": 3.6,
+          "text": "+13 stars in 7d (~59 a month)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "stars",
+          "points": 2.5,
+          "text": "5431 stars, top 59% in homelab"
+        },
+        {
+          "rule": "release",
+          "points": 2,
+          "text": "released 1.12.9-alpha.3 2d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1.5,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "AGPL-3.0 licensed"
+        }
+      ],
+      "topics": [
+        "agentic-ai",
+        "ai-agents",
+        "cloud-native",
+        "data-privacy",
+        "edge-ai",
+        "homelab",
+        "kubernetes",
+        "local-ai",
+        "model-serving",
+        "operating-system",
+        "personal-cloud",
+        "self-hosted"
+      ],
+      "via_topics": [
+        "homelab"
+      ],
+      "created_at": "2024-04-29T05:43:58Z",
+      "pushed_at": "2026-12-20T11:03:13Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "gofiber/fiber",
+      "url": "https://github.com/gofiber/fiber",
+      "score": 22.4,
+      "stars": 41114,
+      "language": "Go",
+      "description": "⚡️ Express inspired web framework written in Go",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "stars",
+          "points": 5.4,
+          "text": "41114 stars, top 10% in golang"
+        },
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+631 stars in 7d (~2863 a month)"
+        },
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic golang"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "release",
+          "points": 2,
+          "text": "released v3.8.0 6d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1.5,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "affinity",
+          "points": 1.5,
+          "text": "like your stars: go"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        }
+      ],
+      "topics": [
+        "express",
+        "expressjs",
+        "fast",
+        "fiber",
+        "flexible",
+        "framework",
+        "friendly",
+        "go",
+        "golang",
+        "hacktoberfest",
+        "hacktoberfest2020",
+        "nodejs",
+        "performance",
+        "rest-api",
+        "web"
+      ],
+      "via_topics": [
+        "golang"
+      ],
+      "created_at": "2020-01-16T03:59:20Z",
+      "pushed_at": "2026-12-20T10:06:48Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "GeiserX/OwnHealth",
+      "url": "https://github.com/GeiserX/OwnHealth",
+      "score": 22.3,
+      "stars": 12,
+      "language": "Rust",
+      "description": "The health data layer you own: labs, records, wearables and genome in one self-hosted store, with a web dashboard and an MCP server for your own agent.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "5 of your topics (fhir, homelab, mcp, privacy)"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 5.8,
+          "text": "~9 stars a month (new, 42d ago, top 23% in fhir)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "release",
+          "points": 2,
+          "text": "released v1.0.6 1d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1.5,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "AGPL-3.0 licensed"
+        }
+      ],
+      "topics": [
+        "apple-health",
+        "fhir",
+        "genomics",
+        "health",
+        "health-data",
+        "healthcare",
+        "homelab",
+        "lab-results",
+        "loinc",
+        "mcp",
+        "mcp-server",
+        "medical-records",
+        "model-context-protocol",
+        "ocr",
+        "personal-health-record",
+        "pharmacogenomics",
+        "privacy",
+        "quantified-self",
+        "self-hosted",
+        "wearables"
+      ],
+      "via_topics": [
+        "fhir"
+      ],
+      "created_at": "2026-11-07T19:09:50Z",
+      "pushed_at": "2026-12-20T11:30:30Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "hwdsl2/setup-ipsec-vpn",
+      "url": "https://github.com/hwdsl2/setup-ipsec-vpn",
+      "score": 22.2,
+      "stars": 29339,
+      "language": "Shell",
+      "description": "Set up your own IPsec VPN server in just a few minutes, with IPsec/L2TP, Cisco IPsec and IKEv2. Supports Ubuntu, Debian, CentOS/RHEL, Alpine Linux and Raspberry Pi OS. Includes client config and management scripts.",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "3 of your topics (privacy, security, self-hosted)"
+        },
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+79 stars in 7d (~359 a month)"
+        },
+        {
+          "rule": "stars",
+          "points": 3.2,
+          "text": "29339 stars, top 47% in privacy"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 6d ago"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "a license licensed"
+        },
+        {
+          "rule": "readme",
+          "points": 1,
+          "text": "docs: README, description"
+        }
+      ],
+      "topics": [
+        "alpine-linux",
+        "bash",
+        "cisco-ipsec",
+        "debian",
+        "encryption",
+        "ikev2",
+        "installer",
+        "ipsec",
+        "l2tp",
+        "libreswan",
+        "linux",
+        "network",
+        "privacy",
+        "raspberry-pi",
+        "security",
+        "self-hosted",
+        "ubuntu",
+        "vpn",
+        "vpn-client",
+        "vpn-server"
+      ],
+      "via_topics": [
+        "security",
+        "privacy"
+      ],
+      "created_at": "2016-01-07T16:44:12Z",
+      "pushed_at": "2026-12-13T22:28:24Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "ZSeven-W/op-studio",
+      "url": "https://github.com/ZSeven-W/op-studio",
+      "score": 22.2,
+      "stars": 7675,
+      "language": "Rust",
+      "description": "OP Studio (formerly OpenPencil) is an open-source AI-native editor for vector design, prototypes and editable 3D scenes. Built with Rust and Jian, with a built-in MCP server and GLB export.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "4 of your topics (flutter, mcp, react, rust)"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 5.7,
+          "text": "~752 stars a month (new, 10 months ago, top 24% in flutter)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "release",
+          "points": 2,
+          "text": "released v0.10.0 today"
+        },
+        {
+          "rule": "readme",
+          "points": 1.5,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        }
+      ],
+      "topics": [
+        "agent",
+        "agent-team",
+        "ai",
+        "claude",
+        "claude-code",
+        "codex",
+        "dsh-plugin",
+        "fimga",
+        "flutter",
+        "mcp",
+        "opencode",
+        "openpencil",
+        "pencil",
+        "react",
+        "react-native",
+        "rust",
+        "skill",
+        "ui",
+        "vibecoding",
+        "vibedesign"
+      ],
+      "via_topics": [
+        "react",
+        "flutter"
+      ],
+      "created_at": "2026-02-17T10:51:46Z",
+      "pushed_at": "2026-12-20T12:12:31Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "yzsind/wodenbase",
+      "url": "https://github.com/yzsind/wodenbase",
+      "score": 21.8,
+      "stars": 497,
+      "language": "Rust",
+      "description": "A high-performance MySQL-compatible database for HTAP and AI agents Mixed transactional and analytical workloads, with native AI retrieval.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "3 of your topics (database, postgresql, rust)"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 5.8,
+          "text": "~452 stars a month (new, 33d ago, top 24% in database)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "release",
+          "points": 2,
+          "text": "released v1.1.2 2d ago"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Apache-2.0 licensed"
+        },
+        {
+          "rule": "readme",
+          "points": 1,
+          "text": "docs: README, description"
+        }
+      ],
+      "topics": [
+        "agent",
+        "data",
+        "database",
+        "mysql",
+        "postgresql",
+        "rag",
+        "rust"
+      ],
+      "via_topics": [
+        "database"
+      ],
+      "created_at": "2026-11-16T22:52:44Z",
+      "pushed_at": "2026-12-20T03:41:30Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "sao-coding/locus",
+      "url": "https://github.com/sao-coding/locus",
+      "score": 21.2,
+      "stars": 379,
+      "language": "Rust",
+      "description": "A fast, smooth database client for Windows. Built with Rust and GPUI.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "4 of your topics (database, mcp, postgresql, rust)"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 5.2,
+          "text": "~345 stars a month (new, 33d ago, top 31% in database)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "release",
+          "points": 2,
+          "text": "released v0.8.0-rc.1 today"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "AGPL-3.0 licensed"
+        },
+        {
+          "rule": "readme",
+          "points": 1,
+          "text": "docs: README, description"
+        }
+      ],
+      "topics": [
+        "ai",
+        "database",
+        "database-client",
+        "database-management",
+        "gpui",
+        "mariadb",
+        "mcp",
+        "mcp-client",
+        "mysql",
+        "oracle",
+        "postgresql",
+        "redis",
+        "rust",
+        "sql",
+        "sql-client",
+        "sql-server",
+        "sqlite",
+        "windows",
+        "windows-10",
+        "windows-11"
+      ],
+      "via_topics": [
+        "database"
+      ],
+      "created_at": "2026-11-17T03:22:55Z",
+      "pushed_at": "2026-12-20T08:06:59Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "tobychui/zoraxy",
+      "url": "https://github.com/tobychui/zoraxy",
+      "score": 17.9,
+      "stars": 5625,
+      "language": "HTML",
+      "description": "A general purpose HTTP reverse proxy and forwarding tool. Now written in Go!",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (golang, homelab)"
+        },
+        {
+          "rule": "star_growth",
+          "points": 3.6,
+          "text": "+13 stars in 7d (~59 a month)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "stars",
+          "points": 2.8,
+          "text": "5625 stars, top 53% in homelab"
+        },
+        {
+          "rule": "affinity",
+          "points": 1.5,
+          "text": "like your stars: go"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "AGPL-3.0 licensed"
+        }
+      ],
+      "topics": [
+        "cluster-gateway",
+        "golang",
+        "homelab",
+        "http-proxy",
+        "port-forward",
+        "proxy",
+        "redirect",
+        "reverse-proxy",
+        "server",
+        "stream-proxy",
+        "subdomain",
+        "tcp-proxy",
+        "virtual-directory",
+        "web-server",
+        "websocket-proxy",
+        "zoraxy"
+      ],
+      "via_topics": [
+        "homelab"
+      ],
+      "created_at": "2022-11-01T02:52:21Z",
+      "pushed_at": "2026-12-20T11:28:56Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "HaliSyed/DICOMtoAWSHealthcare",
+      "url": "https://github.com/HaliSyed/DICOMtoAWSHealthcare",
+      "score": 17.9,
+      "stars": 7,
+      "language": "Python",
+      "description": "Verifiable DICOM de-identification for research imaging: rule-based de-identification, an independent verifier, and quarantine for files that cannot be released safely",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 9,
+          "text": "4 of your topics (fhir, hl7, machine-learning, privacy)"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 4.9,
+          "text": "~3 stars a month (new, 3 months ago, top 35% in hl7)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 1d ago"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        }
+      ],
+      "topics": [
+        "anonymization",
+        "aws",
+        "data-governance",
+        "de-identification",
+        "deidentification",
+        "dicom",
+        "fhir",
+        "healthcare",
+        "hl7",
+        "machine-learning",
+        "medical-imaging",
+        "midi-b",
+        "ocr",
+        "phi",
+        "privacy",
+        "pseudonymization",
+        "pydicom",
+        "python",
+        "radiology"
+      ],
+      "via_topics": [
+        "hl7"
+      ],
+      "created_at": "2026-09-29T13:50:03Z",
+      "pushed_at": "2026-12-19T05:32:08Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "TanStack/virtual",
+      "url": "https://github.com/TanStack/virtual",
+      "score": 17.7,
+      "stars": 7258,
+      "language": "TypeScript",
+      "description": "🤖 Headless UI for Virtualizing Large Element Lists in JS/TS, React, Solid, Vue and Svelte",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (react, svelte)"
+        },
+        {
+          "rule": "star_growth",
+          "points": 3.8,
+          "text": "+17 stars in 7d (~77 a month)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 1d ago"
+        },
+        {
+          "rule": "affinity",
+          "points": 2,
+          "text": "like your stars: svelte"
+        },
+        {
+          "rule": "stars",
+          "points": 1.9,
+          "text": "7258 stars, top 69% in svelte"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        }
+      ],
+      "topics": [
+        "javascript",
+        "performance",
+        "react",
+        "reactjs",
+        "scrolling",
+        "solid",
+        "solidjs",
+        "svelte",
+        "virtualization",
+        "virtualized",
+        "vue"
+      ],
+      "via_topics": [
+        "svelte"
+      ],
+      "created_at": "2020-05-08T07:25:21Z",
+      "pushed_at": "2026-12-18T17:09:30Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "wshobson/agents",
+      "url": "https://github.com/wshobson/agents",
+      "score": 17.5,
+      "stars": 43971,
+      "language": "Python",
+      "description": "Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (ai-agents, mcp)"
+        },
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+418 stars in 7d (~1897 a month)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 5d ago"
+        },
+        {
+          "rule": "stars",
+          "points": 2.5,
+          "text": "43971 stars, top 60% in ai-agents"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        }
+      ],
+      "topics": [
+        "agent-skills",
+        "agentic-ai",
+        "ai-agents",
+        "anthropic",
+        "antigravity",
+        "claude",
+        "claude-code",
+        "claude-code-marketplace",
+        "claude-code-plugin",
+        "claude-skills",
+        "codex",
+        "coding-agents",
+        "cursor",
+        "cursor-rules",
+        "github-copilot",
+        "mcp",
+        "multi-agent",
+        "opencode",
+        "pi-coding-agent",
+        "subagents"
+      ],
+      "via_topics": [
+        "ai-agents",
+        "mcp"
+      ],
+      "created_at": "2025-07-24T23:28:14Z",
+      "pushed_at": "2026-12-14T17:34:46Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "VectifyAI/PageIndex",
+      "url": "https://github.com/VectifyAI/PageIndex",
+      "score": 17.5,
+      "stars": 41403,
+      "language": "Python",
+      "description": "📑 PageIndex: Document Index for Vectorless, Reasoning-based RAG",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (ai-agents, llm)"
+        },
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+176 stars in 7d (~799 a month)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 3d ago"
+        },
+        {
+          "rule": "stars",
+          "points": 2.5,
+          "text": "41403 stars, top 59% in llm"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        }
+      ],
+      "topics": [
+        "agentic-ai",
+        "agents",
+        "ai",
+        "ai-agents",
+        "context-engineering",
+        "information-retrieval",
+        "llm",
+        "rag",
+        "reasoning",
+        "retrieval",
+        "retrieval-augmented-generation",
+        "vector-database"
+      ],
+      "via_topics": [
+        "ai-agents"
+      ],
+      "created_at": "2025-04-01T10:53:54Z",
+      "pushed_at": "2026-12-17T11:11:00Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "walidboulanouar/freefall",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "score": 17.5,
+      "stars": 35077,
+      "language": "Python",
+      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "star_velocity",
+          "points": 7.5,
+          "text": "~150330 stars a month (new, 5d ago, top 1% in mcp)"
+        },
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (llm, mcp)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 2d ago"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        }
+      ],
+      "topics": [
+        "ai-agent",
+        "claude",
+        "computer-use",
+        "desktop-agent",
+        "gemini",
+        "linux",
+        "llm",
+        "macos",
+        "mcp",
+        "open-source",
+        "openai",
+        "screen-agent",
+        "skydive-alternative",
+        "swift",
+        "swiftui",
+        "voice-assistant",
+        "voice-control",
+        "windows"
+      ],
+      "via_topics": [
+        "llm",
+        "mcp"
+      ],
+      "created_at": "2026-12-15T00:03:35Z",
+      "pushed_at": "2026-12-18T07:10:27Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "cube-js/cube",
+      "url": "https://github.com/cube-js/cube",
+      "score": 17.5,
+      "stars": 21645,
+      "language": "Rust",
+      "description": "📊 Cube Core is open-source semantic layer for AI, BI and embedded analytics",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (postgresql, rust)"
+        },
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+259 stars in 7d (~1175 a month)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "stars",
+          "points": 2.5,
+          "text": "21645 stars, top 59% in rust"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "a license licensed"
+        }
+      ],
+      "topics": [
+        "agentic-analytics",
+        "agents",
+        "ai",
+        "analytics",
+        "bi",
+        "bigquery",
+        "business-intelligence",
+        "businessintelligence",
+        "conversational-analytics",
+        "cube",
+        "databricks",
+        "embedded-analytics",
+        "headless-bi",
+        "mysql",
+        "postgresql",
+        "rust",
+        "semantic-layer",
+        "snowflake",
+        "sql"
+      ],
+      "via_topics": [
+        "postgresql"
+      ],
+      "created_at": "2018-09-16T18:58:46Z",
+      "pushed_at": "2026-12-20T12:29:58Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "TauricResearch/TradingAgents",
+      "url": "https://github.com/TauricResearch/TradingAgents",
+      "score": 17.4,
+      "stars": 126842,
+      "language": "TypeScript",
+      "description": "TradingAgents: Towards Agentic Finance Research",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "stars",
+          "points": 5.4,
+          "text": "126842 stars, top 11% in llm"
+        },
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+586 stars in 7d (~2659 a month)"
+        },
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic llm"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 4d ago"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Apache-2.0 licensed"
+        }
+      ],
+      "topics": [
+        "agent",
+        "finance",
+        "investment",
+        "llm",
+        "multiagent",
+        "trading"
+      ],
+      "via_topics": [
+        "llm"
+      ],
+      "created_at": "2024-12-28T03:31:08Z",
+      "pushed_at": "2026-12-15T21:48:11Z",
+      "lang": "und",
+      "health": null
+    },
+    {
+      "full_name": "thedotmack/claude-mem",
+      "url": "https://github.com/thedotmack/claude-mem",
+      "score": 17.4,
+      "stars": 123532,
+      "language": "TypeScript",
+      "description": "Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "stars",
+          "points": 5.4,
+          "text": "123532 stars, top 11% in ai-agents"
+        },
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+728 stars in 7d (~3303 a month)"
+        },
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic ai-agents"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Apache-2.0 licensed"
+        }
+      ],
+      "topics": [
+        "ai",
+        "ai-agents",
+        "ai-memory",
+        "anthropic",
+        "artificial-intelligence",
+        "chromadb",
+        "claude",
+        "claude-agent-sdk",
+        "claude-agents",
+        "claude-code",
+        "claude-code-plugin",
+        "claude-skills",
+        "embeddings",
+        "long-term-memory",
+        "mem0",
+        "memory-engine",
+        "openmemory",
+        "rag",
+        "sqlite",
+        "supermemory"
+      ],
+      "via_topics": [
+        "ai-agents"
+      ],
+      "created_at": "2025-08-31T20:50:03Z",
+      "pushed_at": "2026-12-20T08:47:03Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "searxng/searxng",
+      "url": "https://github.com/searxng/searxng",
+      "score": 17.4,
+      "stars": 40676,
+      "language": "Python",
+      "description": "SearXNG is a free internet metasearch engine which aggregates results from various search services and databases. Users are neither tracked nor profiled.",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "stars",
+          "points": 5.4,
+          "text": "40676 stars, top 10% in privacy"
+        },
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+175 stars in 7d (~794 a month)"
+        },
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic privacy"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "AGPL-3.0 licensed"
+        }
+      ],
+      "topics": [
+        "bing",
+        "brave",
+        "degoogle",
+        "duckduckgo",
+        "google",
+        "metasearch",
+        "privacy",
+        "python",
+        "qwant",
+        "search",
+        "search-engine",
+        "searx",
+        "searxng",
+        "startpage",
+        "yahoo"
+      ],
+      "via_topics": [
+        "privacy"
+      ],
+      "created_at": "2021-04-12T15:18:15Z",
+      "pushed_at": "2026-12-19T15:36:40Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "cayden970207/nb3-pixel-character-craft",
+      "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
+      "score": 17.4,
+      "stars": 1278,
+      "language": "Python",
+      "description": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "star_velocity",
+          "points": 7.4,
+          "text": "~5477 stars a month (new, 7d ago, top 2% in godot)"
+        },
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (gamedev, godot)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 2d ago"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "a license licensed"
+        }
+      ],
+      "topics": [
+        "agent-skill",
+        "cc0",
+        "gamedev",
+        "godot",
+        "indie-game",
+        "isometric",
+        "nano-banana-3",
+        "pixel-art",
+        "sprite-sheet",
+        "top-down"
+      ],
+      "via_topics": [
+        "gamedev",
+        "godot"
+      ],
+      "created_at": "2026-12-13T03:00:55Z",
+      "pushed_at": "2026-12-18T11:12:10Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "tauri-apps/tauri",
+      "url": "https://github.com/tauri-apps/tauri",
+      "score": 17.3,
+      "stars": 113898,
+      "language": "Rust",
+      "description": "Build smaller, faster, and more secure desktop and mobile applications with a web frontend.",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "stars",
+          "points": 5.3,
+          "text": "113898 stars, top 11% in rust"
+        },
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+308 stars in 7d (~1398 a month)"
+        },
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic rust"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Apache-2.0 licensed"
+        }
+      ],
+      "topics": [
+        "app-framework",
+        "cross-platform",
+        "desktop",
+        "gui",
+        "high-performance",
+        "mobile",
+        "rust",
+        "web-frontend",
+        "webview"
+      ],
+      "via_topics": [
+        "rust"
+      ],
+      "created_at": "2019-07-13T09:09:37Z",
+      "pushed_at": "2026-12-20T05:13:12Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "localsend/localsend",
+      "url": "https://github.com/localsend/localsend",
+      "score": 17.3,
+      "stars": 105049,
+      "language": "Dart",
+      "description": "An open-source cross-platform alternative to AirDrop",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "stars",
+          "points": 5.3,
+          "text": "105049 stars, top 12% in flutter"
+        },
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+1331 stars in 7d (~6040 a month)"
+        },
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic flutter"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 5d ago"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Apache-2.0 licensed"
+        }
+      ],
+      "topics": [
+        "dart",
+        "file-sharing",
+        "flutter",
+        "flutter-apps"
+      ],
+      "via_topics": [
+        "flutter"
+      ],
+      "created_at": "2022-12-16T00:46:07Z",
+      "pushed_at": "2026-12-14T16:11:33Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "KeygraphHQ/shannon",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "score": 17.3,
+      "stars": 54936,
+      "language": "TypeScript",
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "stars",
+          "points": 5.3,
+          "text": "54936 stars, top 13% in security"
+        },
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+1601 stars in 7d (~7265 a month)"
+        },
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic security"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 1d ago"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "AGPL-3.0 licensed"
+        }
+      ],
+      "topics": [
+        "ai-penetration-testing",
+        "ai-security",
+        "api-security",
+        "appsec",
+        "ci-cd",
+        "cybersecurity",
+        "devsecops",
+        "ethical-hacking",
+        "offensive-security",
+        "owasp",
+        "penetration-testing",
+        "pentesting",
+        "pentesting-tools",
+        "red-teaming",
+        "sarif",
+        "security",
+        "security-audit",
+        "security-automation",
+        "security-testing",
+        "security-tools"
+      ],
+      "via_topics": [
+        "security"
+      ],
+      "created_at": "2025-09-27T01:51:47Z",
+      "pushed_at": "2026-12-18T19:57:16Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "infiniflow/ragflow",
+      "url": "https://github.com/infiniflow/ragflow",
+      "score": 17.2,
+      "stars": 95718,
+      "language": "Go",
+      "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "stars",
+          "points": 5.2,
+          "text": "95718 stars, top 14% in ai-agents"
+        },
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+219 stars in 7d (~994 a month)"
+        },
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic ai-agents"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Apache-2.0 licensed"
+        }
+      ],
+      "topics": [
+        "agent-harness",
+        "agent-native-database",
+        "agentic-ai",
+        "agentic-retrieval",
+        "agentic-search",
+        "ai",
+        "ai-agents",
+        "context-engine",
+        "context-engineering",
+        "context-management",
+        "harness-engineering",
+        "knowledge-compilation",
+        "rag",
+        "retrieval-augmented-generation",
+        "retrieval-harness",
+        "search-harness"
+      ],
+      "via_topics": [
+        "ai-agents"
+      ],
+      "created_at": "2023-12-12T06:13:13Z",
+      "pushed_at": "2026-12-19T13:07:17Z",
+      "lang": "en",
+      "health": null
+    }
+  ]
+}
