@@ -3072,6 +3072,7 @@
    "stars_at_first_seen": 784,
    "stars_last": 1140,
    "tracked_since": "2026-11-21",
+   "trending_first": "2026-12-21",
    "trending_from": "2026-11-21"
   },
   "hutchpd/ai-medical-scribe": {
@@ -7822,6 +7823,7 @@
    "stars_at_first_seen": 76360,
    "stars_last": 77598,
    "tracked_since": "2026-12-06",
+   "trending_first": "2026-12-21",
    "trending_from": "2026-12-06"
   },
   "zibo-chen/subnetdesk": {
@@ -7918,6 +7920,6 @@
    "trending_from": "2026-11-21"
   }
  },
- "updated": "2026-12-20T13:45:38.558Z",
+ "updated": "2026-12-21T17:11:46.190Z",
  "version": 1
 }
