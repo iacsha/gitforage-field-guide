@@ -4699,6 +4699,7 @@
    "stars_at_first_seen": 163323,
    "stars_last": 165896,
    "tracked_since": "2026-12-13",
+   "trending_first": "2026-12-22",
    "trending_from": "2026-12-13"
   },
   "nicobailon/surf-cli": {
@@ -7920,6 +7921,6 @@
    "trending_from": "2026-11-21"
   }
  },
- "updated": "2026-12-21T17:11:46.190Z",
+ "updated": "2026-12-22T15:16:57.359Z",
  "version": 1
 }
