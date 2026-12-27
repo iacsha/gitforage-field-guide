@@ -1,11 +1,11 @@
 {
  "version": 1,
- "generated_at": "2026-12-20T12:27:11.310Z",
+ "generated_at": "2026-12-27T13:27:27.101Z",
  "items": [
   {
    "upstream": {
     "full_name": "react/create-react-app",
-    "stars": 103187,
+    "stars": 103172,
     "archived": false,
     "pushed_at": "2025-02-15T01:32:11Z",
     "topic": "react"
@@ -14,8 +14,8 @@
     "full_name": "kitze/custom-react-scripts",
     "stars": 986,
     "open_issues": 40,
-    "created_at": "2016-09-24T09:56:20Z",
-    "pushed_at": "2026-12-13T07:11:02Z",
+    "created_at": "2016-09-24T09:56:20.000Z",
+    "pushed_at": "2026-12-13T07:11:02.000Z",
     "ahead_by": 211,
     "behind_by": 1430,
     "release": {
@@ -29,7 +29,7 @@
   {
    "upstream": {
     "full_name": "jopohl/urh",
-    "stars": 12648,
+    "stars": 12655,
     "archived": true,
     "pushed_at": "2025-12-19T14:25:58Z",
     "topic": "security"
@@ -53,7 +53,7 @@
   {
    "upstream": {
     "full_name": "GitSquared/edex-ui",
-    "stars": 45028,
+    "stars": 45015,
     "archived": true,
     "pushed_at": "2021-10-19T22:38:47Z",
     "topic": "terminal"
@@ -62,8 +62,8 @@
     "full_name": "andreas-hartmann/xdex-ui",
     "stars": 109,
     "open_issues": 23,
-    "created_at": "2025-05-24T16:30:04Z",
-    "pushed_at": "2026-12-17T05:20:32Z",
+    "created_at": "2025-05-24T16:30:04.000Z",
+    "pushed_at": "2026-12-17T05:20:32.000Z",
     "ahead_by": 277,
     "behind_by": 0,
     "release": null
@@ -74,7 +74,7 @@
   {
    "upstream": {
     "full_name": "vercel/hyper",
-    "stars": 44717,
+    "stars": 44711,
     "archived": true,
     "pushed_at": "2026-11-04T19:31:46Z",
     "topic": "react"
@@ -83,8 +83,8 @@
     "full_name": "quine-global/hyper",
     "stars": 84,
     "open_issues": 16,
-    "created_at": "2024-09-18T02:35:09Z",
-    "pushed_at": "2026-12-20T09:47:09Z",
+    "created_at": "2024-09-18T02:35:09.000Z",
+    "pushed_at": "2026-12-20T09:47:09.000Z",
     "ahead_by": 327,
     "behind_by": 2,
     "release": {
@@ -97,8 +97,32 @@
   },
   {
    "upstream": {
+    "full_name": "esengine/DeepSeek-Reasonix",
+    "stars": 35841,
+    "archived": true,
+    "pushed_at": "2026-11-12T08:30:31Z",
+    "topic": "llm"
+   },
+   "fork": {
+    "full_name": "Linearl/DeepSeek-Reasonix",
+    "stars": 73,
+    "open_issues": 4,
+    "created_at": "2026-08-12T10:27:51Z",
+    "pushed_at": "2026-12-27T00:24:30Z",
+    "ahead_by": 11111,
+    "behind_by": 7898,
+    "release": {
+     "tag": "desktop-v1.38.3-20261219-0500",
+     "published_at": "2026-12-19T04:15:05.000Z"
+    }
+   },
+   "points_here": false,
+   "checked_at": "2026-12-27T13:27:27.101Z"
+  },
+  {
+   "upstream": {
     "full_name": "gophish/gophish",
-    "stars": 14515,
+    "stars": 14536,
     "archived": false,
     "pushed_at": "2024-09-23T04:24:43Z",
     "topic": "security"
@@ -122,7 +146,7 @@
   {
    "upstream": {
     "full_name": "theatre-js/theatre",
-    "stars": 13353,
+    "stars": 13451,
     "archived": false,
     "pushed_at": "2024-08-14T13:20:18Z",
     "topic": "devtools"
@@ -167,7 +191,7 @@
   {
    "upstream": {
     "full_name": "maybe-finance/maybe",
-    "stars": 54149,
+    "stars": 54135,
     "archived": true,
     "pushed_at": "2025-07-24T22:20:44Z",
     "topic": "postgresql"
@@ -176,8 +200,8 @@
     "full_name": "chancenhq/sure",
     "stars": 20,
     "open_issues": 13,
-    "created_at": "2025-07-28T15:51:48Z",
-    "pushed_at": "2026-10-11T22:37:48Z",
+    "created_at": "2025-07-28T15:51:48.000Z",
+    "pushed_at": "2026-10-11T22:37:48.000Z",
     "ahead_by": 1023,
     "behind_by": 0,
     "release": {
@@ -191,7 +215,7 @@
   {
    "upstream": {
     "full_name": "FlowiseAI/Flowise",
-    "stars": 55626,
+    "stars": 55628,
     "archived": true,
     "pushed_at": "2026-08-13T12:38:19Z",
     "topic": "react"
@@ -200,8 +224,8 @@
     "full_name": "aiguru-info/flow-wiser",
     "stars": 12,
     "open_issues": 7,
-    "created_at": "2023-12-21T16:21:53Z",
-    "pushed_at": "2026-12-13T00:03:09Z",
+    "created_at": "2023-12-21T16:21:53.000Z",
+    "pushed_at": "2026-12-13T00:03:09.000Z",
     "ahead_by": 263,
     "behind_by": 7,
     "release": {
@@ -215,7 +239,7 @@
   {
    "upstream": {
     "full_name": "bytedance/UI-TARS-desktop",
-    "stars": 39603,
+    "stars": 39597,
     "archived": true,
     "pushed_at": "2026-10-09T01:29:53Z",
     "topic": "mcp"
@@ -224,8 +248,8 @@
     "full_name": "rain2create/Cyrvis",
     "stars": 6,
     "open_issues": 1,
-    "created_at": "2026-11-14T12:22:07Z",
-    "pushed_at": "2026-11-21T13:12:03Z",
+    "created_at": "2026-11-14T12:22:07.000Z",
+    "pushed_at": "2026-11-21T13:12:03.000Z",
     "ahead_by": 106,
     "behind_by": 0,
     "release": null
@@ -236,7 +260,7 @@
   {
    "upstream": {
     "full_name": "tensorzero/tensorzero",
-    "stars": 11703,
+    "stars": 11705,
     "archived": true,
     "pushed_at": "2026-06-11T01:48:44Z",
     "topic": "llm"
@@ -257,9 +281,9 @@
   {
    "upstream": {
     "full_name": "RightNow-AI/openfang",
-    "stars": 18302,
+    "stars": 18289,
     "archived": true,
-    "pushed_at": "2026-07-02T08:13:12Z",
+    "pushed_at": "2026-12-22T10:26:34Z",
     "topic": "llm"
    },
    "fork": {
@@ -281,7 +305,7 @@
   {
    "upstream": {
     "full_name": "tomnomnom/gron",
-    "stars": 14548,
+    "stars": 14550,
     "archived": false,
     "pushed_at": "2025-05-31T15:00:47Z",
     "topic": "cli"
@@ -318,7 +342,7 @@
    "item": null
   },
   "alebcay/awesome-shell": {
-   "at": "2026-11-21T01:44:22.686Z",
+   "at": "2026-12-27T13:27:27.101Z",
    "item": null
   },
   "aliasrobotics/cai": {
@@ -368,15 +392,15 @@
      "full_name": "bytedance/UI-TARS-desktop",
      "stars": 39603,
      "archived": true,
-     "pushed_at": "2026-10-09T01:29:53Z",
+     "pushed_at": "2026-10-09T01:29:53.000Z",
      "topic": "mcp"
     },
     "fork": {
      "full_name": "rain2create/Cyrvis",
      "stars": 6,
      "open_issues": 1,
-     "created_at": "2026-11-14T12:22:07Z",
-     "pushed_at": "2026-11-21T13:12:03Z",
+     "created_at": "2026-11-14T12:22:07.000Z",
+     "pushed_at": "2026-11-21T13:12:03.000Z",
      "ahead_by": 106,
      "behind_by": 0,
      "release": null
@@ -390,11 +414,11 @@
    "item": null
   },
   "chatchat-space/langchain-chatchat": {
-   "at": "2026-11-21T02:23:29.460Z",
+   "at": "2026-12-27T13:27:27.101Z",
    "item": null
   },
   "cmu-perceptual-computing-lab/openpose": {
-   "at": "2026-11-22T14:39:39.487Z",
+   "at": "2026-12-27T13:27:27.101Z",
    "item": null
   },
   "containrrr/watchtower": {
@@ -465,30 +489,30 @@
    "item": null
   },
   "esengine/deepseek-reasonix": {
-   "at": "2026-11-21T01:44:22.686Z",
+   "at": "2026-12-27T13:27:27.101Z",
    "item": {
     "upstream": {
      "full_name": "esengine/DeepSeek-Reasonix",
-     "stars": 36094,
+     "stars": 35841,
      "archived": true,
-     "pushed_at": "2026-11-12T08:30:31.000Z",
-     "topic": "cli"
+     "pushed_at": "2026-11-12T08:30:31Z",
+     "topic": "llm"
     },
     "fork": {
      "full_name": "Linearl/DeepSeek-Reasonix",
-     "stars": 33,
-     "open_issues": 1,
-     "created_at": "2026-08-12T10:27:51.000Z",
-     "pushed_at": "2026-11-21T01:17:10.000Z",
-     "ahead_by": 7666,
+     "stars": 73,
+     "open_issues": 4,
+     "created_at": "2026-08-12T10:27:51Z",
+     "pushed_at": "2026-12-27T00:24:30Z",
+     "ahead_by": 11111,
      "behind_by": 7898,
      "release": {
-      "tag": "desktop-v1.38.3-20261120-1645",
-      "published_at": "2026-11-20T07:07:37.000Z"
+      "tag": "desktop-v1.38.3-20261219-0500",
+      "published_at": "2026-12-19T04:15:05.000Z"
      }
     },
     "points_here": false,
-    "checked_at": "2026-11-21T01:44:22.686Z"
+    "checked_at": "2026-12-27T13:27:27.101Z"
    }
   },
   "eugeneyan/applied-ml": {
@@ -564,15 +588,15 @@
      "full_name": "FlowiseAI/Flowise",
      "stars": 55626,
      "archived": true,
-     "pushed_at": "2026-08-13T12:38:19Z",
+     "pushed_at": "2026-08-13T12:38:19.000Z",
      "topic": "react"
     },
     "fork": {
      "full_name": "aiguru-info/flow-wiser",
      "stars": 12,
      "open_issues": 7,
-     "created_at": "2023-12-21T16:21:53Z",
-     "pushed_at": "2026-12-13T00:03:09Z",
+     "created_at": "2023-12-21T16:21:53.000Z",
+     "pushed_at": "2026-12-13T00:03:09.000Z",
      "ahead_by": 263,
      "behind_by": 7,
      "release": {
@@ -589,7 +613,7 @@
    "item": null
   },
   "freecodecampchina/freecodecamp.cn": {
-   "at": "2026-11-21T02:23:29.460Z",
+   "at": "2026-12-27T13:27:27.101Z",
    "item": null
   },
   "gitsquared/edex-ui": {
@@ -599,15 +623,15 @@
      "full_name": "GitSquared/edex-ui",
      "stars": 45028,
      "archived": true,
-     "pushed_at": "2021-10-19T22:38:47Z",
+     "pushed_at": "2021-10-19T22:38:47.000Z",
      "topic": "terminal"
     },
     "fork": {
      "full_name": "andreas-hartmann/xdex-ui",
      "stars": 109,
      "open_issues": 23,
-     "created_at": "2025-05-24T16:30:04Z",
-     "pushed_at": "2026-12-17T05:20:32Z",
+     "created_at": "2025-05-24T16:30:04.000Z",
+     "pushed_at": "2026-12-17T05:20:32.000Z",
      "ahead_by": 277,
      "behind_by": 0,
      "release": null
@@ -618,6 +642,10 @@
   },
   "goldbergyoni/javascript-testing-best-practices": {
    "at": "2026-11-30T01:05:41.171Z",
+   "item": null
+  },
+  "google/zx": {
+   "at": "2026-12-27T13:27:27.101Z",
    "item": null
   },
   "googlechromelabs/ndb": {
@@ -696,7 +724,7 @@
    "item": null
   },
   "httpie/cli": {
-   "at": "2026-11-21T01:44:22.686Z",
+   "at": "2026-12-27T13:27:27.101Z",
    "item": null
   },
   "ibraheemdev/modern-unix": {
@@ -759,7 +787,7 @@
    "item": null
   },
   "laion-ai/open-assistant": {
-   "at": "2026-11-22T14:39:39.487Z",
+   "at": "2026-12-27T13:27:27.101Z",
    "item": null
   },
   "llamachinese/llama-chinese": {
@@ -800,15 +828,15 @@
      "full_name": "maybe-finance/maybe",
      "stars": 54149,
      "archived": true,
-     "pushed_at": "2025-07-24T22:20:44Z",
+     "pushed_at": "2025-07-24T22:20:44.000Z",
      "topic": "postgresql"
     },
     "fork": {
      "full_name": "chancenhq/sure",
      "stars": 20,
      "open_issues": 13,
-     "created_at": "2025-07-28T15:51:48Z",
-     "pushed_at": "2026-10-11T22:37:48Z",
+     "created_at": "2025-07-28T15:51:48.000Z",
+     "pushed_at": "2026-10-11T22:37:48.000Z",
      "ahead_by": 1023,
      "behind_by": 0,
      "release": {
@@ -875,15 +903,15 @@
      "full_name": "react/create-react-app",
      "stars": 103187,
      "archived": false,
-     "pushed_at": "2025-02-15T01:32:11Z",
+     "pushed_at": "2025-02-15T01:32:11.000Z",
      "topic": "react"
     },
     "fork": {
      "full_name": "kitze/custom-react-scripts",
      "stars": 986,
      "open_issues": 40,
-     "created_at": "2016-09-24T09:56:20Z",
-     "pushed_at": "2026-12-13T07:11:02Z",
+     "created_at": "2016-09-24T09:56:20.000Z",
+     "pushed_at": "2026-12-13T07:11:02.000Z",
      "ahead_by": 211,
      "behind_by": 1430,
      "release": {
@@ -904,7 +932,7 @@
    "item": null
   },
   "reworkd/agentgpt": {
-   "at": "2026-11-22T14:39:39.487Z",
+   "at": "2026-12-27T13:27:27.101Z",
    "item": null
   },
   "rigellute/spotify-tui": {
@@ -939,7 +967,7 @@
    }
   },
   "sheetjs/sheetjs": {
-   "at": "2026-11-22T14:39:39.487Z",
+   "at": "2026-12-27T13:27:27.101Z",
    "item": null
   },
   "sickcodes/docker-osx": {
@@ -1100,15 +1128,15 @@
      "full_name": "vercel/hyper",
      "stars": 44717,
      "archived": true,
-     "pushed_at": "2026-11-04T19:31:46Z",
+     "pushed_at": "2026-11-04T19:31:46.000Z",
      "topic": "react"
     },
     "fork": {
      "full_name": "quine-global/hyper",
      "stars": 84,
      "open_issues": 16,
-     "created_at": "2024-09-18T02:35:09Z",
-     "pushed_at": "2026-12-20T09:47:09Z",
+     "created_at": "2024-09-18T02:35:09.000Z",
+     "pushed_at": "2026-12-20T09:47:09.000Z",
      "ahead_by": 327,
      "behind_by": 2,
      "release": {
